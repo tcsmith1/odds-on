@@ -45,6 +45,10 @@ _Avoid_: Five-star list
 
 ### Revising
 
+**Pack**:
+The complete set of Odds On revision resources for one Tier, ordered by Rank.
+_Avoid_: Series (that means an exam sitting), collection, booklet
+
 **Worksheet**:
 The practice sheet for one Topic, numbered by the Topic's Rank and split into three Levels.
 _Avoid_: Sheet, handout
@@ -61,10 +65,39 @@ _Avoid_: Knowledge organiser, fact sheet
 A 40-mark set of exam-style questions on one Topic; 36 or more means the Topic is done.
 _Avoid_: Topic test, diagnostic
 
-**Graduation Test**:
-An 80-mark test of a whole Medal with no Topic names given; passing it moves the Student up to the next Medal.
-_Avoid_: End test, mock
-
 **Medal**:
-A band of Ranked Topics that a Student revises together, pitched up to a target grade. Foundation runs Bronze 1–3, Silver 1–2, Gold; Higher runs Gold 1–4, Platinum, Diamond 1–2, Elite.
-_Avoid_: Level (Level is Good/Great/Killer), stage, band
+A rung on the single ladder of grouped Topics that a Student revises in turn: Bronze, Silver, Gold, Platinum, Diamond, Elite. Foundation Students climb Bronze to Gold and Higher Students Gold to Elite; each Medal holds the material a Student aiming at a grade should master (Gold is grade 5 material in both Tiers).
+_Avoid_: Level (Level is Good/Great/Killer), stage, band, grade
+
+**Medal Test**:
+A test on a Medal's Topics, done cold before revising, that gives each Topic a Rating to direct the Student's revision.
+_Avoid_: Diagnostic test, pre-test
+
+**Rating**:
+The Red, Amber or Green a Medal Test gives a Topic, telling the Student where to start on its Worksheet.
+_Avoid_: RAG score, grade, tracking
+
+**Graduation Test**:
+An 80-mark test of a whole Medal with no Topic names given, taken after revising; passing it moves the Student up to the next Medal.
+_Avoid_: End test, mock, medal test
+
+**The Shortcut**:
+The route through a Medal that starts with its Medal Test and revises only what the test flags, before the Graduation Test.
+_Avoid_: Fast route, standard route
+
+**The Hard-core Route**:
+The route that skips Medal Tests and does an Exam-style Check on every Topic, Top 30 first, revising any scoring under 36, before the Graduation Tests.
+_Avoid_: Thorough route, long route
+
+### Revision structures
+
+**Blurt**:
+Reading a Blurt Sheet, covering it, writing down everything remembered and checking it, repeated until the whole sheet is recalled.
+
+**Mini-blurt**:
+An in-lesson Blurt: Students memorise information shown on the board for a couple of minutes, then recall as much as they can with only trigger prompts on screen.
+_Avoid_: Quick blurt, recall starter
+
+**Match Mine**:
+A paired activity in which one Student describes an image on the board while their partner, unable to see it, draws it from the description.
+_Avoid_: Describe and draw
