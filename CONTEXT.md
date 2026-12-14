@@ -66,7 +66,7 @@ A 40-mark set of exam-style questions on one Topic; 36 or more means the Topic i
 _Avoid_: Topic test, diagnostic
 
 **Medal**:
-A rung on the single ladder of grouped Topics that a Student revises in turn: Bronze, Silver, Gold, Platinum, Diamond, Elite. Foundation Students climb Bronze to Gold and Higher Students Gold to Elite; each Medal holds the material a Student aiming at a grade should master (Gold is grade 5 material in both Tiers). A Medal may be split into Stages, and the Student earns the Medal only by securing all of them.
+A rung on the single ladder of grouped Topics that a Student revises in turn: Bronze, Silver, Gold, Platinum, Diamond, Elite. Foundation Students climb Bronze to Gold and Higher Students Gold to Elite; each Medal holds the material a Student aiming at a grade should master (Gold is grade 5 material in both Tiers). A Medal may be split into Stages; the Student earns the Medal by passing its Graduation Test, which covers every Stage.
 _Avoid_: Level (Level is Good/Great/Killer), band, grade
 
 **Stage**:
@@ -86,7 +86,7 @@ The single 80-mark test for a whole Medal, of mixed questions with no Topic name
 _Avoid_: End test, mock, medal test
 
 **The Shortcut**:
-The route through a Medal that starts with its Medal Test and revises only what the test flags, before the Graduation Test.
+The route through a Medal that starts with its Medal Tests and revises only what the test flags, before the Graduation Test.
 _Avoid_: Fast route, standard route
 
 **The Hard-core Route**:
