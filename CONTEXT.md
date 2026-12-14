@@ -66,11 +66,15 @@ A 40-mark set of exam-style questions on one Topic; 36 or more means the Topic i
 _Avoid_: Topic test, diagnostic
 
 **Medal**:
-A rung on the single ladder of grouped Topics that a Student revises in turn: Bronze, Silver, Gold, Platinum, Diamond, Elite. Foundation Students climb Bronze to Gold and Higher Students Gold to Elite; each Medal holds the material a Student aiming at a grade should master (Gold is grade 5 material in both Tiers). A Medal may be split into numbered subcategories (e.g. Gold 1–4), and the Student earns the Medal only by securing all of them.
-_Avoid_: Level (Level is Good/Great/Killer), stage, band, grade
+A rung on the single ladder of grouped Topics that a Student revises in turn: Bronze, Silver, Gold, Platinum, Diamond, Elite. Foundation Students climb Bronze to Gold and Higher Students Gold to Elite; each Medal holds the material a Student aiming at a grade should master (Gold is grade 5 material in both Tiers). A Medal may be split into Stages, and the Student earns the Medal only by securing all of them.
+_Avoid_: Level (Level is Good/Great/Killer), band, grade
+
+**Stage**:
+A numbered subset of a Medal's Topics, ordered by Rank so that Stage 1 holds the Medal's most frequent Topics; written as the Medal plus its number, e.g. Gold 2.
+_Avoid_: Chunk, submedal, part, section
 
 **Medal Test**:
-A test on a Medal's Topics, done cold before revising, that sets the starting Level and Rating for each Topic's Worksheet.
+A test on a Medal's Topics, done cold before revising, with each Topic named, that sets the starting Level and Rating for each Topic's Worksheet.
 _Avoid_: Diagnostic test, pre-test
 
 **Rating**:
@@ -78,7 +82,7 @@ How secure a Student is on one Level of a Topic: Red (can't do it yet), Amber (p
 _Avoid_: RAG score, grade, level, tracker
 
 **Graduation Test**:
-An 80-mark test of a whole Medal with no Topic names given, taken after revising; passing it moves the Student up to the next Medal.
+An 80-mark test of mixed questions with no Topic names given, taken after revising, so the Student must recognise each Topic and choose the method as in the real exam; passing it moves the Student up to the next Medal.
 _Avoid_: End test, mock, medal test
 
 **The Shortcut**:
