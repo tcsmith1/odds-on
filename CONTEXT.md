@@ -74,7 +74,7 @@ A numbered subset of a Medal's Topics, ordered by Rank so that Stage 1 holds the
 _Avoid_: Chunk, submedal, part, section
 
 **Medal Test**:
-A test on a Medal's Topics, done cold before revising, with each Topic named, that sets the starting Level and Rating for each Topic's Worksheet.
+A test on one Stage's Topics (or a whole Medal's, where it has no Stages), done cold before revising, with each Topic named, that sets the starting Level and Rating for each Topic's Worksheet.
 _Avoid_: Diagnostic test, pre-test
 
 **Rating**:
@@ -82,7 +82,7 @@ How secure a Student is on one Level of a Topic: Red (can't do it yet), Amber (p
 _Avoid_: RAG score, grade, level, tracker
 
 **Graduation Test**:
-An 80-mark test of mixed questions with no Topic names given, taken after revising, so the Student must recognise each Topic and choose the method as in the real exam; passing it moves the Student up to the next Medal.
+The single 80-mark test for a whole Medal, of mixed questions with no Topic names given, taken after revising, so the Student must recognise each Topic and choose the method as in the real exam; passing it moves the Student up to the next Medal.
 _Avoid_: End test, mock, medal test
 
 **The Shortcut**:
