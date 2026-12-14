@@ -46,7 +46,7 @@ _Avoid_: Five-star list
 ### Revising
 
 **Pack**:
-The complete set of Odds On revision resources for one Tier, ordered by Rank.
+The complete set of Odds On revision resources for one Tier, ordered by Rank: the Odds On Foundation Pack or the Odds On Higher Pack.
 _Avoid_: Series (that means an exam sitting), collection, booklet
 
 **Worksheet**:
@@ -66,7 +66,7 @@ A 40-mark set of exam-style questions on one Topic; 36 or more means the Topic i
 _Avoid_: Topic test, diagnostic
 
 **Medal**:
-A rung on the single ladder of grouped Topics that a Student revises in turn: Bronze, Silver, Gold, Platinum, Diamond, Elite. Foundation Students climb Bronze to Gold and Higher Students Gold to Elite; each Medal holds the material a Student aiming at a grade should master (Gold is grade 5 material in both Tiers).
+A rung on the single ladder of grouped Topics that a Student revises in turn: Bronze, Silver, Gold, Platinum, Diamond, Elite. Foundation Students climb Bronze to Gold and Higher Students Gold to Elite; each Medal holds the material a Student aiming at a grade should master (Gold is grade 5 material in both Tiers). A Medal may be split into numbered subcategories (e.g. Gold 1–4), and the Student earns the Medal only by securing all of them.
 _Avoid_: Level (Level is Good/Great/Killer), stage, band, grade
 
 **Medal Test**:
