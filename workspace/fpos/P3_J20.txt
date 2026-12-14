@@ -1,0 +1,31 @@
+1|1|rounding to decimal places
+2|1|percentage of a number
+3|1|comparing decimals inequality
+4|1|congruent shapes
+5|3|number cards calculation
+6|3|linear savings word problem
+7|2|algebra terminology matching
+8|2|possible team combinations
+9|5|frequency tree completion
+10|2|ordering distances with units
+11|2|angles on straight line
+12|5|pie chart ratios
+13|3|coins value ratio
+14|7|ticket costs discounts
+15|1|sign of expressions
+16|6|graphs and unit conversion
+17|5|mean and probability
+18|2|writing formula
+19|2|plan and elevations
+20|2|rounding bounds
+21|1|parallel lines equation
+22|2|angle bisector construction
+23|1|ratio simplification
+24|3|Pythagoras theorem
+25|3|distance-speed-time graph
+26|2|similar triangles
+27|1|squaring binomial expansion
+28|3|median from frequency table
+29|4|percentage change perimeter
+30|2|expanding and simplifying brackets
+31|2|substitution into expression

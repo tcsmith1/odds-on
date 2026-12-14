@@ -1,0 +1,18 @@
+# Teacher-only: June 2026 papers (the students' January 2027 mocks) and anything
+# that copies their text. Keep these OUT of git; upload them to a session when needed.
+/inputs/
+/workspace/sell/[HF][123].txt
+/workspace/sell/[HF][123]c.txt
+/workspace/sell/copy_hits.json
+/workspace/jp/
+
+# Built outputs: rebuild them with the generators (see HANDOVER.md).
+*.pdf
+*.pptx
+*.zip
+/workspace/ucheck/out/
+
+# Dependencies and caches
+node_modules/
+__pycache__/
+*.pyc

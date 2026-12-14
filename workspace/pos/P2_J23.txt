@@ -1,0 +1,26 @@
+1|1|ratio simplification
+2|1|triangular number sequence
+3|1|reciprocal of fraction
+4|2|reverse percentage increase
+5|4|ratio of money values
+6|3|exterior angles of polygons
+7|5|probability and expected frequency
+8|2|equating algebraic coefficients
+9|4|parallelogram coordinates intersection
+10|2|translation vector
+11|4|hemisphere volume filling
+12|2|similar rectangles
+13|2|rate unit conversion
+14|8|averages from grouped data
+15|2|expanding double brackets
+16|3|comparing line gradients
+17|4|angles in geometric figure
+18|3|rearranging algebraic fraction
+19|4|quadratic sequence nth term
+20|3|circle theorems
+21|3|compound interest rate
+22|3|iterative formula
+23|4|probability comparing options
+24|3|error bounds calculation
+25|3|simplifying algebraic fractions
+26|4|quadratic graph transformations

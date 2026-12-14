@@ -1,0 +1,587 @@
+{
+"P1_J17": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Place value & ordering numbers \u2014 Q18\n2. Negative numbers \u2014 Q13\n3. Rounding (dp, sf, nearest) \u2014 Q7\n4. Factors, multiples & primes \u2014 Q14a\n5. Squares, cubes & roots \u2014 Q14a\n6. Writing & simplifying ratios \u2014 Q24\n7. Sharing in a ratio \u2014 Q15\n8. Ratios and fractions \u2014 Q15/24\n9. Converting metric units \u2014 Q8\n10. Algebraic notation & simplifying \u2014 Q17\n11. Coordinates & midpoints \u2014 Q16a\n12. Angle facts (point, line, triangle) \u2014 Q23\n13. Parts of a circle \u2014 Q20\n14. Reading & completing tables, tallies \u2014 Q14a",
+[
+"place",
+"neg",
+"round",
+"factors",
+"powers",
+"ratio_simp",
+"ratio_share",
+"ratio_frac",
+"units",
+"notation",
+"coords",
+"angles",
+"circle_parts",
+"tables"
+]
+],
+"P1_J18": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Written methods (+ \u2212 \u00d7 \u00f7) \u2014 Q11/12b/20\n2. Rounding (dp, sf, nearest) \u2014 Q8\n3. Estimation \u2014 Q8\n4. Factors, multiples & primes \u2014 Q8\n5. Ratios and fractions \u2014 Q25\n6. Direct proportion & recipes \u2014 Q14a\n7. Solving linear equations \u2014 Q31\n8. Writing expressions & formulae \u2014 Q31\n9. 3D shapes, faces, edges & nets \u2014 Q23\n10. Volume of cuboids & prisms \u2014 Q23",
+[
+"written",
+"round",
+"estim",
+"factors",
+"ratio_frac",
+"proportion",
+"solve",
+"form_expr",
+"shapes3d",
+"volume"
+]
+],
+"P1_J19": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Order of operations (BIDMAS) \u2014 Q23\n2. Rounding (dp, sf, nearest) \u2014 Q10a\n3. One amount as a percentage of another \u2014 Q18\n4. Forming & solving equations \u2014 Q7\n5. Writing expressions & formulae \u2014 Q19c\n6. Plotting straight-line graphs \u2014 Q26a\n7. Real-life & conversion graphs \u2014 Q26b\n8. Quadratic & other curved graphs \u2014 Q26\n9. Algebraic reasoning (odd/even, show that) \u2014 Q19a/19b\n10. Area of trapezia & compound shapes \u2014 Q25\n11. Basic probability & probability scale \u2014 Q8b/8c",
+[
+"bidmas",
+"round",
+"pct_of",
+"form_eq",
+"form_expr",
+"line_plot",
+"realgraph",
+"quadgraph",
+"alg_reason",
+"area_trap",
+"prob"
+]
+],
+"P1_J20": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Fraction arithmetic (+ \u2212 \u00d7 \u00f7) \u2014 Q22\n2. Fraction of an amount \u2014 Q24\n3. Percentage of an amount \u2014 Q18a\n4. Percentage increase & decrease \u2014 Q18a\n5. Sharing in a ratio \u2014 Q24\n6. Sequences: next terms & term-to-term \u2014 Q21b\n7. nth term of linear sequences \u2014 Q21b\n8. Coordinates & midpoints \u2014 Q17\n9. Parts of a circle \u2014 Q26b\n10. Column vectors \u2014 Q13\n11. Probabilities that sum to 1 \u2014 Q19b\n12. Two-way tables \u2014 Q16",
+[
+"frac_arith",
+"frac_amt",
+"pct_amt",
+"pct_change",
+"ratio_share",
+"seq_next",
+"seq_nth",
+"coords",
+"circle_parts",
+"vectors",
+"prob_sum",
+"twoway"
+]
+],
+"P1_J21": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Place value & ordering numbers \u2014 Q1\n2. Rounding (dp, sf, nearest) \u2014 Q20/8\n3. Squares, cubes & roots \u2014 Q22c\n4. Direct proportion & recipes \u2014 Q24\n5. Solving linear equations \u2014 Q22c\n6. Forming & solving equations \u2014 Q22c/6\n7. Basic probability & probability scale \u2014 Q14\n8. Reading & completing tables, tallies \u2014 Q13\n9. Sampling & data collection \u2014 Q13",
+[
+"place",
+"round",
+"powers",
+"proportion",
+"solve",
+"form_eq",
+"prob",
+"tables",
+"sampling"
+]
+],
+"P1_J22": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Place value & ordering numbers \u2014 Q6a\n2. Rounding (dp, sf, nearest) \u2014 Q3\n3. Squares, cubes & roots \u2014 Q19b\n4. Simplifying & comparing fractions \u2014 Q10a\n5. One amount as a fraction of another \u2014 Q10a\n6. One amount as a percentage of another \u2014 Q9\n7. Ratios and fractions \u2014 Q28\n8. Substitution into formulae \u2014 Q10b/28\n9. nth term of linear sequences \u2014 Q13a\n10. Simultaneous equations \u2014 Q16\n11. Area of rectangles, triangles & parallelograms \u2014 Q25\n12. Translations \u2014 Q14",
+[
+"place",
+"round",
+"powers",
+"frac_simp",
+"one_of",
+"pct_of",
+"ratio_frac",
+"subst",
+"seq_nth",
+"simul",
+"area",
+"translate"
+]
+],
+"P1_J23": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Place value & ordering numbers \u2014 Q1d\n2. Calculating with decimals \u2014 Q5\n3. Ratio problems: one part given \u2014 Q19\n4. Algebraic notation & simplifying \u2014 Q22\n5. Writing expressions & formulae \u2014 Q24\n6. Area of trapezia & compound shapes \u2014 Q15\n7. Reading & completing tables, tallies \u2014 Q14",
+[
+"place",
+"decimals",
+"ratio_part",
+"notation",
+"form_expr",
+"area_trap",
+"tables"
+]
+],
+"P1_J24": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Place value & ordering numbers \u2014 Q4a\n2. Error intervals \u2014 Q20\n3. Sequences: next terms & term-to-term \u2014 Q17\n4. nth term of linear sequences \u2014 Q17\n5. Gradient & equations of straight lines \u2014 Q5a\n6. Properties of 2D shapes \u2014 Q5a\n7. Reflections \u2014 Q27\n8. Rotations \u2014 Q27\n9. Enlargements \u2014 Q27\nExtra: Q27: which ONE transformation type is it (reflection, rotation, translation or enlargement)?",
+[
+"place",
+"error_int",
+"seq_next",
+"seq_nth",
+"line_mxc",
+"shape_props",
+"reflect",
+"rotate",
+"enlarge"
+]
+],
+"P1_J25": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Rounding (dp, sf, nearest) \u2014 Q14a\n2. Laws of indices \u2014 Q24\n3. Simplifying & comparing fractions \u2014 Q24\n4. Solving linear equations \u2014 Q16a/26\n5. Special sequences (Fibonacci, geometric) \u2014 Q1b\n6. Sample space diagrams \u2014 Q9b",
+[
+"round",
+"idx",
+"frac_simp",
+"solve",
+"seq_special",
+"sample_space"
+]
+],
+"P1_N17": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Calculating with decimals \u2014 Q1\n2. Rounding (dp, sf, nearest) \u2014 Q24\n3. Prime factor decomposition \u2014 Q20b\n4. One amount as a fraction of another \u2014 Q30\n5. Error intervals \u2014 Q24\n6. Coordinates & midpoints \u2014 Q14\n7. Algebraic reasoning (odd/even, show that) \u2014 Q18\n8. Angles in polygons \u2014 Q18\n9. Scale drawings & maps \u2014 Q21b\n10. Reading & completing tables, tallies \u2014 Q7b",
+[
+"decimals",
+"round",
+"pfd",
+"one_of",
+"error_int",
+"coords",
+"alg_reason",
+"polygons",
+"scale",
+"tables"
+]
+],
+"P1_N18": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Estimation \u2014 Q27b\n2. Simplifying & comparing fractions \u2014 Q9\n3. Probabilities that sum to 1 \u2014 Q11a\n4. Tree diagrams & combined events \u2014 Q21\n5. Averages & range from a list \u2014 Q27a\n6. Averages from frequency tables \u2014 Q2\n7. Reading & completing tables, tallies \u2014 Q22a/27a",
+[
+"estim",
+"frac_simp",
+"prob_sum",
+"tree",
+"avg_list",
+"avg_table",
+"tables"
+]
+],
+"P1_N19": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Rounding (dp, sf, nearest) \u2014 Q13\n2. Ratios and fractions \u2014 Q19\n3. Algebraic notation & simplifying \u2014 Q26\n4. Substitution into formulae \u2014 Q26\n5. Sequences: next terms & term-to-term \u2014 Q25b\n6. Probabilities that sum to 1 \u2014 Q20",
+[
+"round",
+"ratio_frac",
+"notation",
+"subst",
+"seq_next",
+"prob_sum"
+]
+],
+"P1_N22": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Order of operations (BIDMAS) \u2014 Q4\n2. Converting metric units \u2014 Q12a\n3. Constructions & loci \u2014 Q9c\n4. Probabilities that sum to 1 \u2014 Q8\n5. Two-way tables \u2014 Q6\n6. Frequency polygons & grouped data \u2014 Q20",
+[
+"bidmas",
+"units",
+"construct",
+"prob_sum",
+"twoway",
+"freqpoly"
+]
+],
+"P1_N23": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Negative numbers \u2014 Q18\n2. Estimation \u2014 Q24b\n3. Converting fractions, decimals & % \u2014 Q22\n4. Percentage of an amount \u2014 Q25\n5. Writing & simplifying ratios \u2014 Q29b\n6. Coordinates & midpoints \u2014 Q14/16a/16b\n7. Angles in polygons \u2014 Q10\n8. Averages & range from a list \u2014 Q12\n9. Mean problems (missing values, combined) \u2014 Q12",
+[
+"neg",
+"estim",
+"fdp",
+"pct_amt",
+"ratio_simp",
+"coords",
+"polygons",
+"avg_list",
+"avg_prob"
+]
+],
+"P1_N24": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Place value & ordering numbers \u2014 Q5\n2. Negative numbers \u2014 Q13\n3. Laws of indices \u2014 Q1c\n4. Percentage of an amount \u2014 Q11\n5. Listing outcomes & product rule \u2014 Q9a\n6. Forming & solving equations \u2014 Q6\n7. Gradient & equations of straight lines \u2014 Q18\n8. Scale drawings & maps \u2014 Q16\n9. Measuring & reading scales \u2014 Q16\n10. Sample space diagrams \u2014 Q9",
+[
+"place",
+"neg",
+"idx",
+"pct_amt",
+"counting",
+"form_eq",
+"line_mxc",
+"scale",
+"measure",
+"sample_space"
+]
+],
+"P2_J17": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Calculating with decimals \u2014 Q5a\n2. HCF & LCM \u2014 Q2\n3. Writing & simplifying ratios \u2014 Q19\n4. Exchange rates & unit conversions given a rate \u2014 Q14\n5. Forming & solving equations \u2014 Q25\n6. Measuring & reading scales \u2014 Q8c",
+[
+"decimals",
+"hcf_lcm",
+"ratio_simp",
+"exchange",
+"form_eq",
+"measure"
+]
+],
+"P2_J18": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Written methods (+ \u2212 \u00d7 \u00f7) \u2014 Q11/5/8\n2. Laws of indices \u2014 Q3\n3. Converting fractions, decimals & % \u2014 Q2\n4. Sharing in a ratio \u2014 Q26\n5. Properties of 2D shapes \u2014 Q16a\n6. Measuring & reading scales \u2014 Q17b\n7. Averages & range from a list \u2014 Q6a\n8. Averages from frequency tables \u2014 Q6a",
+[
+"written",
+"idx",
+"fdp",
+"ratio_share",
+"shape_props",
+"measure",
+"avg_list",
+"avg_table"
+]
+],
+"P2_J19": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Written methods (+ \u2212 \u00d7 \u00f7) \u2014 Q17b/7/9\n2. Rounding (dp, sf, nearest) \u2014 Q6b\n3. Fraction arithmetic (+ \u2212 \u00d7 \u00f7) \u2014 Q26\n4. Writing & simplifying ratios \u2014 Q27\n5. Ratio problems: one part given \u2014 Q22\n6. Inequalities on number lines \u2014 Q24\n7. Simultaneous equations \u2014 Q16c\n8. Frequency polygons & grouped data \u2014 Q23a\n9. Sampling & data collection \u2014 Q23a",
+[
+"written",
+"round",
+"frac_arith",
+"ratio_simp",
+"ratio_part",
+"ineq_line",
+"simul",
+"freqpoly",
+"sampling"
+]
+],
+"P2_J20": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Calculating with decimals \u2014 Q13/15/18/29\n2. One amount as a percentage of another \u2014 Q28/9a\n3. Direct proportion & recipes \u2014 Q13/15\n4. Factorising quadratics \u2014 Q22a\n5. Forming & solving equations \u2014 Q21\n6. Solving quadratics by factorising \u2014 Q22a\n7. Reflections \u2014 Q17a/17b\n8. Rotations \u2014 Q17a/17b\n9. Translations \u2014 Q17a/17b\n10. Enlargements \u2014 Q17a/17b\nExtra: Q17a and Q17b: which transformation type is each (reflection, rotation, translation or enlargement)?",
+[
+"decimals",
+"pct_of",
+"proportion",
+"factq",
+"form_eq",
+"quad_solve",
+"reflect",
+"rotate",
+"translate",
+"enlarge"
+]
+],
+"P2_J21": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Calculating with decimals \u2014 Q12b\n2. Fraction arithmetic (+ \u2212 \u00d7 \u00f7) \u2014 Q17\n3. Ratio problems: one part given \u2014 Q17\n4. Forming & solving equations \u2014 Q2\n5. Writing expressions & formulae \u2014 Q4\n6. Special sequences (Fibonacci, geometric) \u2014 Q23\n7. Algebraic reasoning (odd/even, show that) \u2014 Q28\n8. Enlargements \u2014 Q26\nExtra: Q26: which transformation type (reflection, rotation, translation or enlargement)? Q30: what skill is it (circle theorem, Pythagoras, angles)?",
+[
+"decimals",
+"frac_arith",
+"ratio_part",
+"form_eq",
+"form_expr",
+"seq_special",
+"alg_reason",
+"enlarge"
+]
+],
+"P2_J22": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Calculating with decimals \u2014 Q13\n2. Laws of indices \u2014 Q14\n3. Ratios and fractions \u2014 Q18\n4. Solving inequalities \u2014 Q17a\n5. Pythagoras \u2014 Q27\n6. Averages & range from a list \u2014 Q8\nExtra: Q27: does it need Pythagoras?",
+[
+"decimals",
+"idx",
+"ratio_frac",
+"ineq_solve",
+"pythag",
+"avg_list"
+]
+],
+"P2_J23": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Place value & ordering numbers \u2014 Q1\n2. Written methods (+ \u2212 \u00d7 \u00f7) \u2014 Q5a\n3. Order of operations (BIDMAS) \u2014 Q11c\n4. One amount as a fraction of another \u2014 Q10c\n5. Ratio problems: one part given \u2014 Q17\n6. Direct proportion & recipes \u2014 Q23\n7. Properties of 2D shapes \u2014 Q3c\n8. Measuring & reading scales \u2014 Q1a/1b",
+[
+"place",
+"written",
+"bidmas",
+"one_of",
+"ratio_part",
+"proportion",
+"shape_props",
+"measure"
+]
+],
+"P2_J24": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Calculating with decimals \u2014 Q10a/10b/4a/4b\n2. Factors, multiples & primes \u2014 Q12\n3. Solving linear equations \u2014 Q8b\n4. Recognising graph shapes \u2014 Q23b",
+[
+"decimals",
+"factors",
+"solve",
+"graph_shape"
+]
+],
+"P2_J25": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Written methods (+ \u2212 \u00d7 \u00f7) \u2014 Q17/5\n2. Calculating with decimals \u2014 Q20b/22\n3. Rounding (dp, sf, nearest) \u2014 Q22\n4. Estimation \u2014 Q20b\n5. Expanding double brackets \u2014 Q11\n6. Writing expressions & formulae \u2014 Q14\n7. Expression, equation, formula, identity \u2014 Q14\n8. Algebraic reasoning (odd/even, show that) \u2014 Q11\n9. Measuring & reading scales \u2014 Q3b",
+[
+"written",
+"decimals",
+"round",
+"estim",
+"expand2",
+"form_expr",
+"vocab",
+"alg_reason",
+"measure"
+]
+],
+"P2_N17": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Negative numbers \u2014 Q17a/17b\n2. Rounding (dp, sf, nearest) \u2014 Q13b\n3. Laws of indices \u2014 Q5a\n4. Fraction arithmetic (+ \u2212 \u00d7 \u00f7) \u2014 Q13a\n5. Sequences: next terms & term-to-term \u2014 Q28\n6. Special sequences (Fibonacci, geometric) \u2014 Q28\n7. Real-life & conversion graphs \u2014 Q25a\n8. Rotations \u2014 Q24\n9. Two-way tables \u2014 Q14\n10. Averages from frequency tables \u2014 Q14a\n11. Reading & completing tables, tallies \u2014 Q14a/14b/21a\n12. Sampling & data collection \u2014 Q23\nExtra: Q24: which transformation type?",
+[
+"neg",
+"round",
+"idx",
+"frac_arith",
+"seq_next",
+"seq_special",
+"realgraph",
+"rotate",
+"twoway",
+"avg_table",
+"tables",
+"sampling"
+]
+],
+"P2_N18": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Written methods (+ \u2212 \u00d7 \u00f7) \u2014 Q18b/26/6a\n2. Calculating with decimals \u2014 Q11b/24/26/5/6a\n3. Order of operations (BIDMAS) \u2014 Q26\n4. Laws of indices \u2014 Q27\n5. Fraction arithmetic (+ \u2212 \u00d7 \u00f7) \u2014 Q9b\n6. One amount as a fraction of another \u2014 Q9b\n7. Sharing in a ratio \u2014 Q18a\n8. Ratio problems: one part given \u2014 Q18a\n9. Exchange rates & unit conversions given a rate \u2014 Q11b\n10. Expanding single brackets \u2014 Q20\n11. Forming & solving equations \u2014 Q15a\n12. Expression, equation, formula, identity \u2014 Q20\n13. Plotting straight-line graphs \u2014 Q14\n14. Gradient & equations of straight lines \u2014 Q7c\n15. Properties of 2D shapes \u2014 Q7c\n16. Area of trapezia & compound shapes \u2014 Q23\n17. Parts of a circle \u2014 Q17\n18. Reading & completing tables, tallies \u2014 Q9b\nExtra: Q20: is it expanding single brackets, double brackets, or an identity?",
+[
+"written",
+"decimals",
+"bidmas",
+"idx",
+"frac_arith",
+"one_of",
+"ratio_share",
+"ratio_part",
+"exchange",
+"expand1",
+"form_eq",
+"vocab",
+"line_plot",
+"line_mxc",
+"shape_props",
+"area_trap",
+"circle_parts",
+"tables"
+]
+],
+"P2_N19": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Written methods (+ \u2212 \u00d7 \u00f7) \u2014 Q11\n2. Laws of indices \u2014 Q17\n3. Fraction arithmetic (+ \u2212 \u00d7 \u00f7) \u2014 Q30/7c\n4. Expression, equation, formula, identity \u2014 Q27\n5. Congruence \u2014 Q19\n6. Column vectors \u2014 Q30\n7. Sample space diagrams \u2014 Q12",
+[
+"written",
+"idx",
+"frac_arith",
+"vocab",
+"congruent",
+"vectors",
+"sample_space"
+]
+],
+"P2_N22": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Estimation \u2014 Q18b\n2. Time & timetables \u2014 Q12a/25b\n3. Properties of 2D shapes \u2014 Q13",
+[
+"estim",
+"time",
+"shape_props"
+]
+],
+"P2_N23": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Calculating with decimals \u2014 Q14/23/5/6\n2. Time & timetables \u2014 Q27\n3. Reflections \u2014 Q19\n4. Rotations \u2014 Q19\n5. Translations \u2014 Q19\n6. Enlargements \u2014 Q19\nExtra: Q19: which transformation type?",
+[
+"decimals",
+"time",
+"reflect",
+"rotate",
+"translate",
+"enlarge"
+]
+],
+"P2_N24": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Negative numbers \u2014 Q12a\n2. Order of operations (BIDMAS) \u2014 Q12a\n3. Solving inequalities \u2014 Q11\n4. Basic probability & probability scale \u2014 Q20b\n5. Reading & completing tables, tallies \u2014 Q7",
+[
+"neg",
+"bidmas",
+"ineq_solve",
+"prob",
+"tables"
+]
+],
+"P3_J17": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Calculating with decimals \u2014 Q18\n2. Order of operations (BIDMAS) \u2014 Q19b\n3. Laws of indices \u2014 Q5a\n4. Simplifying & comparing fractions \u2014 Q3\n5. Listing outcomes & product rule \u2014 Q19\n6. Inequalities on number lines \u2014 Q27\n7. 3D shapes, faces, edges & nets \u2014 Q14a/14b",
+[
+"decimals",
+"bidmas",
+"idx",
+"frac_simp",
+"counting",
+"ineq_line",
+"shapes3d"
+]
+],
+"P3_J18": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Written methods (+ \u2212 \u00d7 \u00f7) \u2014 Q12b/15/6\n2. Negative numbers \u2014 Q30a\n3. Fraction arithmetic (+ \u2212 \u00d7 \u00f7) \u2014 Q24/30a\n4. Fraction of an amount \u2014 Q5a\n5. Converting fractions, decimals & % \u2014 Q12a/5\n6. One amount as a fraction of another \u2014 Q12a\n7. Percentage of an amount \u2014 Q5b\n8. One amount as a percentage of another \u2014 Q12a\n9. Algebraic reasoning (odd/even, show that) \u2014 Q22a/30b\n10. Constructions & loci \u2014 Q16",
+[
+"written",
+"neg",
+"frac_arith",
+"frac_amt",
+"fdp",
+"one_of",
+"pct_amt",
+"pct_of",
+"alg_reason",
+"construct"
+]
+],
+"P3_J19": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Written methods (+ \u2212 \u00d7 \u00f7) \u2014 Q23/7/9\n2. Negative numbers \u2014 Q22b\n3. Rounding (dp, sf, nearest) \u2014 Q21\n4. Ratio problems: one part given \u2014 Q27\n5. Exchange rates & unit conversions given a rate \u2014 Q14",
+[
+"written",
+"neg",
+"round",
+"ratio_part",
+"exchange"
+]
+],
+"P3_J20": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Calculating with decimals \u2014 Q13/14a\n2. Time & timetables \u2014 Q25\n3. Error intervals \u2014 Q20\n4. Forming & solving equations \u2014 Q6\n5. Sample space diagrams \u2014 Q8",
+[
+"decimals",
+"time",
+"error_int",
+"form_eq",
+"sample_space"
+]
+],
+"P3_J21": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Calculating with decimals \u2014 Q14b/23/5\n2. Estimation \u2014 Q12\n3. One amount as a percentage of another \u2014 Q30\n4. Writing & simplifying ratios \u2014 Q23/24\n5. Best buys \u2014 Q10\n6. Speed, distance & time \u2014 Q14b\n7. Density & pressure \u2014 Q27\n8. Error intervals \u2014 Q22\n9. Writing expressions & formulae \u2014 Q19\n10. Solving inequalities \u2014 Q20\n11. Coordinates & midpoints \u2014 Q11a\n12. Measuring & reading scales \u2014 Q16b\n13. Averages & range from a list \u2014 Q28",
+[
+"decimals",
+"estim",
+"pct_of",
+"ratio_simp",
+"bestbuy",
+"speed",
+"density",
+"error_int",
+"form_expr",
+"ineq_solve",
+"coords",
+"measure",
+"avg_list"
+]
+],
+"P3_J22": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Calculating with decimals \u2014 Q8\n2. Estimation \u2014 Q15a\n3. Forming & solving equations \u2014 Q25/6\n4. Plotting straight-line graphs \u2014 Q19a\n5. Real-life & conversion graphs \u2014 Q19\n6. Volume of cuboids & prisms \u2014 Q16",
+[
+"decimals",
+"estim",
+"form_eq",
+"line_plot",
+"realgraph",
+"volume"
+]
+],
+"P3_J23": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Rounding (dp, sf, nearest) \u2014 Q24a\n2. Forming & solving equations \u2014 Q15/16\n3. Writing expressions & formulae \u2014 Q14\n4. Rearranging formulae \u2014 Q16\n5. Expression, equation, formula, identity \u2014 Q14",
+[
+"round",
+"form_eq",
+"form_expr",
+"rearr",
+"vocab"
+]
+],
+"P3_J24": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Calculating with decimals \u2014 Q16/22/24a/5/8\n2. Ratio problems: one part given \u2014 Q17c\n3. Time & timetables \u2014 Q24a\n4. Solving linear equations \u2014 Q15/22/7c\n5. Bar charts & vertical line charts \u2014 Q1",
+[
+"decimals",
+"ratio_part",
+"time",
+"solve",
+"bar"
+]
+],
+"P3_J25": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Written methods (+ \u2212 \u00d7 \u00f7) \u2014 Q11\n2. Calculating with decimals \u2014 Q9b\n3. Estimation \u2014 Q23\n4. Sample space diagrams \u2014 Q3",
+[
+"written",
+"decimals",
+"estim",
+"sample_space"
+]
+],
+"P3_N17": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Written methods (+ \u2212 \u00d7 \u00f7) \u2014 Q16/9\n2. Negative numbers \u2014 Q12c\n3. Simplifying & comparing fractions \u2014 Q16\n4. Fraction arithmetic (+ \u2212 \u00d7 \u00f7) \u2014 Q16\n5. One amount as a fraction of another \u2014 Q6b\n6. Solving inequalities \u2014 Q18\n7. Algebraic reasoning (odd/even, show that) \u2014 Q10/23\n8. Angles in parallel lines \u2014 Q22\n9. Probabilities that sum to 1 \u2014 Q11",
+[
+"written",
+"neg",
+"frac_simp",
+"frac_arith",
+"one_of",
+"ineq_solve",
+"alg_reason",
+"angle_par",
+"prob_sum"
+]
+],
+"P3_N18": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Written methods (+ \u2212 \u00d7 \u00f7) \u2014 Q16/8\n2. Calculating with decimals \u2014 Q16/18/25/27/8/9c\n3. Forming & solving equations \u2014 Q23/7\n4. Function machines \u2014 Q14b\n5. Algebraic reasoning (odd/even, show that) \u2014 Q22\n6. Rotations \u2014 Q15\n7. Enlargements \u2014 Q15\n8. Column vectors \u2014 Q20\nExtra: Q15: which transformation type?",
+[
+"written",
+"decimals",
+"form_eq",
+"functions",
+"alg_reason",
+"rotate",
+"enlarge",
+"vectors"
+]
+],
+"P3_N19": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Place value & ordering numbers \u2014 Q8\n2. Calculating with decimals \u2014 Q12/13/30/5b/7\n3. Fraction of an amount \u2014 Q25a\n4. Sharing in a ratio \u2014 Q10\n5. Writing expressions & formulae \u2014 Q19\n6. Reading & completing tables, tallies \u2014 Q15",
+[
+"place",
+"decimals",
+"frac_amt",
+"ratio_share",
+"form_expr",
+"tables"
+]
+],
+"P3_N22": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Simplifying & comparing fractions \u2014 Q8\n2. Writing expressions & formulae \u2014 Q13/2\n3. Solving inequalities \u2014 Q19\n4. Special sequences (Fibonacci, geometric) \u2014 Q25b\n5. Algebraic reasoning (odd/even, show that) \u2014 Q10c/25b\n6. Area of rectangles, triangles & parallelograms \u2014 Q22",
+[
+"frac_simp",
+"form_expr",
+"ineq_solve",
+"seq_special",
+"alg_reason",
+"area"
+]
+],
+"P3_N23": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Calculating with decimals \u2014 Q10/16\n2. Laws of indices \u2014 Q11b\n3. Simplifying & comparing fractions \u2014 Q16\n4. nth term of linear sequences \u2014 Q17\n5. Measuring & reading scales \u2014 Q14\n6. Probabilities that sum to 1 \u2014 Q13b/24a\n7. Averages from frequency tables \u2014 Q20\n8. Frequency polygons & grouped data \u2014 Q20",
+[
+"decimals",
+"idx",
+"frac_simp",
+"seq_nth",
+"measure",
+"prob_sum",
+"avg_table",
+"freqpoly"
+]
+],
+"P3_N24": [
+"For each numbered claim below, answer YES or NO: is the named skill genuinely ASSESSED in that question (i.e. a mark depends on it), rather than just incidental arithmetic? Reply as a compact list '1 YES, 2 NO, ...' then one line per extra question if any.\n1. Negative numbers \u2014 Q4a\n2. Simplifying & comparing fractions \u2014 Q4b\n3. One amount as a fraction of another \u2014 Q14c\n4. Simple & compound interest \u2014 Q16\n5. Ratios and fractions \u2014 Q15\n6. Expression, equation, formula, identity \u2014 Q17\nExtra: Q11a and 11b: what is drawn or completed?",
+[
+"neg",
+"frac_simp",
+"one_of",
+"interest",
+"ratio_frac",
+"vocab"
+]
+]
+}

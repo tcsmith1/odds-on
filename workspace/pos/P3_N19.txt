@@ -1,0 +1,28 @@
+1|1|relative frequency
+2|1|gradient of straight line
+3|1|expanding double brackets
+4|1|rounding error intervals
+5|3|simultaneous linear equations
+6|4|best-value tile packs; tiling reasoning
+7|3|ruler and compass construction
+8|5|probability with glasses
+9|3|pie chart angles
+10|1|density change
+11|3|cube roots and reciprocals
+12|3|piecewise pay rates
+13|4|hypothesis and sampling bias
+14|3|plotting cubic graph
+15|4|income tax bands
+16|4|combinations counting
+17|2|function evaluation
+18|1|quadratic roots
+19|3|cuboid trigonometry
+20|1|circle radius Pythagoras
+21|4|volume ratios
+22|2|quadratic coefficients
+23|1|ratio as fraction
+24|3|single transformation description
+25|4|speed-time graph distance
+26|8|sail area and angles
+27|3|vectors and parallel lines
+28|4|function composition and inverse

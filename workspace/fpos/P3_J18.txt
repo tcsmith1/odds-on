@@ -1,0 +1,30 @@
+1|1|place value
+2|1|solving linear equations
+3|1|line symmetry
+4|1|units of length
+5|2|shading fractions and percentages
+6|3|cost comparison and savings
+7|3|algebraic expression interpretation
+8|2|banknote combinations
+9|3|probability and permutations
+10|3|scale drawings
+11|1|reasoning about proportion
+12|6|proportion and profit
+13|3|average speed
+14|2|triangle area
+15|3|integer problem solving
+16|2|accurate construction of triangles
+17|1|simplifying algebra
+18|1|multiples and cycles
+19|5|pie charts
+20|1|probability complement
+21|1|rearranging formulae
+22|6|sequences and rules
+23|2|Venn diagram criticism
+24|4|factors and multiples
+25|3|similar shapes
+26|4|compound interest
+27|5|parallel lines and gradient
+28|3|reverse percentages
+29|3|nth term sequences
+30|4|column vector operations

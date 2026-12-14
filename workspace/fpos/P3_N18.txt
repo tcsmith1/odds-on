@@ -1,0 +1,29 @@
+1|1|unit conversion mm and cm
+2|1|pie chart angles
+3|1|lines of symmetry
+4|1|decimal to fraction
+5|2|solving linear equations
+6|3|scale drawing
+7|3|number sums reasoning
+8|5|profit with costs
+9|7|range median commission
+10|4|probability spinner
+11|1|cube numbers
+12|1|time conversion
+13|3|area and square roots
+14|4|term-to-term sequences
+15|3|describing transformations
+16|4|fuel cost and mileage
+17|3|map scale distance
+18|3|mean average
+19|3|ratio and fractions
+20|1|translation vector direction
+21|2|error intervals
+22|3|prime numbers algebra
+23|4|simultaneous equations money
+24|4|time series graph
+25|3|percentage compound repayment
+26|1|quadratic turning point
+27|5|perimeter with semicircles
+28|2|solving linear inequalities
+29|2|right-angled trigonometry

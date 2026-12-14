@@ -1,0 +1,24 @@
+1|2|reciprocals of fractions
+2|3|reading line graph estimates
+3|4|plans and elevations
+4|3|rounding bounds and affordability
+5|2|linear formula from context
+6|5|best value comparison percentages
+7|4|ratio and teacher numbers
+8|4|coordinates of triangle vertices
+9|2|remainders and divisibility
+10|3|speed-time graph plotting
+11|2|factorising algebraic expressions
+12|4|compound percentage growth
+13|2|probability without replacement
+14|6|tree diagrams conditional probability
+15|3|equation transformations under doubling
+16|3|rearranging formulas
+17|4|direct proportion and time
+18|4|histograms with frequency data
+19|3|sine rule
+20|2|factorising quadratics
+21|3|probability without replacement
+22|4|sphere volume and density
+23|3|indices and exponential models
+24|5|quadratic and linear intersection

@@ -1,0 +1,360 @@
+Unit (H),Topic,Sparx Topic Code
+1,Using number lines,U922
+1,Understanding and ordering integers,U600
+1,Adding and subtracting integers,U417
+1,Using a written method to multiply integers,U127
+1,Using a written method to divide integers,U453
+1,Ordering negative numbers,U947
+1,Adding and subtracting with negative numbers,U742
+1,Multiplying and dividing with negative numbers,U548
+1,Using the correct order of operations,U976
+2,Interpreting frequency tables and two-way tables,U981
+2,Interpreting frequency tables with grouped data,U312
+2,Drawing and interpreting tally charts,U653
+2,Drawing and interpreting pictograms,U506
+2,Drawing bar charts,U363
+2,Interpreting bar charts,U557
+2,Drawing pie charts,U508
+2,Interpreting pie charts,U172
+2,Drawing line graphs,U590
+2,Interpreting line graphs,U193
+2,Drawing and interpreting frequency polygons,U840
+2,Types of data,U322
+2,Designing and using questionnaires,U911
+2,Collecting and recording data using tables,U120
+2,Drawing histograms with equal class widths,U185
+2,Drawing histograms with unequal class widths,U814
+2,Interpreting histograms,U983
+2,Calculating averages from histograms,U267
+2,Drawing cumulative frequency graphs,U182
+2,Interpreting cumulative frequency graphs,U642
+2,Capture-recapture,U328
+3,Calculating the range,U526
+3,Calculating the median,U456
+3,Finding the mode,U260
+3,Calculating the mean,U291
+3,Finding averages from frequency tables,U569
+3,Finding averages from diagrams,U854
+3,Finding averages from grouped data,U877
+3,Choosing suitable averages and solving problems,U717
+3,Plotting scatter graphs,U199
+3,Interpreting scatter graphs,U277
+3,Using lines of best fit,U128
+3,Presenting data and making conclusions,U571
+3,Comparing populations using diagrams,U520
+3,Sampling and bias,U162
+3,Drawing box plots,U879
+3,Interpreting box plots,U837
+3,Comparing populations using box plots and cumulative frequency graphs,U507
+4,Finding factors and using divisibility tests,U211
+4,Finding the lowest common multiple (LCM),U751
+4,Finding the highest common factor (HCF),U529
+4,Finding prime numbers,U236
+4,Prime factor decomposition,U739
+4,Finding the HCF and LCM using prime factor decomposition,U250
+5,Finding fractions of shapes,U679
+5,Constructing fractions,U163
+5,Finding equivalent fractions,U704
+5,Simplifying fractions,U646
+5,Ordering fractions,U746
+5,Adding and subtracting fractions,U736
+5,Converting between mixed numbers and improper fractions,U692
+5,Adding and subtracting mixed numbers,U793
+5,Ordering fractions and mixed numbers,U439
+5,Multiplying fractions,U475
+5,Multiplying with mixed numbers,U224
+5,Dividing fractions,U544
+5,Dividing with mixed numbers,U538
+5,Problem solving: Fractions and mixed numbers,U874
+5,Finding fractions of amounts without a calculator,U881
+5,Finding fractions of amounts with a calculator,U916
+6,Understanding and ordering decimals,U435
+6,Adding and subtracting decimals,U478
+6,Multiplying and dividing with place value,U735
+6,Using a written method to multiply decimals,U293
+6,Using a written method to divide with decimals,U868
+6,Using a calculator,U926
+6,Converting fractions to recurring decimals,U550
+6,Converting recurring decimals to fractions,U689
+7,Using algebraic notation,U613
+7,Substituting into expressions,U201
+7,Simplifying expressions by collecting like terms,U105
+7,Expanding single brackets,U179
+7,Factorising into one bracket,U365
+8,Line and shape properties,U121
+8,Symmetry,U849
+8,Properties of 3D shapes,U719
+8,Angles in triangles,U628
+8,Angles in quadrilaterals,U732
+9,"Understanding, measuring and drawing angles",U447
+9,Angles on a line and about a point,U390
+9,Vertically opposite angles,U730
+9,Combining angle facts ,U655
+9,Angles on parallel lines,U826
+9,Using quadrilateral properties to find angles,U329
+9,Angles in polygons,U427
+9,Geometric proofs with angle facts,U471
+6.5,Y10 Assessment 1,
+10,Mixed problems: Finding the area and perimeter of simple shapes,U993
+10,Finding the perimeter of compound shapes,U351
+10,Problem solving: Area and perimeter of rectangles and compound shapes (Foundation) ,U226
+10,Identifying parts of circles,U767
+10,Finding the circumference of circles,U604
+10,Finding the arc length of sectors,U221
+11,Finding the area of compound shapes,U970
+11,Finding the area of triangles,U945
+11,Finding the area of compound shapes containing triangles,U575
+11,Finding the area of parallelograms,U424
+11,Finding the area of trapeziums,U265
+11,"Problem solving: Area of triangles, parallelograms and trapeziums (Foundation)",U343
+11,Finding the area of circles,U950
+11,Finding the area of sectors,U373
+11,Problem solving: Area and perimeter of rectangles and compound shapes (Higher) ,U934
+11,"Problem solving: Area of triangles, parallelograms and trapeziums (Higher) ",U904
+12,Rounding integers,U480
+12,Rounding decimals,U298
+12,Rounding integers using significant figures,U731
+12,Rounding decimals using significant figures,U965
+12,Estimating calculations,U225
+12,Truncating decimals,U108
+12,Finding error intervals,U657
+12,Finding error intervals for truncated numbers,U301
+12,Finding bounds for calculations,U587
+13,"Converting between fractions, decimals and percentages",U888
+13,"Ordering fractions, decimals and percentages",U594
+13,Writing numbers as percentages of other numbers,U925
+13,Finding percentages of amounts without a calculator,U554
+13,Finding percentages of amounts with a calculator,U349
+13,Percentage change without a calculator,U773
+13,Percentage change with a calculator,U671
+13,Finding original values in percentage calculations,U286
+13,Finding the percentage an amount has been changed by,U278
+14,Calculating with roots and powers,U851
+14,Index rules with positive indices,U235
+14,Index rules with negative indices,U694
+14,Simplifying expressions using index laws,U662
+14,Estimating roots and powers,U299
+14,Indices of the form $\frac{1}{a}$,U985
+14,Indices of the form $\frac{a}{b}$,U772
+15,Using standard form with positive indices,U330
+15,Using standard form with negative indices,U534
+15,Multiplying and dividing numbers in standard form,U264
+15,Adding and subtracting numbers in standard form,U290
+15,Standard form with a calculator,U161
+16,Expanding double brackets,U768
+16,Factorising quadratic expressions of the form $x^2+bx+c$,U178
+16,Factorising the difference of two squares,U963
+16,Simplifying algebraic fractions by cancelling common factors,U103
+16,Expanding triple brackets,U606
+16,Factorising quadratic expressions of the form $ax^2+bx+c$,U858
+16,Completing the square,U397
+16,Simplifying algebraic fractions by factorising into one bracket,U437
+16,Simplifying algebraic fractions by factorising into two brackets,U294
+16,Adding and subtracting algebraic fractions,U685
+16,Multiplying algebraic fractions,U457
+16,Dividing algebraic fractions,U824
+17,Solving equations with one step,U755
+17,Solving equations with two or more steps,U325
+17,Solving equations with the unknown on both sides,U870
+17,Solving equations with the unknown in the denominator,U505
+17,Constructing and solving equations,U599
+17,Factorising to solve quadratic equations of the form $x^2+bx+c=0$,U228
+17,Solving simultaneous equations using elimination,U760
+17,Solving simultaneous equations using substitution,U757
+17,Solving simultaneous equations graphically,U836
+17,Constructing and solving linear simultaneous equations,U137
+17,Factorising to solve quadratic equations of the form $ax^2+bx+c=0$,U960
+17,Solving quadratic equations by completing the square,U589
+17,Solving quadratic equations using the quadratic formula,U665
+17,Constructing and solving quadratic equations,U150
+17,Solving simultaneous equations involving quadratics,U547
+17,Solving simultaneous equations involving quadratics graphically ,U875
+17,Constructing and solving linear and quadratic simultaneous equations,U269
+17,Substituting into iterative formulae,U434
+17,Finding approximate solutions to equations using iteration,U168
+17.5,Y10 Assessment 2,
+18,Term-to-term rules,U213
+18,Substituting into position-to-term rules,U530
+18,Position-to-term rules for arithmetic sequences,U498
+18,Position-to-term rules for sequences of patterns,U978
+18,Special sequences,U680
+18,Position-to-term rules for geometric sequences,U958
+18,Position-to-term rules for quadratic sequences,U206
+18,Using recurrence relations,U171
+18,Substituting into composite functions,U895
+18,Finding composite functions,U448
+18,Finding inverse functions,U996
+19,Multiplying and dividing surds,U633
+19,Simplifying surds,U338
+19,Adding and subtracting surds,U872
+19,Expanding brackets with surds,U499
+19,Rationalising denominators containing a single term,U707
+19,Rationalising denominators containing two terms,U281
+20,Using probability phrases,U803
+20,Writing probabilities as fractions,U408
+20,"Writing probabilities as fractions, decimals and percentages",U510
+20,Probabilities of mutually exclusive events,U683
+20,Expected results from repeated experiments,U166
+20,Sample space diagrams,U104
+20,Venn diagrams,U476
+20,Frequency trees,U280
+20,Using the product rule for counting,U369
+21,Nets of 3D shapes,U761
+21,Plans and elevations,U743
+22,"Reading, converting and calculating with time",U902
+22,Estimating and measuring,U102
+22,"Converting units of length, mass and capacity",U388
+22,Converting units of area,U248
+22,Converting units of volume,U468
+22,"Problem solving: Converting units of length, area and volume",U663
+22,Using appropriate units ,U497
+22,Calculating with speed,U151
+22,Calculating with rates,U256
+22,Calculating with density,U910
+22,Calculating with pressure,U527
+22,Mixed problems: Calculating density and pressure,U842
+22,Drawing and interpreting scale diagrams,U257
+22,Measuring and drawing bearings,U525
+22,Calculating bearings,U107
+23,Substituting into algebraic formulae,U585
+23,Substituting into real-life formulae,U144
+23,Changing the subjects of formulae,U556
+23,Substituting into functions,U637
+24,Finding the surface area of cubes and cuboids,U929
+24,Finding the surface area of prisms,U259
+24,Finding the surface area of pyramids,U871
+24,"Mixed problems: Finding the surface area of cuboids, prisms and pyramids",U142
+24,Finding the surface area of cylinders,U464
+24,Finding the surface area of cones,U523
+24,Finding the surface area of spheres,U893
+24,Mixed problems: Finding the surface area of cones and spheres,U771
+24,Finding the surface area of frustums,U334
+24,Finding the surface area of composite shapes,U561
+24,Finding the volume of cubes and cuboids,U786
+24,Finding the volume of prisms,U174
+24,Finding the volume of pyramids,U484
+24,Finding the volume of cylinders,U915
+24,Finding the volume of cones,U116
+24,Finding the volume of spheres,U617
+24,Mixed problems: Finding the volume of cones and spheres,U426
+24,Finding the volume of frustums,U350
+24,Finding the volume of composite shapes,U543
+25,Venn diagrams with set notation,U748
+25,Using set notation,U296
+25,Tree diagrams for independent events,U558
+25,Tree diagrams for dependent events,U729
+25,Calculating experimental probabilities,U580
+25,Conditional probabilities from tables,U246
+25,Conditional probabilities from Venn diagrams,U699
+25,Using the conditional probability formula,U821
+25,Conditional probabilities from tree diagrams,U806
+26,Reading and drawing inequalities on number lines,U509
+26,Solving single inequalities,U759
+26,Solving inequalities with the unknown on both sides,U738
+26,Solving double inequalities,U145
+26,Constructing and solving inequalities,U337
+26,Graphs of linear inequalities,U747
+26,Solving quadratic inequalities,U133
+30.5,Y10 Assessment EoY,
+27,Writing and simplifying ratios,U687
+27,Using equivalent ratios to find unknown amounts,U753
+27,"Converting between ratios, fractions and percentages",U176
+27,Sharing amounts in a given ratio,U577
+27,Combining ratios,U921
+27,Calculating with ratios and algebra,U676
+27,Changing ratios,U865
+27,Problem solving: Sharing amounts in a given ratio (Higher),U595
+28,Solving direct proportion word problems,U721
+28,Solving inverse proportion word problems,U357
+28,Currency conversion,U610
+28,Interpreting direct proportion equations,U640
+28,Interpreting inverse proportion equations,U364
+28,Graphs of direct and inverse proportion,U238
+28,Constructing direct proportion equations,U407
+28,Constructing inverse proportion equations,U138
+29,Reading and plotting coordinates,U789
+29,Calculating midpoints,U933
+29,Solving shape problems involving coordinates,U889
+29,Plotting straight line graphs,U741
+29,Finding equations of straight line graphs,U315
+29,Interpreting equations of straight line graphs,U669
+29,Finding the equation of a straight line from its gradient and a point,U477
+29,Finding the equation of a straight line from two points on the line,U848
+29,Equations of parallel lines,U377
+29,Equations of parallel and perpendicular lines,U898
+30,Plotting linear real-life graphs,U652
+30,Using and interpreting linear real-life graphs,U638
+30,Finding equations of linear real-life graphs,U862
+30,Sketch graphs of water flows,U896
+30,Plotting distance-time graphs,U403
+30,Interpreting distance-time graphs,U914
+30,Calculating speed from distance-time graphs,U462
+30,Plotting distance-time graphs using speeds,U966
+30,Plotting velocity-time graphs,U937
+30,Calculating acceleration from velocity-time graphs,U562
+30,Estimating gradients of non-linear graphs using tangents,U800
+30,Estimating areas under non-linear graphs,U882
+30,Calculating distances from velocity-time graphs,U611
+31,Angles subtended at the centre or circumference of a circle ,U459
+31,Angles in segments and cyclic quadrilaterals,U251
+31,Circle theorems for chords and tangents,U489
+31,Alternate segment theorem,U130
+31,Mixed problems: Circle theorems,U808
+31,Proving the circle theorems,U807
+32,Understanding column vectors,U632
+32,Adding and subtracting column vectors,U903
+32,Multiplying column vectors by a scalar,U564
+32,Solving geometric problems using vectors,U781
+32,Identifying parallel vectors,U660
+32,Geometric proofs with vectors,U560
+33,Translation,U196
+33,Reflection,U799
+33,Rotation,U696
+34,Using a pair of compasses,U678
+34,Constructing triangles,U187
+34,Constructing bisectors of angles,U787
+34,Constructing perpendicular bisectors and lines,U245
+34,Mixed problems: Constructing bisectors and perpendicular lines,U979
+34,Constructing loci,U820
+34.5,Y11 Assessment 1,
+35,Understanding similarity ,U551
+35,Enlargement by a positive scale factor,U519
+35,Combining transformations,U766
+35,Finding the perimeter and area of similar shapes,U630
+35,Finding the surface area and volume of similar shapes,U110
+35,Enlargement by a positive or negative scale factor,U134
+36,Understanding congruence ,U790
+36,Mixed problems: Understanding similarity and congruence ,U112
+36,Congruent triangles,U866
+36,Finding unknown sides in similar shapes,U578
+36,Geometric proofs with congruence and similarity,U887
+37,Using Pythagoras' theorem in 2D,U385
+37,Using Pythagoras' theorem in 3D,U541
+38,"Understanding sin, cos and tan",U605
+38,Finding unknown sides in right-angled triangles,U283
+38,Finding unknown angles in right-angled triangles,U545
+38,Using the exact values of trigonometric ratios,U627
+38,Angles of elevation and depression,U967
+38,Calculating with trigonometry and bearings,U164
+38,Using the exact values of trigonometric ratios (Higher),U319
+38,Trigonometry in 3D shapes,U170
+38,Graphs of trigonometric functions,U450
+38,The sine rule,U952
+38,The cosine rule,U591
+38,The area rule,U592
+39,Solving quadratic equations graphically,U601
+39,Plotting graphs of quadratic functions,U989
+39,Interpreting graphs of quadratic functions,U667
+39,Graphs of cubic functions,U980
+39,Graphs of reciprocal functions,U593
+39,Finding the turning point of a quadratic graph by completing the square,U769
+39,Graphs of exponential functions,U229
+39,Equations of circles and tangents,U567
+40,Simple interest calculations,U533
+40,Compound interest calculations,U332
+40,Growth and decay,U988
+40.5,Y11 Assessment Mock I,
+41,Translating graphs,U598
+41,Reflecting graphs,U487
+41,Transforming graphs,U455
+41.5,Y11 Assessment Mock II,

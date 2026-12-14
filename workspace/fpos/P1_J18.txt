@@ -1,0 +1,32 @@
+1|1|mixed number multiplication
+2|1|ordering negative numbers
+3|1|simplifying algebraic products
+4|1|similar shapes
+5|2|percentage of quantity
+6|3|fraction decimal conversion
+7|2|fraction of area
+8|2|sharing in ratio
+9|2|time zone calculations
+10|4|median and mean
+11|6|coach trip profit
+12|4|decimal arithmetic
+13|5|probability from spinner scores
+14|3|work rate proportion
+15|2|comparing algebraic expressions
+16|1|line equation coordinates
+17|1|odd and even numbers
+18|1|map scale ratio
+19|1|fraction percentage comparison
+20|3|order of operations
+21|4|reflection and rotation
+22|3|ratio of wins
+23|3|counting cubes from views
+24|3|dividing in ratio
+25|3|fraction of heights
+26|3|coordinates on a line
+27|2|relative frequency and bias
+28|2|solving linear inequality
+29|3|range with mixed numbers
+30|2|inverse proportion table
+31|4|perimeter of rectangles
+32|2|ordering standard form

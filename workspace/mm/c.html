@@ -1,0 +1,42 @@
+<html><head><meta charset=utf-8><style>
+@font-face{font-family:'Space Grotesk';font-weight:700;src:url('file:///home/claude/kt/pdf/node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-700-normal.woff2')}
+@page{size:794px 1123px;margin:0} body{margin:0;font-family:Inter,'Helvetica Neue',Arial,sans-serif;color:#16181D}
+.pg{width:794px;height:1123px;box-sizing:border-box;padding:36px 46px 28px;display:flex;flex-direction:column;gap:14px;page-break-after:always;overflow:hidden;position:relative}
+header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid #16181D;padding-bottom:10px;gap:16px}
+.kick{margin:0;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#4A4E57}
+h1{margin:0;font-family:'Space Grotesk',sans-serif;font-size:30px;line-height:1.05}
+.name{font-size:13px;color:#4A4E57;white-space:nowrap}
+.info{display:flex;gap:10px} .info div{background:#F1EFE8;border-radius:8px;padding:8px 12px;font-size:13px;line-height:1.4;flex:1}
+.q{display:grid;grid-template-columns:34px 1fr;gap:12px;border-top:1px solid #E4E2DA;padding-top:12px}
+.qn{width:30px;height:30px;border:2px solid #16181D;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.qb{display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:1.45} .qb p{margin:0}
+.part{display:grid;grid-template-columns:28px 1fr auto;gap:6px;align-items:start;margin-top:4px} .part>span:first-child{font-weight:600}
+.mk{font-weight:700;font-size:12.5px;white-space:nowrap} .mkrow{display:flex;justify-content:flex-end}
+.ans{align-self:flex-end;font-size:13.5px;font-weight:600;display:flex;align-items:flex-end;gap:8px;margin:6px 0 2px}
+.ans.nl::after{content:none;display:none}
+.bl{display:inline-block;width:100px;border-bottom:1.5px solid #16181D;height:22px}
+.ans::after{content:"";display:inline-block;width:170px;border-bottom:1.5px solid #16181D;height:22px}
+.space.s1{height:40px} .space.s2{height:80px} .space.s3{height:130px}
+.lines div{border-bottom:1px solid #9A9890;height:28px}
+.t{border-collapse:collapse;margin:4px 0 2px 28px} .t td{border:1.2px solid #16181D;height:30px;text-align:center;font-size:14px;padding:0 6px}
+.t td.h{background:#F1EFE8;font-weight:700} .t td.h:first-child{text-align:left}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;font-size:1.02em;line-height:1.18;margin:1px 3px} .fr .fr{font-size:.9em}
+.fr>span:first-child{border-bottom:1.2px solid currentColor;padding:0 2px}
+.fr>span:last-child{padding-top:3px}
+footer{margin-top:auto;display:flex;justify-content:space-between;font-size:11px;color:#4A4E57;border-top:1px solid #E4E2DA;padding-top:6px}
+.rt{white-space:nowrap;display:inline-flex;align-items:stretch;line-height:1.15}
+.rt .rs{display:inline-block;transform:scale(1,1.18);transform-origin:bottom;margin-right:-0.5px;padding-top:1px}
+.rt .rr{border-top:1.2px solid currentColor;padding:0 2px 0 1px;margin-top:1px}
+.cv{display:inline-flex;align-items:center;vertical-align:middle;margin:0 2px} .cv .pl{font-size:2.3em;font-weight:200;line-height:1;transform:scaleX(.7);margin-top:-3px} .cv .cvn{display:inline-flex;flex-direction:column;text-align:center;line-height:1.15;padding:0 1px}
+.res{border:2px solid #16181D;border-radius:10px;padding:9px 14px;display:flex;flex-direction:column;gap:4px;font-size:13px;line-height:1.4}
+.res h3{margin:0;font-family:'Space Grotesk',sans-serif;font-size:18px} .res table{border-collapse:collapse} .res td{padding:3px 10px 3px 0;vertical-align:top}
+.tot{margin-left:auto;font-weight:700;font-size:15px;border:2px solid #16181D;padding:6px 12px;border-radius:6px;white-space:nowrap}
+.ms{border-collapse:collapse;width:100%;font-size:11.5px;line-height:1.3} .ms td,.ms th{border:1px solid #C9C6BA;padding:3px 6px;vertical-align:top;text-align:left} .ms th{background:#F1EFE8} .ms .fr{font-size:.92em;line-height:1.05} .ms .fr>span:last-child{padding-top:1px}
+
+body{margin:0;background:#fff}
+.ans{display:block !important;width:1040px;padding:18px 26px;font-size:27px;line-height:1.45;color:#16181D;box-sizing:border-box}
+.ans::after{content:none !important} .ans ul{margin:0;padding-left:34px} .ans li{margin:8px 0}
+.ans svg{display:block;margin:4px auto 10px;zoom:1.9} .ans img{max-height:380px;width:auto !important;max-width:92%;display:block;margin:4px auto 10px}
+.ex{border-collapse:collapse;margin:6px auto 10px} .ex td{border:1.5px solid #16181D;text-align:center;padding:8px 14px;font-size:27px}
+.ex td.h{background:#F1EFE8;font-weight:700}
+</style></head><body><div class='ans' id='c'><img src="file:///home/claude/blurt/fig/e_curve.png" style="width:78%;display:block;margin:2px auto 4px"><ul><li>Gradient at a point: draw a <b>tangent</b> touching the curve there, then gradient = <span class="fr"><span>rise</span><span>run</span></span>. Use a big triangle.</li><li>Area: split into <b>trapezia</b> with equal widths and add them. Say whether it is an over- or underestimate (a curve that bends up gives an overestimate).</li><li>Units: gradient is a <b>rate</b> (y-units per x-unit). Area under a velocity–time graph is the distance.</li></ul></div></body></html>

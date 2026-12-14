@@ -1,0 +1,521 @@
+{
+ "1": {
+  "name": "Probability essentials",
+  "papers": 45,
+  "sittings": 15,
+  "p1": true,
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Sample space diagrams",
+    "ws": "Q1–4",
+    "q": [
+     "Two fair spinners are each numbered 1 to 4. Both are spun and the scores are added.",
+     "(a) Complete the sample space diagram.",
+     "(b) Work out P(total of 5)."
+    ],
+    "table": [
+     [
+      "+",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     [
+      "1",
+      "2",
+      "",
+      "",
+      ""
+     ],
+     [
+      "2",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "3",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "4",
+      "",
+      "",
+      "",
+      "8"
+     ]
+    ],
+    "a": [
+     "(a) 16 outcomes in the grid",
+     "(b) Totals of 5: 1+4, 2+3, 3+2, 4+1",
+     "!P(total of 5) = $\\dfrac{4}{16} = \\dfrac{1}{4}$"
+    ],
+    "note": "Count every cell in the grid: there are 16 equally likely outcomes, not 7 possible totals.",
+    "al": [
+     {
+      "text": "(a) 16 outcomes in the grid",
+      "final": false
+     },
+     {
+      "text": "(b) Totals of 5: 1+4, 2+3, 3+2, 4+1",
+      "final": false
+     },
+     {
+      "text": "P(total of 5) = $\\dfrac{4}{16} = \\dfrac{1}{4}$",
+      "final": true,
+      "img": "math/d292276540.png",
+      "w": 719,
+      "h": 175
+     }
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Probabilities add to 1, then expected outcomes",
+    "ws": "Q5–10",
+    "q": [
+     "The table shows the probabilities of a biased spinner landing on each colour.",
+     "(a) Work out the value of x.",
+     "(b) The spinner is spun 300 times. Estimate the number of times it lands on blue."
+    ],
+    "table": [
+     [
+      "Colour",
+      "Red",
+      "Blue",
+      "Green",
+      "Yellow"
+     ],
+     [
+      "Probability",
+      "0.15",
+      "0.4",
+      "0.3",
+      "x"
+     ]
+    ],
+    "a": [
+     "(a) x = 1 − (0.15 + 0.4 + 0.3)",
+     "!x = 0.15",
+     "!(b) 0.4 × 300 = 120 times"
+    ],
+    "note": "All the probabilities add up to 1. Expected number = probability × number of trials.",
+    "al": [
+     {
+      "text": "(a) x = 1 − (0.15 + 0.4 + 0.3)",
+      "final": false
+     },
+     {
+      "text": "x = 0.15",
+      "final": true
+     },
+     {
+      "text": "(b) 0.4 × 300 = 120 times",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Two-way tables",
+    "ws": "Q13–15, 21",
+    "q": [
+     "70 students either walk or take the bus to school. 32 of them are in Year 10. 19 of the Year 10 students walk. 30 students take the bus.",
+     "(a) Complete the two-way table.",
+     "(b) A Year 11 student is chosen at random. Work out the probability that they walk."
+    ],
+    "table": [
+     [
+      "",
+      "Walk",
+      "Bus",
+      "Total"
+     ],
+     [
+      "Year 10",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Year 11",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Total",
+      "",
+      "",
+      "70"
+     ]
+    ],
+    "a": [
+     "(a) Year 10: 19 walk, 13 bus (32)",
+     "Year 11: 21 walk, 17 bus (38)",
+     "Total: 40 walk, 30 bus",
+     "!(b) $\\dfrac{21}{38}$  (out of the 38 Year 11s)"
+    ],
+    "note": "'A Year 11 student is chosen' means the denominator is the Year 11 total, not 70.",
+    "al": [
+     {
+      "text": "(a) Year 10: 19 walk, 13 bus (32)",
+      "final": false
+     },
+     {
+      "text": "Year 11: 21 walk, 17 bus (38)",
+      "final": false
+     },
+     {
+      "text": "Total: 40 walk, 30 bus",
+      "final": false
+     },
+     {
+      "text": "(b) $\\dfrac{21}{38}$  (out of the 38 Year 11s)",
+      "final": true,
+      "img": "math/a6f9770fe5.png",
+      "w": 1070,
+      "h": 175
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Relative frequency",
+    "ws": "Q11–12, 16, 19–22",
+    "q": [
+     "A drawing pin is dropped. The table shows how often it landed point up.",
+     "(a) Write down the best estimate of P(point up). Give a reason.",
+     "(b) The pin is dropped 2000 times. Estimate how many times it lands point up."
+    ],
+    "table": [
+     [
+      "Number of drops",
+      "20",
+      "100",
+      "500"
+     ],
+     [
+      "Lands point up",
+      "12",
+      "54",
+      "265"
+     ]
+    ],
+    "a": [
+     "(a) 265 ÷ 500 = 0.53",
+     "!Best estimate: 0.53",
+     "Reason: it uses the most drops",
+     "!(b) 0.53 × 2000 = 1060 times"
+    ],
+    "note": "Relative frequency = frequency ÷ number of trials. More trials give a more reliable estimate.",
+    "al": [
+     {
+      "text": "(a) 265 ÷ 500 = 0.53",
+      "final": false
+     },
+     {
+      "text": "Best estimate: 0.53",
+      "final": true
+     },
+     {
+      "text": "Reason: it uses the most drops",
+      "final": false
+     },
+     {
+      "text": "(b) 0.53 × 2000 = 1060 times",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "AND and OR rules",
+    "ws": "Q23–27",
+    "q": [
+     "The probability that Ali's bus is late is 0.15. The probability that his train is late is 0.2. The two events are independent.",
+     "(a) Work out the probability that both are late.",
+     "(b) Work out the probability that exactly one of them is late."
+    ],
+    "a": [
+     "!(a) 0.15 × 0.2 = 0.03",
+     "(b) Only the bus late: 0.15 × 0.8 = 0.12",
+     "Only the train late: 0.85 × 0.2 = 0.17",
+     "!0.12 + 0.17 = 0.29"
+    ],
+    "note": "AND: multiply (independent events). OR: add the separate ways. 'Exactly one' has two ways.",
+    "al": [
+     {
+      "text": "(a) 0.15 × 0.2 = 0.03",
+      "final": true
+     },
+     {
+      "text": "(b) Only the bus late: 0.15 × 0.8 = 0.12",
+      "final": false
+     },
+     {
+      "text": "Only the train late: 0.85 × 0.2 = 0.17",
+      "final": false
+     },
+     {
+      "text": "0.12 + 0.17 = 0.29",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Problem solving: ratio to probability",
+    "ws": "Q29–34",
+    "q": [
+     "Bag A holds red and blue counters in the ratio 2 : 3. Bag B holds red and blue counters in the ratio 1 : 4.",
+     "In each game, one counter is taken at random from each bag, then both are put back. A game is won if both counters are red.",
+     "Estimate the number of wins in 150 games."
+    ],
+    "a": [
+     "P(red): bag A $\\dfrac{2}{5}$, bag B $\\dfrac{1}{5}$",
+     "P(both red) = $\\dfrac{2}{5} \\times \\dfrac{1}{5} = \\dfrac{2}{25}$",
+     "!$\\dfrac{2}{25} \\times 150 = 12$ wins"
+    ],
+    "note": "Turn each ratio into a probability first: 2 : 3 means 2 out of every 5 are red.",
+    "al": [
+     {
+      "text": "P(red): bag A $\\dfrac{2}{5}$, bag B $\\dfrac{1}{5}$",
+      "final": false,
+      "img": "math/c1db4d34bc.png",
+      "w": 821,
+      "h": 175
+     },
+     {
+      "text": "P(both red) = $\\dfrac{2}{5} \\times \\dfrac{1}{5} = \\dfrac{2}{25}$",
+      "final": false,
+      "img": "math/439a2ba65f.png",
+      "w": 814,
+      "h": 175
+     },
+     {
+      "text": "$\\dfrac{2}{25} \\times 150 = 12$ wins",
+      "final": true,
+      "img": "math/4877c65d1c.png",
+      "w": 634,
+      "h": 175
+     }
+    ]
+   }
+  ]
+ },
+ "2": {
+  "name": "Combining & changing ratios",
+  "papers": 37,
+  "sittings": 15,
+  "p1": true,
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Combine two ratios",
+    "ws": "Q1–6, 11",
+    "q": [
+     "a : b = 3 : 4 and b : c = 2 : 7",
+     "Find a : b : c"
+    ],
+    "a": [
+     "b is 4 and 2: make it 4 in both",
+     "b : c = 2 : 7 = 4 : 14",
+     "!a : b : c = 3 : 4 : 14"
+    ],
+    "note": "Make the shared letter the same number in both ratios, then join them.",
+    "al": [
+     {
+      "text": "b is 4 and 2: make it 4 in both",
+      "final": false
+     },
+     {
+      "text": "b : c = 2 : 7 = 4 : 14",
+      "final": false
+     },
+     {
+      "text": "a : b : c = 3 : 4 : 14",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Combine, then compare the outside parts",
+    "ws": "Q7–10, 12",
+    "q": [
+     "Apples : pears = 5 : 2 and pears : plums = 3 : 4",
+     "Find apples : plums"
+    ],
+    "a": [
+     "Pears are 2 and 3: the LCM is 6",
+     "Apples : pears = 15 : 6",
+     "Pears : plums = 6 : 8",
+     "Apples : pears : plums = 15 : 6 : 8",
+     "!Apples : plums = 15 : 8"
+    ],
+    "note": "Use the lowest common multiple of the shared part. Check whether the answer simplifies.",
+    "al": [
+     {
+      "text": "Pears are 2 and 3: the LCM is 6",
+      "final": false
+     },
+     {
+      "text": "Apples : pears = 15 : 6",
+      "final": false
+     },
+     {
+      "text": "Pears : plums = 6 : 8",
+      "final": false
+     },
+     {
+      "text": "Apples : pears : plums = 15 : 6 : 8",
+      "final": false
+     },
+     {
+      "text": "Apples : plums = 15 : 8",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Ratio from an equation",
+    "ws": "Q13–17",
+    "q": [
+     "5x = 3y and y : z = 2 : 7",
+     "Find x : z"
+    ],
+    "a": [
+     "5x = 3y, so x : y = 3 : 5",
+     "x : y = 6 : 10 and y : z = 10 : 35",
+     "!x : z = 6 : 35"
+    ],
+    "note": "If 5x = 3y, then x : y = 3 : 5. Check: x = 3 and y = 5 gives 15 = 15.",
+    "al": [
+     {
+      "text": "5x = 3y, so x : y = 3 : 5",
+      "final": false
+     },
+     {
+      "text": "x : y = 6 : 10 and y : z = 10 : 35",
+      "final": false
+     },
+     {
+      "text": "x : z = 6 : 35",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Decimals and the form n : 1",
+    "ws": "Q18–22",
+    "q": [
+     "P : Q = 7 : 1.5 and Q : R = 3 : 4",
+     "Write P : R in the form n : 1"
+    ],
+    "a": [
+     "× 2 to clear the decimal: P : Q = 14 : 3",
+     "Q is 3 in both: 14 : 3 : 4",
+     "P : R = 14 : 4",
+     "!P : R = 3.5 : 1  (÷ 4)"
+    ],
+    "note": "Clear decimals first. For n : 1, divide both parts by the second number.",
+    "al": [
+     {
+      "text": "× 2 to clear the decimal: P : Q = 14 : 3",
+      "final": false
+     },
+     {
+      "text": "Q is 3 in both: 14 : 3 : 4",
+      "final": false
+     },
+     {
+      "text": "P : R = 14 : 4",
+      "final": false
+     },
+     {
+      "text": "P : R = 3.5 : 1  (÷ 4)",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Ratios that change",
+    "ws": "Q24–27, 32",
+    "q": [
+     "In a club, boys : girls = 5 : 3",
+     "8 boys leave and 2 girls join. Now boys : girls = 1 : 1",
+     "How many members were in the club at first?"
+    ],
+    "a": [
+     "Boys = 5k, girls = 3k",
+     "5k − 8 = 3k + 2",
+     "2k = 10, so k = 5",
+     "!At first: 25 + 15 = 40 members"
+    ],
+    "note": "Write each part as a multiple of k, apply the change, then form an equation from the new ratio.",
+    "al": [
+     {
+      "text": "Boys = 5k, girls = 3k",
+      "final": false
+     },
+     {
+      "text": "5k − 8 = 3k + 2",
+      "final": false
+     },
+     {
+      "text": "2k = 10, so k = 5",
+      "final": false
+     },
+     {
+      "text": "At first: 25 + 15 = 40 members",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Algebraic ratios",
+    "ws": "Q28–31",
+    "q": [
+     "(2x + y) : (x + 3y) = 4 : 3",
+     "Find x : y in its simplest form."
+    ],
+    "a": [
+     "Cross-multiply: 3(2x + y) = 4(x + 3y)",
+     "6x + 3y = 4x + 12y",
+     "2x = 9y",
+     "!x : y = 9 : 2"
+    ],
+    "note": "If A : B = 4 : 3, then 3A = 4B. Cross-multiply, expand, then collect the x terms on one side and the y terms on the other.",
+    "al": [
+     {
+      "text": "Cross-multiply: 3(2x + y) = 4(x + 3y)",
+      "final": false
+     },
+     {
+      "text": "6x + 3y = 4x + 12y",
+      "final": false
+     },
+     {
+      "text": "2x = 9y",
+      "final": false
+     },
+     {
+      "text": "x : y = 9 : 2",
+      "final": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,542 @@
+[
+ {
+  "sheet": "h-relfreq",
+  "lead": "prob",
+  "papers": 45,
+  "sit": 15,
+  "p1": 15,
+  "rank": 1,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-ratiocombine",
+  "lead": "ratio_combine",
+  "papers": 37,
+  "sit": 15,
+  "p1": 13,
+  "rank": 2,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-lines",
+  "lead": "line_mxc",
+  "papers": 36,
+  "sit": 15,
+  "p1": 11,
+  "rank": 3,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "percentages",
+  "lead": "pct_change",
+  "papers": 36,
+  "sit": 15,
+  "p1": 10,
+  "rank": 4,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "pctchange",
+  "lead": "pct_change",
+  "papers": 36,
+  "sit": 15,
+  "p1": 10,
+  "rank": 4,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-expand",
+  "lead": "expand_double",
+  "papers": 32,
+  "sit": 14,
+  "p1": 9,
+  "rank": 5,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-units",
+  "lead": "units",
+  "papers": 30,
+  "sit": 15,
+  "p1": 4,
+  "rank": 6,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "equations",
+  "lead": "solve_lin",
+  "papers": 30,
+  "sit": 15,
+  "p1": 11,
+  "rank": 7,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-angles",
+  "lead": "angles",
+  "papers": 30,
+  "sit": 15,
+  "p1": 9,
+  "rank": 8,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "area",
+  "lead": "area_perim",
+  "papers": 29,
+  "sit": 14,
+  "p1": 9,
+  "rank": 9,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "indices",
+  "lead": "idx_laws",
+  "papers": 28,
+  "sit": 15,
+  "p1": 14,
+  "rank": 10,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "fractions",
+  "lead": "frac_arith",
+  "papers": 28,
+  "sit": 15,
+  "p1": 14,
+  "rank": 11,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-ratioshare",
+  "lead": "ratio_share",
+  "papers": 27,
+  "sit": 15,
+  "p1": 10,
+  "rank": 12,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-graphs",
+  "lead": "graph_sketch",
+  "papers": 27,
+  "sit": 15,
+  "p1": 9,
+  "rank": 13,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-bounds",
+  "lead": "bounds_ei",
+  "papers": 25,
+  "sit": 15,
+  "p1": 3,
+  "rank": 14,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-venn",
+  "lead": "venn",
+  "papers": 24,
+  "sit": 15,
+  "p1": 11,
+  "rank": 15,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-negidx",
+  "lead": "idx_negfrac",
+  "papers": 23,
+  "sit": 15,
+  "p1": 13,
+  "rank": 16,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-inequalities",
+  "lead": "ineq",
+  "papers": 23,
+  "sit": 15,
+  "p1": 11,
+  "rank": 17,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-pythag",
+  "lead": "pythag",
+  "papers": 23,
+  "sit": 15,
+  "p1": 1,
+  "rank": 18,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-circles",
+  "lead": "circle_th",
+  "papers": 22,
+  "sit": 15,
+  "p1": 9,
+  "rank": 19,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-functions",
+  "lead": "functions",
+  "papers": 22,
+  "sit": 15,
+  "p1": 4,
+  "rank": 20,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-trig",
+  "lead": "trig_right",
+  "papers": 21,
+  "sit": 14,
+  "p1": 5,
+  "rank": 21,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-volume",
+  "lead": "vol_prism",
+  "papers": 21,
+  "sit": 14,
+  "p1": 6,
+  "rank": 22,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-proportion",
+  "lead": "prop_eq",
+  "papers": 21,
+  "sit": 14,
+  "p1": 4,
+  "rank": 23,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-algproof",
+  "lead": "alg_proof",
+  "papers": 21,
+  "sit": 14,
+  "p1": 4,
+  "rank": 24,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-transform",
+  "lead": "transform",
+  "papers": 21,
+  "sit": 13,
+  "p1": 8,
+  "rank": 25,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-compound",
+  "lead": "compound",
+  "papers": 20,
+  "sit": 15,
+  "p1": 1,
+  "rank": 26,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-measures",
+  "lead": "density_pressure",
+  "papers": 20,
+  "sit": 14,
+  "p1": 3,
+  "rank": 27,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-solvequad",
+  "lead": "quad_factor",
+  "papers": 20,
+  "sit": 13,
+  "p1": 7,
+  "rank": 28,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-factorise",
+  "lead": "quad_factor",
+  "papers": 20,
+  "sit": 13,
+  "p1": 7,
+  "rank": 28,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-surds",
+  "lead": "surd_simp",
+  "papers": 18,
+  "sit": 15,
+  "p1": 15,
+  "rank": 29,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-stdform",
+  "lead": "stdform",
+  "papers": 18,
+  "sit": 14,
+  "p1": 10,
+  "rank": 30,
+  "part": "Top 30"
+ },
+ {
+  "sheet": "h-sequences",
+  "lead": "seq_linear",
+  "papers": 18,
+  "sit": 13,
+  "p1": 6,
+  "rank": 31,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-algfrac",
+  "lead": "algfrac_add",
+  "papers": 18,
+  "sit": 13,
+  "p1": 7,
+  "rank": 32,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-estim",
+  "lead": "estim",
+  "papers": 18,
+  "sit": 12,
+  "p1": 10,
+  "rank": 33,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-identities",
+  "lead": "identities",
+  "papers": 17,
+  "sit": 13,
+  "p1": 8,
+  "rank": 34,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-primes",
+  "lead": "primes_pfd",
+  "papers": 17,
+  "sit": 13,
+  "p1": 4,
+  "rank": 35,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-averages",
+  "lead": "avg_table",
+  "papers": 17,
+  "sit": 13,
+  "p1": 3,
+  "rank": 36,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-graphtrans",
+  "lead": "graph_trans",
+  "papers": 17,
+  "sit": 13,
+  "p1": 7,
+  "rank": 37,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-fdp",
+  "lead": "fdp_convert",
+  "papers": 17,
+  "sit": 11,
+  "p1": 7,
+  "rank": 38,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-simul",
+  "lead": "simul",
+  "papers": 16,
+  "sit": 14,
+  "p1": 11,
+  "rank": 39,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-trees",
+  "lead": "tree",
+  "papers": 16,
+  "sit": 13,
+  "p1": 6,
+  "rank": 40,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-circlearea",
+  "lead": "circ_area",
+  "papers": 16,
+  "sit": 13,
+  "p1": 10,
+  "rank": 41,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-counting",
+  "lead": "counting",
+  "papers": 15,
+  "sit": 14,
+  "p1": 2,
+  "rank": 42,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-perp",
+  "lead": "circle_eq",
+  "papers": 15,
+  "sit": 13,
+  "p1": 5,
+  "rank": 43,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-cts",
+  "lead": "complete_sq",
+  "papers": 15,
+  "sit": 13,
+  "p1": 7,
+  "rank": 44,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-histograms",
+  "lead": "histograms",
+  "papers": 14,
+  "sit": 14,
+  "p1": 1,
+  "rank": 45,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-cumfreq",
+  "lead": "cum_freq",
+  "papers": 14,
+  "sit": 13,
+  "p1": 7,
+  "rank": 46,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "reverse",
+  "lead": "pct_reverse",
+  "papers": 14,
+  "sit": 12,
+  "p1": 1,
+  "rank": 47,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "polygons",
+  "lead": "polygons",
+  "papers": 14,
+  "sit": 11,
+  "p1": 4,
+  "rank": 48,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "rearrange",
+  "lead": "rearrange_once",
+  "papers": 14,
+  "sit": 11,
+  "p1": 1,
+  "rank": 49,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-reallife",
+  "lead": "rg_dt",
+  "papers": 14,
+  "sit": 11,
+  "p1": 3,
+  "rank": 50,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-vectors",
+  "lead": "vec_column",
+  "papers": 13,
+  "sit": 12,
+  "p1": 7,
+  "rank": 51,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-similar",
+  "lead": "sim_areavol",
+  "papers": 13,
+  "sit": 12,
+  "p1": 5,
+  "rank": 52,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-shapes",
+  "lead": "shape_props",
+  "papers": 13,
+  "sit": 11,
+  "p1": 5,
+  "rank": 53,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-exacttrig",
+  "lead": "exact_trig",
+  "papers": 12,
+  "sit": 12,
+  "p1": 12,
+  "rank": 54,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-congruence",
+  "lead": "congruence",
+  "papers": 12,
+  "sit": 10,
+  "p1": 4,
+  "rank": 55,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-sinerule",
+  "lead": "sine_rule",
+  "papers": 11,
+  "sit": 10,
+  "p1": 2,
+  "rank": 56,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-cosrule",
+  "lead": "cosine_rule",
+  "papers": 9,
+  "sit": 9,
+  "p1": 1,
+  "rank": 57,
+  "part": "Part 2"
+ },
+ {
+  "sheet": "h-area",
+  "lead": "area_sinc",
+  "papers": 6,
+  "sit": 6,
+  "p1": 1,
+  "rank": 58,
+  "part": "Part 2"
+ }
+]

@@ -1,0 +1,79 @@
+ 
+ Rounding, estimating & error intervals (page 1) 
+  Rounding, estimating & error intervals
+  Good
+ Round each number.
+ Sparx U298 U480
+1.  67 to the nearest 10
+2.  143 to the nearest 10
+3.  385 to the nearest 10
+4.  732 to the nearest 100
+5.  1450 to the nearest 100
+6.  4699 to the nearest 100
+7.  6280 to the nearest 1000
+8.  12500 to the nearest 1000
+9.  95 to the nearest 10
+10.  3049 to the nearest 100
+11.  98 to the nearest 10
+12.  25600 to the nearest 1000
+13.  4.7 to the nearest whole number
+14.  12.3 to the nearest whole number
+15.  8.5 to the nearest whole number
+16.  3.46 to 1 d.p.
+17.  7.82 to 1 d.p.
+18.  0.95 to 1 d.p.
+19.  15.06 to 1 d.p.
+20.  2.49 to the nearest whole number
+21.  19.97 to 1 d.p.
+22.  6.04 to 1 d.p.
+23.  99.5 to the nearest whole number
+24.  0.38 to 1 d.p.
+ Great
+ Decimal places, significant figures, estimating by rounding to 1 s.f., and error intervals (Q45–49).
+ Sparx U731 U225 U657
+25.  3.456 to 2 d.p.
+26.  12.098 to 2 d.p.
+27.  0.475 to 2 d.p.
+28.  7.996 to 2 d.p.
+29.  63 to 1 s.f.
+30.  0.0472 to 1 s.f.
+31.  7850 to 1 s.f.
+32.  349 to 1 s.f.
+33.  0.596 to 1 s.f.
+34.  45 210 to 1 s.f.
+35.  2867 to 2 s.f.
+36.  0.03814 to 2 s.f.
+37.  149.6 to 2 s.f.
+38.  0.0997 to 2 s.f.
+39.  £14.6782 to the nearest penny
+40.  Estimate 48.7 × 3.1
+41.  Estimate 612 19.8 
+42.  Estimate 7.8² − 2.1 × 9.7
+43.  Estimate 31.6 × 4.9 0.52 
+44.  Estimate √(98.6) × 4.1
+45.  n rounded to the nearest 10 is 70. Write the error interval for n.
+46.  y rounded to 1 d.p. is 2.6. Write the error interval for y.
+47.  m rounded to the nearest whole number is 14. Write the error interval.
+48.  t truncated to 1 d.p. is 3.7. Write the error interval for t.
+49.  k rounded to the nearest 100 is 400. Write the error interval for k.
+  
+ Rounding, estimating & error intervals (page 2) 
+  Rounding, estimating & error intervals
+  Killer
+ Error intervals, rounding in context and estimating.
+ Sparx U657 U225
+50.  A number rounded to the nearest 10 is 80. Write the error interval for the number.
+51.  x rounded to 1 decimal place is 4.3. Write the error interval for x.
+52.  A length is 12 cm to the nearest cm. What is the shortest it could be?
+53.  Paint comes in 4-litre tins. Lee needs 18.5 litres. How many tins must he buy?
+54.  A minibus seats 16. How many are needed for 150 people? How many seats are spare?
+55.  Kim rounds 3.96 to 1 d.p. and writes 3.10. Explain her mistake.
+56.  Estimate the cost of 49 tickets at £19.95. Is your estimate too big or too small? Explain.
+57.  Ali says 0.0472 to 1 significant figure is 0. Explain his mistake.
+58.  Estimate 4.8 × 6.12 0.198 . Show your rounding.
+59.  A crowd of 23 482 is reported as 23 000. What degree of accuracy is that? Could it have been 22 600?
+60.  The width of a table is 85 cm to the nearest 5 cm. Write the error interval for the width.
+61.  A bag of flour weighs 1.5 kg to 1 decimal place. What is the lightest it could be?
+62.  Jo truncates 6.893 to 1 decimal place. Ben rounds it to 1 decimal place. What answers do they get?
+63.  A number n is rounded to 2 significant figures as 4800. Write its error interval.
+ 

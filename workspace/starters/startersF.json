@@ -1,0 +1,1197 @@
+{
+ "starters": [
+  [
+   {
+    "topic": 1,
+    "name": "Money & best buys",
+    "level": "Good",
+    "q": "Sam buys 3 pens at £1.25 each. How much change does he get from £5?",
+    "a": "£1.25",
+    "w": "3 × 1.25 = 3.75"
+   },
+   {
+    "topic": 2,
+    "name": "Decimals",
+    "level": "Good",
+    "q": "Work out 4.7 + 3.85",
+    "a": "8.55"
+   },
+   {
+    "topic": 3,
+    "name": "Written methods",
+    "level": "Good",
+    "q": "Work out 347 + 586",
+    "a": "933"
+   },
+   {
+    "topic": 4,
+    "name": "Simplifying algebra",
+    "level": "Good",
+    "q": "Simplify a + a + a + a",
+    "a": "4a"
+   },
+   {
+    "topic": 5,
+    "name": "Squares, cubes & roots",
+    "level": "Great",
+    "q": "Work out 5^{2} + 2^{3}",
+    "a": "33"
+   },
+   {
+    "topic": 6,
+    "name": "Solving equations",
+    "level": "Great",
+    "q": "Solve 5x − 8 = 22",
+    "a": "x = 6"
+   },
+   {
+    "topic": 7,
+    "name": "Probability",
+    "level": "Great",
+    "q": "A spinner lands on red, blue or green. P(red) = 0.2 and P(blue) = 0.35. Work out P(green).",
+    "a": "0.45"
+   },
+   {
+    "topic": 8,
+    "name": "Time & timetables",
+    "level": "Great",
+    "q": "A train leaves at 09:47 and arrives at 11:12. How long is the journey?",
+    "a": "1 hour 25 minutes"
+   },
+   {
+    "topic": 13,
+    "name": "Ratio",
+    "level": "Killer",
+    "q": "Write 2.5 : 4 in its simplest form using whole numbers.",
+    "a": "5 : 8"
+   },
+   {
+    "topic": 14,
+    "name": "Negative numbers",
+    "level": "Killer",
+    "q": "Work out (−3)^{2} − 4 × (−2)",
+    "a": "17",
+    "w": "9 + 8"
+   },
+   {
+    "topic": 29,
+    "name": "Index laws",
+    "level": "Killer",
+    "q": "Simplify 4a^{3} × 3a^{2}",
+    "a": "12a^{5}"
+   },
+   {
+    "topic": 30,
+    "name": "Fractions",
+    "level": "Killer",
+    "q": "Work out",
+    "m": "1\\frac{1}{3}+2\\frac{1}{2}",
+    "am": "3\\frac{5}{6}",
+    "a": "3\\frac{5}{6}",
+    "mimg": "math/c71989df0c.png",
+    "aimg": "math/32cdb318c6.png"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Money & best buys",
+    "level": "Great",
+    "q": "Pack A: 6 rolls for £2.40. Pack B: 10 rolls for £3.80. Which pack is better value? Show your working.",
+    "a": "Pack B",
+    "w": "A 40p a roll, B 38p a roll"
+   },
+   {
+    "topic": 2,
+    "name": "Decimals",
+    "level": "Great",
+    "q": "Work out 2.4 × 0.3",
+    "a": "0.72"
+   },
+   {
+    "topic": 3,
+    "name": "Written methods",
+    "level": "Great",
+    "q": "Work out 36 × 24",
+    "a": "864"
+   },
+   {
+    "topic": 4,
+    "name": "Simplifying algebra",
+    "level": "Great",
+    "q": "Simplify 4a + 3b − a + 5b",
+    "a": "3a + 8b"
+   },
+   {
+    "topic": 5,
+    "name": "Squares, cubes & roots",
+    "level": "Killer",
+    "q": "Find two square numbers that add up to 85.",
+    "a": "4 and 81 (or 36 and 49)"
+   },
+   {
+    "topic": 6,
+    "name": "Solving equations",
+    "level": "Killer",
+    "q": "Solve 6x − 4 = 2x + 16",
+    "a": "x = 5"
+   },
+   {
+    "topic": 7,
+    "name": "Probability",
+    "level": "Killer",
+    "q": "Two fair spinners are numbered 1, 2 and 3. Both are spun and the scores are added. Work out P(total of 4).",
+    "a": "1/3",
+    "am": "\\frac{3}{9}=\\frac{1}{3}",
+    "w": "1+3, 2+2, 3+1",
+    "aimg": "math/100c682371.png"
+   },
+   {
+    "topic": 8,
+    "name": "Time & timetables",
+    "level": "Killer",
+    "q": "Jo is at Kingsford at 09:20. Using the timetable, when does she reach Moreton?",
+    "a": "10:13 (on the 09:50 train)",
+    "table": [
+     [
+      "Ashby",
+      "08:50",
+      "09:35",
+      "10:20"
+     ],
+     [
+      "Kingsford",
+      "09:05",
+      "09:50",
+      "10:35"
+     ],
+     [
+      "Moreton",
+      "09:28",
+      "10:13",
+      "10:58"
+     ]
+    ]
+   },
+   {
+    "topic": 13,
+    "name": "Ratio",
+    "level": "Good",
+    "q": "Simplify 12 : 18",
+    "a": "2 : 3"
+   },
+   {
+    "topic": 14,
+    "name": "Negative numbers",
+    "level": "Good",
+    "q": "Work out −3 + 8",
+    "a": "5"
+   },
+   {
+    "topic": 29,
+    "name": "Index laws",
+    "level": "Good",
+    "q": "Write 3 × 3 × 3 × 3 as a power of 3",
+    "a": "3^{4}"
+   },
+   {
+    "topic": 30,
+    "name": "Fractions",
+    "level": "Good",
+    "q": "Work out",
+    "m": "\\frac{1}{5}+\\frac{2}{5}",
+    "am": "\\frac{3}{5}",
+    "a": "\\frac{3}{5}",
+    "mimg": "math/83aaf821c3.png",
+    "aimg": "math/d4cc0c225e.png"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Money & best buys",
+    "level": "Killer",
+    "q": "Rice: 500 g for £2.15 or 750 g for £3.30. Which is better value? Show your working.",
+    "a": "500 g",
+    "w": "43p vs 44p per 100 g"
+   },
+   {
+    "topic": 2,
+    "name": "Decimals",
+    "level": "Killer",
+    "q": "37 × 24 = 888. Use this to work out 3.7 × 2.4",
+    "a": "8.88"
+   },
+   {
+    "topic": 3,
+    "name": "Written methods",
+    "level": "Killer",
+    "q": "A coach holds 53 people. How many coaches are needed for 640 people?",
+    "a": "13 coaches",
+    "w": "640 ÷ 53 = 12 r 4, so 13"
+   },
+   {
+    "topic": 4,
+    "name": "Simplifying algebra",
+    "level": "Killer",
+    "q": "Simplify 3x^{2} + 5x − x^{2} + 2x",
+    "a": "2x^{2} + 7x"
+   },
+   {
+    "topic": 5,
+    "name": "Squares, cubes & roots",
+    "level": "Good",
+    "q": "Work out 7^{2}",
+    "a": "49"
+   },
+   {
+    "topic": 6,
+    "name": "Solving equations",
+    "level": "Good",
+    "q": "Solve x + 7 = 15",
+    "a": "x = 8"
+   },
+   {
+    "topic": 7,
+    "name": "Probability",
+    "level": "Good",
+    "q": "A fair dice is rolled. What is the probability of getting a 4?",
+    "a": "1/6",
+    "am": "\\frac{1}{6}",
+    "aimg": "math/e266458fa9.png"
+   },
+   {
+    "topic": 8,
+    "name": "Time & timetables",
+    "level": "Good",
+    "q": "How many minutes are there in 2½ hours?",
+    "a": "150 minutes"
+   },
+   {
+    "topic": 13,
+    "name": "Ratio",
+    "level": "Great",
+    "q": "Simplify 18 : 27 : 45",
+    "a": "2 : 3 : 5"
+   },
+   {
+    "topic": 14,
+    "name": "Negative numbers",
+    "level": "Great",
+    "q": "Work out −6 × 4",
+    "a": "−24"
+   },
+   {
+    "topic": 29,
+    "name": "Index laws",
+    "level": "Great",
+    "q": "Simplify (y^{3})^{2}",
+    "a": "y^{6}"
+   },
+   {
+    "topic": 30,
+    "name": "Fractions",
+    "level": "Great",
+    "q": "Work out",
+    "m": "\\frac{1}{3}+\\frac{1}{4}",
+    "am": "\\frac{7}{12}",
+    "a": "\\frac{7}{12}",
+    "mimg": "math/3cfe610389.png",
+    "aimg": "math/71ef6efe29.png"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Money & best buys",
+    "level": "Good",
+    "q": "Bread costs £1.35 and milk costs 85p. Work out the total cost.",
+    "a": "£2.20"
+   },
+   {
+    "topic": 2,
+    "name": "Decimals",
+    "level": "Great",
+    "q": "Work out 6.3 ÷ 0.7",
+    "a": "9"
+   },
+   {
+    "topic": 3,
+    "name": "Written methods",
+    "level": "Killer",
+    "q": "Pencils are packed 12 to a box. There are 350 pencils. How many full boxes are there, and how many pencils are left over?",
+    "a": "29 boxes, 2 left over"
+   },
+   {
+    "topic": 4,
+    "name": "Simplifying algebra",
+    "level": "Good",
+    "q": "Simplify 3 × b × 5",
+    "a": "15b"
+   },
+   {
+    "topic": 5,
+    "name": "Squares, cubes & roots",
+    "level": "Great",
+    "q": "Which is bigger, 3^{4} or 4^{3}? Show your working.",
+    "a": "3^{4} (81 > 64)"
+   },
+   {
+    "topic": 6,
+    "name": "Solving equations",
+    "level": "Killer",
+    "q": "Solve 5(x − 1) = 3x + 9",
+    "a": "x = 7"
+   },
+   {
+    "topic": 7,
+    "name": "Probability",
+    "level": "Good",
+    "q": "A bag has 3 red and 5 blue counters. One is taken at random. Work out P(red).",
+    "a": "3/8",
+    "am": "\\frac{3}{8}",
+    "aimg": "math/87b52d8888.png"
+   },
+   {
+    "topic": 8,
+    "name": "Time & timetables",
+    "level": "Great",
+    "q": "Write 3.25 hours in hours and minutes.",
+    "a": "3 hours 15 minutes"
+   },
+   {
+    "topic": 13,
+    "name": "Ratio",
+    "level": "Killer",
+    "q": "Write 45 minutes : 2 hours in its simplest form.",
+    "a": "3 : 8",
+    "w": "45 : 120"
+   },
+   {
+    "topic": 14,
+    "name": "Negative numbers",
+    "level": "Good",
+    "q": "Work out 4 − 9",
+    "a": "−5"
+   },
+   {
+    "topic": 29,
+    "name": "Index laws",
+    "level": "Great",
+    "q": "Work out 2^{3} × 2^{2} as an ordinary number.",
+    "a": "32"
+   },
+   {
+    "topic": 30,
+    "name": "Fractions",
+    "level": "Killer",
+    "q": "Work out",
+    "m": "2\\frac{2}{3}\\times\\frac{3}{4}",
+    "am": "2",
+    "a": "2",
+    "mimg": "math/de608c7eca.png",
+    "aimg": "math/3459fb00e2.png"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Money & best buys",
+    "level": "Great",
+    "q": "Phone deal A: £15 a month for 24 months. Deal B: £299 up front plus £3 a month for 24 months. Which is cheaper, and by how much?",
+    "a": "A, by £11",
+    "w": "A £360, B £371"
+   },
+   {
+    "topic": 2,
+    "name": "Decimals",
+    "level": "Killer",
+    "q": "37 × 24 = 888. Use this to work out 888 ÷ 2.4",
+    "a": "370"
+   },
+   {
+    "topic": 3,
+    "name": "Written methods",
+    "level": "Good",
+    "q": "Work out 802 − 357",
+    "a": "445"
+   },
+   {
+    "topic": 4,
+    "name": "Simplifying algebra",
+    "level": "Great",
+    "q": "Simplify 2x × 3y",
+    "a": "6xy"
+   },
+   {
+    "topic": 5,
+    "name": "Squares, cubes & roots",
+    "level": "Killer",
+    "q": "Work out (−3)^{2} + 2 × 5^{2}",
+    "a": "59"
+   },
+   {
+    "topic": 6,
+    "name": "Solving equations",
+    "level": "Good",
+    "q": "Solve 4x = 36",
+    "a": "x = 9"
+   },
+   {
+    "topic": 7,
+    "name": "Probability",
+    "level": "Great",
+    "q": "A bag has 4 red, 6 green and 2 yellow counters. One is taken at random. Work out P(not green).",
+    "a": "1/2",
+    "am": "\\frac{6}{12}=\\frac{1}{2}",
+    "aimg": "math/ca5863faca.png"
+   },
+   {
+    "topic": 8,
+    "name": "Time & timetables",
+    "level": "Killer",
+    "q": "A clock gains 3 minutes every hour. It is set right at 06:00. What time does it show at 18:00 the same day?",
+    "a": "18:36",
+    "w": "12 hours × 3 min"
+   },
+   {
+    "topic": 13,
+    "name": "Ratio",
+    "level": "Good",
+    "q": "Simplify 20 : 35",
+    "a": "4 : 7"
+   },
+   {
+    "topic": 14,
+    "name": "Negative numbers",
+    "level": "Great",
+    "q": "Work out −20 ÷ −5",
+    "a": "4"
+   },
+   {
+    "topic": 29,
+    "name": "Index laws",
+    "level": "Killer",
+    "q": "Write 2^{5} × 2^{3} ÷ 2^{4} as a single power of 2",
+    "a": "2^{4}"
+   },
+   {
+    "topic": 30,
+    "name": "Fractions",
+    "level": "Good",
+    "q": "Work out",
+    "m": "\\frac{3}{4}-\\frac{1}{4}",
+    "am": "\\frac{1}{2}",
+    "a": "\\frac{1}{2}",
+    "mimg": "math/b2a6ff18c6.png",
+    "aimg": "math/b4e71dad2a.png"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Money & best buys",
+    "level": "Killer",
+    "q": "Gym A: £25 to join plus £18 a month. Gym B: £22 a month, no joining fee. After how many whole months is Gym A cheaper?",
+    "a": "7 months",
+    "w": "7 months: A £151, B £154"
+   },
+   {
+    "topic": 2,
+    "name": "Decimals",
+    "level": "Good",
+    "q": "Work out 9.2 − 3.47",
+    "a": "5.73"
+   },
+   {
+    "topic": 3,
+    "name": "Written methods",
+    "level": "Great",
+    "q": "Work out 4128 ÷ 8",
+    "a": "516"
+   },
+   {
+    "topic": 4,
+    "name": "Simplifying algebra",
+    "level": "Killer",
+    "q": "Pens cost p pence and rulers r pence. Write an expression for 4 pens and 3 rulers. Work it out when p = 45 and r = 30",
+    "a": "4p + 3r = 270p (£2.70)"
+   },
+   {
+    "topic": 5,
+    "name": "Squares, cubes & roots",
+    "level": "Good",
+    "q": "Work out √81",
+    "a": "9"
+   },
+   {
+    "topic": 6,
+    "name": "Solving equations",
+    "level": "Great",
+    "q": "Solve 3(x + 4) = 27",
+    "a": "x = 5"
+   },
+   {
+    "topic": 7,
+    "name": "Probability",
+    "level": "Killer",
+    "q": "A bag has red and blue counters in the ratio 2 : 5. One is taken at random. Work out P(red).",
+    "a": "2/7",
+    "am": "\\frac{2}{7}",
+    "aimg": "math/22598cf28f.png"
+   },
+   {
+    "topic": 8,
+    "name": "Time & timetables",
+    "level": "Good",
+    "q": "Write 15:40 as a 12-hour clock time.",
+    "a": "3:40 pm"
+   },
+   {
+    "topic": 13,
+    "name": "Ratio",
+    "level": "Great",
+    "q": "Write 50 cm : 2 m in its simplest form.",
+    "a": "1 : 4",
+    "w": "50 : 200"
+   },
+   {
+    "topic": 14,
+    "name": "Negative numbers",
+    "level": "Killer",
+    "q": "Temperatures: Monday −3°C, Tuesday 4°C, Wednesday −6°C. Work out the difference between the highest and the lowest.",
+    "a": "10°C"
+   },
+   {
+    "topic": 29,
+    "name": "Index laws",
+    "level": "Good",
+    "q": "Simplify a^{2} × a^{5}",
+    "a": "a^{7}"
+   },
+   {
+    "topic": 30,
+    "name": "Fractions",
+    "level": "Great",
+    "q": "Work out",
+    "m": "\\frac{2}{5}\\times\\frac{3}{4}",
+    "am": "\\frac{3}{10}",
+    "a": "\\frac{3}{10}",
+    "mimg": "math/587a990012.png",
+    "aimg": "math/482182ff32.png"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Money & best buys",
+    "level": "Good",
+    "q": "Cinema tickets cost £7.50 each. Work out the cost of 4 tickets.",
+    "a": "£30"
+   },
+   {
+    "topic": 2,
+    "name": "Decimals",
+    "level": "Great",
+    "q": "Work out 1.25 × 16",
+    "a": "20"
+   },
+   {
+    "topic": 3,
+    "name": "Written methods",
+    "level": "Killer",
+    "q": "1000 plants are planted in rows of 24. How many full rows are there, and how many plants are left over?",
+    "a": "41 rows, 16 left over"
+   },
+   {
+    "topic": 4,
+    "name": "Simplifying algebra",
+    "level": "Good",
+    "q": "Simplify 5x + 3x − 2x",
+    "a": "6x"
+   },
+   {
+    "topic": 5,
+    "name": "Squares, cubes & roots",
+    "level": "Great",
+    "q": "Between which two whole numbers does √50 lie?",
+    "a": "7 and 8"
+   },
+   {
+    "topic": 6,
+    "name": "Solving equations",
+    "level": "Killer",
+    "q": "I think of a number. I multiply it by 3 and add 8. The answer is 35. What was my number?",
+    "a": "9",
+    "w": "3n + 8 = 35"
+   },
+   {
+    "topic": 7,
+    "name": "Probability",
+    "level": "Good",
+    "q": "The probability that it rains tomorrow is 0.3. Work out the probability that it does not rain.",
+    "a": "0.7"
+   },
+   {
+    "topic": 8,
+    "name": "Time & timetables",
+    "level": "Great",
+    "q": "Buses leave every 12 minutes. The first bus is at 07:50. What time is the 5th bus?",
+    "a": "08:38",
+    "w": "4 × 12 = 48 minutes after 07:50"
+   },
+   {
+    "topic": 13,
+    "name": "Ratio",
+    "level": "Killer",
+    "q": "Boys : girls = 4 : 5. There are 36 students. How many more girls are there than boys?",
+    "a": "4",
+    "w": "16 boys, 20 girls"
+   },
+   {
+    "topic": 14,
+    "name": "Negative numbers",
+    "level": "Good",
+    "q": "Write in order, smallest first: −2, 5, −7, 0",
+    "a": "−7, −2, 0, 5"
+   },
+   {
+    "topic": 29,
+    "name": "Index laws",
+    "level": "Great",
+    "q": "Work out 5^{9} ÷ 5^{7} as an ordinary number.",
+    "a": "25"
+   },
+   {
+    "topic": 30,
+    "name": "Fractions",
+    "level": "Killer",
+    "q": "Sam eats ¼ of a pizza and Jo eats ⅓ of it. What fraction of the pizza is left?",
+    "a": "5/12",
+    "am": "\\frac{5}{12}",
+    "aimg": "math/42b5478397.png"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Money & best buys",
+    "level": "Great",
+    "q": "Amy earns £9.50 an hour. She works 7.5 hours a day for 4 days. How much does she earn?",
+    "a": "£285"
+   },
+   {
+    "topic": 2,
+    "name": "Decimals",
+    "level": "Killer",
+    "q": "A plank 4.8 m long is cut into pieces 0.6 m long. How many pieces are there?",
+    "a": "8"
+   },
+   {
+    "topic": 3,
+    "name": "Written methods",
+    "level": "Good",
+    "q": "Work out 46 × 7",
+    "a": "322"
+   },
+   {
+    "topic": 4,
+    "name": "Simplifying algebra",
+    "level": "Great",
+    "q": "Simplify 7p − 3q + 2p − 5q",
+    "a": "9p − 8q"
+   },
+   {
+    "topic": 5,
+    "name": "Squares, cubes & roots",
+    "level": "Killer",
+    "q": "A square has an area of 144 cm^{2}. Work out its perimeter.",
+    "a": "48 cm",
+    "w": "side 12 cm"
+   },
+   {
+    "topic": 6,
+    "name": "Solving equations",
+    "level": "Good",
+    "q": "Solve",
+    "m": "\\frac{x}{3}=6",
+    "a": "x = 18",
+    "mimg": "math/b22d4089b8.png"
+   },
+   {
+    "topic": 7,
+    "name": "Probability",
+    "level": "Great",
+    "q": "The probability of winning a game is 0.15. Leah plays 40 times. Estimate how many times she wins.",
+    "a": "6"
+   },
+   {
+    "topic": 8,
+    "name": "Time & timetables",
+    "level": "Killer",
+    "q": "Write 1.6 hours in hours and minutes.",
+    "a": "1 hour 36 minutes",
+    "w": "0.6 × 60 = 36"
+   },
+   {
+    "topic": 13,
+    "name": "Ratio",
+    "level": "Good",
+    "q": "A class has 4 boys and 7 girls. Write the ratio boys : girls.",
+    "a": "4 : 7"
+   },
+   {
+    "topic": 14,
+    "name": "Negative numbers",
+    "level": "Great",
+    "q": "Work out −3 − (−8)",
+    "a": "5"
+   },
+   {
+    "topic": 29,
+    "name": "Index laws",
+    "level": "Killer",
+    "q": "Work out 10^{0} + 3^{2}",
+    "a": "10"
+   },
+   {
+    "topic": 30,
+    "name": "Fractions",
+    "level": "Good",
+    "q": "Work out",
+    "m": "\\frac{1}{2}\\times\\frac{1}{3}",
+    "am": "\\frac{1}{6}",
+    "a": "\\frac{1}{6}",
+    "mimg": "math/f153e64a49.png",
+    "aimg": "math/e266458fa9.png"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Money & best buys",
+    "level": "Killer",
+    "q": "Ali buys 3 notebooks and 2 pens for £7.30. A pen costs 65p. Work out the cost of one notebook.",
+    "a": "£2.00",
+    "w": "(7.30 − 1.30) ÷ 3"
+   },
+   {
+    "topic": 2,
+    "name": "Decimals",
+    "level": "Good",
+    "q": "Work out 0.6 × 7",
+    "a": "4.2"
+   },
+   {
+    "topic": 3,
+    "name": "Written methods",
+    "level": "Great",
+    "q": "Work out 238 × 15",
+    "a": "3570"
+   },
+   {
+    "topic": 4,
+    "name": "Simplifying algebra",
+    "level": "Killer",
+    "q": "Simplify 4a × 3a × 2b",
+    "a": "24a^{2}b"
+   },
+   {
+    "topic": 5,
+    "name": "Squares, cubes & roots",
+    "level": "Good",
+    "q": "Work out 4^{3}",
+    "a": "64"
+   },
+   {
+    "topic": 6,
+    "name": "Solving equations",
+    "level": "Great",
+    "q": "Solve 7 − 2x = 1",
+    "a": "x = 3"
+   },
+   {
+    "topic": 7,
+    "name": "Probability",
+    "level": "Killer",
+    "q": "A spinner lands on red, blue or green. P(red) = x, P(blue) = 2x and P(green) = 0.4. Work out P(blue).",
+    "a": "0.4",
+    "w": "3x = 0.6, so x = 0.2"
+   },
+   {
+    "topic": 8,
+    "name": "Time & timetables",
+    "level": "Good",
+    "q": "A film starts at 18:45 and lasts 1 hour 50 minutes. What time does it finish?",
+    "a": "20:35"
+   },
+   {
+    "topic": 13,
+    "name": "Ratio",
+    "level": "Great",
+    "q": "Share £40 in the ratio 3 : 5",
+    "a": "£15 and £25"
+   },
+   {
+    "topic": 14,
+    "name": "Negative numbers",
+    "level": "Killer",
+    "q": "Two numbers add up to −2 and multiply to −15. What are they?",
+    "a": "3 and −5"
+   },
+   {
+    "topic": 29,
+    "name": "Index laws",
+    "level": "Good",
+    "q": "Simplify x^{8} ÷ x^{3}",
+    "a": "x^{5}"
+   },
+   {
+    "topic": 30,
+    "name": "Fractions",
+    "level": "Great",
+    "q": "Work out",
+    "m": "\\frac{3}{4}\\div\\frac{1}{2}",
+    "am": "1\\frac{1}{2}",
+    "a": "1\\frac{1}{2}",
+    "mimg": "math/4985f02fe7.png",
+    "aimg": "math/4891f1d81c.png"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Money & best buys",
+    "level": "Good",
+    "q": "£18.60 is shared equally between 3 people. How much does each get?",
+    "a": "£6.20"
+   },
+   {
+    "topic": 2,
+    "name": "Decimals",
+    "level": "Great",
+    "q": "Write in order, smallest first: 0.4, 0.35, 0.405, 0.04",
+    "a": "0.04, 0.35, 0.4, 0.405"
+   },
+   {
+    "topic": 3,
+    "name": "Written methods",
+    "level": "Killer",
+    "q": "Sam pays £23 a month for 18 months. Ella pays £400 in one go. Who pays more, and by how much?",
+    "a": "Sam, by £14",
+    "w": "23 × 18 = 414"
+   },
+   {
+    "topic": 4,
+    "name": "Simplifying algebra",
+    "level": "Good",
+    "q": "Simplify m × m",
+    "a": "m^{2}"
+   },
+   {
+    "topic": 5,
+    "name": "Squares, cubes & roots",
+    "level": "Great",
+    "q": "Work out √(36 + 64)",
+    "a": "10"
+   },
+   {
+    "topic": 6,
+    "name": "Solving equations",
+    "level": "Killer",
+    "q": "The angles of a triangle are x, x + 20 and 2x. Work out x.",
+    "a": "x = 40",
+    "w": "4x + 20 = 180"
+   },
+   {
+    "topic": 7,
+    "name": "Probability",
+    "level": "Good",
+    "q": "Choose a word (impossible, unlikely, even chance, likely, certain): rolling a number less than 7 on a normal dice.",
+    "a": "certain"
+   },
+   {
+    "topic": 8,
+    "name": "Time & timetables",
+    "level": "Great",
+    "q": "Six 55-minute lessons run back to back from 08:40. What time do they end?",
+    "a": "14:10",
+    "w": "6 × 55 = 330 min = 5 h 30 min"
+   },
+   {
+    "topic": 13,
+    "name": "Ratio",
+    "level": "Killer",
+    "q": "Write 6 : 15 in the form 1 : n",
+    "a": "1 : 2.5"
+   },
+   {
+    "topic": 14,
+    "name": "Negative numbers",
+    "level": "Good",
+    "q": "The temperature is −4°C. It rises by 9°C. What is the new temperature?",
+    "a": "5°C"
+   },
+   {
+    "topic": 29,
+    "name": "Index laws",
+    "level": "Great",
+    "q": "x^{?} × x^{4} = x^{10}. What is the missing power?",
+    "a": "6"
+   },
+   {
+    "topic": 30,
+    "name": "Fractions",
+    "level": "Killer",
+    "q": "Work out",
+    "m": "1\\frac{1}{2}\\div\\frac{3}{4}",
+    "am": "2",
+    "a": "2",
+    "mimg": "math/ec6fa315c3.png",
+    "aimg": "math/3459fb00e2.png"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Money & best buys",
+    "level": "Great",
+    "q": "Tickets cost £8.75 for an adult and £5.20 for a child. Work out the cost for 4 adults and 3 children.",
+    "a": "£50.60",
+    "w": "35 + 15.60"
+   },
+   {
+    "topic": 2,
+    "name": "Decimals",
+    "level": "Killer",
+    "q": "156 ÷ 12 = 13. Use this to work out 15.6 ÷ 0.12",
+    "a": "130"
+   },
+   {
+    "topic": 3,
+    "name": "Written methods",
+    "level": "Good",
+    "q": "Work out 852 ÷ 6",
+    "a": "142"
+   },
+   {
+    "topic": 4,
+    "name": "Simplifying algebra",
+    "level": "Great",
+    "q": "Write an expression for the perimeter of a rectangle with sides x and x + 3",
+    "a": "4x + 6"
+   },
+   {
+    "topic": 5,
+    "name": "Squares, cubes & roots",
+    "level": "Killer",
+    "q": "A cube has a volume of 125 cm^{3}. Work out the area of one face.",
+    "a": "25 cm^{2}",
+    "w": "edge 5 cm"
+   },
+   {
+    "topic": 6,
+    "name": "Solving equations",
+    "level": "Good",
+    "q": "Solve 2x + 5 = 17",
+    "a": "x = 6"
+   },
+   {
+    "topic": 7,
+    "name": "Probability",
+    "level": "Great",
+    "q": "Two fair coins are thrown. List all the possible outcomes. Work out P(two heads).",
+    "a": "HH, HT, TH, TT; ¼",
+    "am": "\\frac{1}{4}",
+    "w": "HH, HT, TH, TT",
+    "aimg": "math/7d29643bee.png"
+   },
+   {
+    "topic": 8,
+    "name": "Time & timetables",
+    "level": "Killer",
+    "q": "Sam works 08:45 to 16:15 with a 45-minute lunch, 5 days a week. How long does he work in a week?",
+    "a": "33 hours 45 minutes",
+    "w": "6 h 45 min a day"
+   },
+   {
+    "topic": 13,
+    "name": "Ratio",
+    "level": "Good",
+    "q": "Simplify 15 : 45",
+    "a": "1 : 3"
+   },
+   {
+    "topic": 14,
+    "name": "Negative numbers",
+    "level": "Great",
+    "q": "Work out −7 + −5",
+    "a": "−12"
+   },
+   {
+    "topic": 29,
+    "name": "Index laws",
+    "level": "Killer",
+    "q": "Write 9 × 3^{4} as a single power of 3",
+    "a": "3^{6}",
+    "w": "9 = 3^{2}"
+   },
+   {
+    "topic": 30,
+    "name": "Fractions",
+    "level": "Good",
+    "q": "Work out",
+    "m": "\\frac{2}{7}+\\frac{3}{7}",
+    "am": "\\frac{5}{7}",
+    "a": "\\frac{5}{7}",
+    "mimg": "math/67c2ea4613.png",
+    "aimg": "math/386c50dcc8.png"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Money & best buys",
+    "level": "Killer",
+    "q": "Electricity costs 18p per unit plus 45p per day. Work out the bill for 30 days when 320 units are used.",
+    "a": "£71.10",
+    "w": "£57.60 + £13.50"
+   },
+   {
+    "topic": 2,
+    "name": "Decimals",
+    "level": "Good",
+    "q": "Work out 3.6 ÷ 4",
+    "a": "0.9"
+   },
+   {
+    "topic": 3,
+    "name": "Written methods",
+    "level": "Great",
+    "q": "Work out 1248 ÷ 16",
+    "a": "78"
+   },
+   {
+    "topic": 4,
+    "name": "Simplifying algebra",
+    "level": "Killer",
+    "q": "A triangle has sides x, 2x + 1 and 3x − 4. Write a simplified expression for its perimeter.",
+    "a": "6x − 3"
+   },
+   {
+    "topic": 5,
+    "name": "Squares, cubes & roots",
+    "level": "Good",
+    "q": "Work out ∛27",
+    "a": "3"
+   },
+   {
+    "topic": 6,
+    "name": "Solving equations",
+    "level": "Great",
+    "q": "Solve",
+    "m": "\\frac{x-2}{5}=3",
+    "a": "x = 17",
+    "mimg": "math/e05436c8ed.png"
+   },
+   {
+    "topic": 7,
+    "name": "Probability",
+    "level": "Killer",
+    "q": "30 students: 12 are boys. 8 of the boys and 10 of the girls wear glasses. A student is picked at random. Work out P(wears glasses).",
+    "a": "3/5",
+    "am": "\\frac{18}{30}=\\frac{3}{5}",
+    "aimg": "math/dfd5576403.png"
+   },
+   {
+    "topic": 8,
+    "name": "Time & timetables",
+    "level": "Good",
+    "q": "Write 9:15 pm as a 24-hour clock time.",
+    "a": "21:15"
+   },
+   {
+    "topic": 13,
+    "name": "Ratio",
+    "level": "Great",
+    "q": "Red : blue = 2 : 3. There are 12 red beads. How many blue beads are there?",
+    "a": "18"
+   },
+   {
+    "topic": 14,
+    "name": "Negative numbers",
+    "level": "Killer",
+    "q": "Work out −4 × −3 − 20",
+    "a": "−8"
+   },
+   {
+    "topic": 29,
+    "name": "Index laws",
+    "level": "Good",
+    "q": "Write 7^{4} × 7^{2} as a single power of 7",
+    "a": "7^{6}"
+   },
+   {
+    "topic": 30,
+    "name": "Fractions",
+    "level": "Great",
+    "q": "Work out",
+    "m": "\\frac{5}{6}-\\frac{1}{3}",
+    "am": "\\frac{1}{2}",
+    "a": "\\frac{1}{2}",
+    "mimg": "math/0a3c55280c.png",
+    "aimg": "math/c4b718e14b.png"
+   }
+  ]
+ ],
+ "topics": [
+  [
+   1,
+   "Money & best buys"
+  ],
+  [
+   2,
+   "Decimals"
+  ],
+  [
+   3,
+   "Written methods"
+  ],
+  [
+   4,
+   "Simplifying algebra"
+  ],
+  [
+   5,
+   "Squares, cubes & roots"
+  ],
+  [
+   6,
+   "Solving equations"
+  ],
+  [
+   7,
+   "Probability"
+  ],
+  [
+   8,
+   "Time & timetables"
+  ],
+  [
+   13,
+   "Ratio"
+  ],
+  [
+   14,
+   "Negative numbers"
+  ],
+  [
+   29,
+   "Index laws"
+  ],
+  [
+   30,
+   "Fractions"
+  ]
+ ]
+}

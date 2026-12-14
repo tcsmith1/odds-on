@@ -1,0 +1,72 @@
+ 
+ Squares, cubes & roots 
+ Foundation Top 30 · No. 5
+ Squares, cubes & roots
+  Good
+ No calculator.
+ Sparx U851
+1.  4 2 
+2.  7 2 
+3.  10 2 
+4.  9 2 
+5.  6 2 
+6.  11 2 
+7.  2 3 
+8.  3 3 
+9.  1 3 
+10.  10 3 
+11.  4 3 
+12.  5 3 
+13.  √25
+14.  √81
+15.  √64
+16.  √144
+17.  √1
+18.  √100
+19.  ∛8
+20.  ∛27
+21.  ∛1000
+22.  ∛64
+23.  6 squared
+24.  5 cubed
+25.  Square root of 49
+26.  Squares from 10 to 50
+27.  Cubes below 100
+28.  3 × 3 × 3 × 3 as a power
+ Great
+ Combine powers and roots. Q45–48: use a calculator.
+ Sparx U851
+29.  12 2 + 2 3 
+30.  5 3 − 9 2 
+31.  √36 × √4
+32.  ∛64 + √100
+33.  0.3 2 
+34.  15 2 
+35.  2 5 
+36.  10 6 
+37.  √0.49
+38.  √(9 × 16)
+39.  20 2 − 19 2 
+40.  0.2 3 
+41.  Which is bigger, 3 4 or 4 3 ?
+42.  From 8, 9, 15, 16, 27, 36, 64: list the cube numbers.
+43.  Calculator: 4.5 3 
+44.  Calculator: √(17.64)
+45.  Calculator: ∛(15.625)
+46.  Calculator: 2.3 2 + √20.25 (to 1 d.p. if needed)
+47.  (−6)²
+48.  √(5² − 3²)
+ Killer
+ Exam-style problems.
+ Sparx U851
+49.  Between which two whole numbers does √50 lie? Explain.
+50.  Find a number (not 1) that is both a square number and a cube number.
+51.  Write 64 as a power of 2, as a power of 4 and as a power of 8.
+52.  A square has area 2.25 m². Find its perimeter.
+53.  A cube has volume 216 cm³. Find its surface area.
+54.  Sam says 2³ = 6. Explain his mistake.
+55.  Which is larger: 5 3 or 3 5 ? By how much?
+56.  50 is the sum of two square numbers in two ways. Find both ways.
+57.  Find two consecutive square numbers that differ by 17.
+58.  Work out √(3² + 4²) + ∛(2 × 4 × 8)
+ 

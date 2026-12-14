@@ -1,0 +1,68 @@
+ 
+ Area (page 1) 
+  Area
+  Good
+ Find each area. Q1–6: each square is 1 cm². Q7–14: area = length × width.
+ Sparx U993 U945
+1.  2.
+3.  4.
+5.  6.
+7.  6 cm 4 cm 
+8.  8 cm 3 cm 
+9.  5 cm 5 cm 
+10.  10 cm 7 cm 
+11.  9 cm 4 cm 
+12.  12 cm 2 cm 
+13.  7 cm 6 cm 
+14.  11 cm 3 cm 
+15.  A rectangle is 9 m by 2 m. Find its area.
+16.  A rectangle is 4 cm by 2.5 cm. Find its area.
+17.  A square has area 49 cm². Find its side.
+18.  A square has area 81 cm². Find its side.
+ Great
+ F.S Formula sheet: trapezium area Triangles (½ × base × height), parallelograms, trapezia (½(a + b)h) and compound shapes. Then work backwards.
+ Sparx U424 U265 U970
+19.  Find the area. 8 cm 5 cm 
+20.  Find the area. 12 cm 7 cm 
+21.  Find the area. 6 cm 9 cm 
+22.  Find the area. 10 cm 4.5 cm 
+23.  Find the area. 9 cm 4 cm 
+24.  Find the area. 12 cm 5 cm 
+25.  Find the area. 7.5 cm 6 cm 
+26.  Find the area. 9 cm 5 cm 4 cm 
+27.  Find the area. 10 cm 6 cm 5 cm 
+28.  Find the area. 8 cm 3 cm 6 cm 
+29.  Find the area. 10 cm 4 cm 6 cm 4 cm 8 cm 
+30.  Find the area. 4 cm 6 cm 3 cm 12 cm 
+31.  Find the area. 12 cm 7 cm 4 cm 4 cm 7 cm 
+32.  Find the area. 9 cm 3 cm 3 cm 7 cm 
+33.  Find the area. 12 cm 6 cm 4 cm 
+34.  A triangle has area 42 cm² and base 12 cm. Find its height.
+35.  A parallelogram has area 72 cm² and height 8 cm. Find its base.
+36.  A trapezium has parallel sides 7 cm and 11 cm, and area 45 cm². Find its height.
+37.  A rectangle is 1.2 m by 80 cm. Find its area in m².
+  
+ Area (page 2) 
+  Area
+  Killer
+ Grade 4+ section F.S Formula sheet: trapezium area Q38–45: form an equation from the area, then solve it. Q46–55: exam-style problems.
+ Sparx U970 U599
+38.  Area = 32 cm². Find x. (x + 3) cm 4 cm 
+39.  Area = 30 cm². Find x. 2x cm 6 cm 
+40.  Area = 40 cm². Find x. (x + 4) cm x cm 5 cm 
+41.  Area = 45 cm². Find x. x cm 6 cm 3 cm 3 cm 
+42.  Area = 49 cm². Find x. (x + 2) cm 
+43.  Area = 40 cm². Find x. (3x − 1) cm 5 cm 
+44.  Area = 72 cm². Find x. 2x cm x cm 
+45.  The triangle and rectangle have equal areas. Find h. 8 cm 3 cm 6 cm h 
+46.  A lawn is 12 m by 8 m. A path 1 m wide goes all round the outside. Find the area of the path.
+47.  A wall is 4.5 m by 2.4 m with a 1.2 m by 1.5 m window. It needs two coats. 1 litre covers 5 m², and 2.5 litre tins cost £12. Find the cost.
+48.  A floor is 5 m by 4 m. Square tiles have side 50 cm. Tiles come in boxes of 12. How many boxes are needed?
+49.  A lawn is 15 m by 8 m. A box of seed covers 25 m² and costs £7.50. Find the cost of the seed.
+50.  Which is bigger: a triangle with base 12 cm and height 9 cm, or a parallelogram with base 8 cm and height 6.5 cm? By how much?
+51.  A 10 cm by 6 cm rectangle has a 4 cm by 3 cm rectangle cut out. What fraction of the area is left?
+52.  A rectangle’s length is 3 cm more than its width. Its area is 40 cm². Find its length and width.
+53.  A triangle has area 36 cm². Its base is twice its height. Find the base.
+54.  A trapezium has parallel sides 8 cm and 12 cm and area 60 cm². Find its height.
+55.  A square has the same area as a 16 cm by 9 cm rectangle. Find the perimeter of the square.
+ 

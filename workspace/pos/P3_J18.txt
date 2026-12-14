@@ -1,0 +1,28 @@
+1|1|fraction to decimal comparison
+2|1|integer inequality solutions
+3|1|comparing decimal values
+4|1|exterior angle regular polygon
+5|4|highest common factor ratio
+6|3|similar shapes scale factor
+7|4|compound interest comparison
+8|5|parallel lines, point position
+9|3|reverse percentage change
+10|3|nth term sequence
+11|4|vector addition and parallel
+12|2|pressure formula
+13|1|rhombus properties
+14|3|plotting linear graph
+15|1|algebraic expression writing
+16|1|line intersection coordinates
+17|3|counting possible codes
+18|3|algebraic fraction simplification
+19|1|x-axis intercept
+20|3|Pythagoras exact value
+21|5|direct proportion equation
+22|1|circle theorem criticism
+23|2|iterative sequence terms
+24|4|trapezium rule estimate
+25|6|trigonometry in prism
+26|6|histogram frequency calculation
+27|3|probability with replacement
+28|5|tangent to circle

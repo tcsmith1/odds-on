@@ -1,0 +1,78 @@
+ 
+ Probability (page 1) 
+  Probability
+  Good
+ Q1–6: impossible, unlikely, even chance, likely or certain? Then write probabilities as fractions. P(not) = 1 − P.
+ Sparx U803 U408
+1.  Rolling a 7 on a normal dice.
+2.  Getting heads when you flip a coin.
+3.  Rolling a number less than 6 on a dice.
+4.  The day after Monday is Tuesday.
+5.  It will snow in London in July.
+6.  Picking a red card from a normal pack of cards.
+7.  A dice is rolled. P(4)?
+8.  P(even number)?
+9.  P(greater than 4)?
+10.  A coin is flipped. P(tails)?
+11.  A bag has 3 red and 2 blue. P(red)?
+12.  Same bag: P(blue)?
+13.  Same bag: P(green)?
+14.  A spinner has 8 equal parts: 3 red, 4 blue, 1 yellow. P(blue)?
+15.  A letter is picked from MATHS. P(vowel)?
+16.  Cards 1 to 10: P(multiple of 3)?
+17.  Cards 1 to 10: P(even)?
+18.  P(red) = 0.3. P(not red)?
+19.  P(win) = 0.45. P(not win)?
+20.  P(rain) = 3 8 . P(no rain)?
+21.  A bag has 4 green and 6 yellow. P(green)?
+22.  A dice: P(1 or 2)?
+23.  A 5-part spinner, numbers 1 to 5: P(odd)?
+24.  P(lose) = 0.8. P(not lose)?
+25.  A bag has 2 red, 3 blue and 5 white. P(not white)?
+26.  Cards 1 to 20: P(number ending in 5)?
+27.  A dice: P(prime number)?
+28.  Mark P(heads) on a 0 to 1 scale: what number?
+  
+ Probability (page 2) 
+  Probability
+  Great
+ Grade 4+ section Q29–32 use the tables. Probabilities add up to 1. Expected number = probability × trials.
+ Sparx U683 U408 U580
+ Spinner A
+ Colour Red Blue Green 
+ P 0.2 0.35 
+ Spinner B
+ Number 1 2 3 4 
+ P 0.1 0.3 0.25 
+29.  Spinner A: P(green)?
+30.  Spinner B: P(4)?
+31.  Spinner B: P(odd number)?
+32.  Spinner A: P(not blue)?
+33.  P(A) = x, P(B) = 2x, P(C) = 0.4. Find x.
+34.  20 counters: 5 red, 8 blue, the rest yellow. P(yellow)?
+35.  Same bag: P(red or blue)?
+36.  A dice: P(not a 6)?
+37.  Only red and blue counters. P(red) = 3 7 . P(blue)?
+38.  A letter from PROBABILITY: P(B)?
+39.  Jo says P(rain) = 0.6 and P(no rain) = 0.5. Why is she wrong?
+40.  Ali flips a coin 10 times and gets 7 heads. He says the coin is biased. Why might he be wrong?
+41.  4 milk, 3 dark and 5 white chocolates. P(not dark)?
+42.  Mia spins a spinner 50 times and Leo spins it 500 times. Whose results give the better estimate of the probability? Why?
+43.  A spinner has P(red) = 0.15. How many reds in 200 spins?
+44.  A fair dice is rolled 300 times. How many even numbers expected?
+45.  P(late) = 0.05. How many late days in 180?
+46.  A coin is flipped 50 times: 28 heads. Relative frequency of heads?
+ Killer
+ Grade 4+ section Exam-style problems.
+ Sparx U683 U104
+47.  P(red) = x, P(blue) = x, P(green) = 2x, P(yellow) = 0.2. Find P(green).
+48.  A bag has 4 red and 6 blue. 2 more red are added. Find P(red) now.
+49.  Only red and blue counters. P(red) = 0.4. There are 18 blue. How many red?
+50.  Two coins are flipped. List all the outcomes. Find P(one head and one tail).
+51.  A bag has 3 red and some blue counters. P(red) = 1 5 . How many blue?
+52.  A biased spinner: P(1) = 0.3, P(2) = 0.25, P(3) = 0.15, P(4) = x. It is spun 400 times. Estimate how many 4s.
+53.  Bag A has 3 red, 2 blue. Bag B has 5 red, 4 blue. Which bag gives the better chance of red? Show working.
+54.  A dice is rolled and a coin flipped. Find P(even number and a head).
+55.  Sam rolls a dice 60 times and gets twenty 6s. Is the dice fair? Explain.
+56.  P(rain on a day) = 0.3. In June (30 days), how many dry days would you expect?
+ 

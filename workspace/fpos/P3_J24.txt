@@ -1,0 +1,27 @@
+1|2|bar chart reading
+2|2|ordering negative temperatures
+3|2|linear sequence terms
+4|2|coin combinations totalling money
+5|3|comparing decimals and fractions
+6|3|faces edges vertices solids
+7|4|number machines
+8|3|fraction of total cost
+9|2|addition calculation
+10|5|frequency tree completion
+11|2|coordinates and reflection
+12|4|scatter graph correlation
+13|3|checking gradient with working
+14|2|expanding brackets
+15|3|simplifying algebraic expressions
+16|5|comparing bulk buying prices
+17|4|ratios and fractions
+18|2|pattern sequence expressions
+19|3|Pythagoras' theorem
+20|1|sampling bias
+21|1|identities versus equations
+22|5|percentage reduction hire costs
+23|2|cuboid side elevation
+24|6|speed distance time
+25|4|mean and pie charts
+26|2|percentage increase over years
+27|3|population density comparison

@@ -1,0 +1,25 @@
+1|4|number properties and calculation
+2|4|measurement, angles, area, perimeter
+3|4|negative numbers and powers
+4|2|simplifying fractions
+5|4|money problems with special offers
+6|2|mixed numbers and decimals to fractions
+7|4|pictogram data completion
+8|5|substitution and rearranging formulas
+9|3|equivalent values matching
+10|3|order of operations
+11|2|unit conversion
+12|1|percentage increase
+13|3|ratio and bar charts
+14|3|comparing data statistics
+15|3|percentage of shaded area
+16|3|average speed calculation
+17|3|angles on a straight line
+18|3|prime factors and multiplication
+19|4|ratio and fraction sharing
+20|4|scatter graph correlation and estimates
+21|3|solving equations with indices
+22|2|expanding and simplifying brackets
+23|2|reciprocal graph sketching
+24|5|algebra with mean of ages
+25|4|mixed number division

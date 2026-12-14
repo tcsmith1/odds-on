@@ -1,0 +1,20 @@
+from pick import pick, sgH, order
+from testgen import P, Q
+import th4, th5, th6, th7
+import sk as _sk
+from draw import side
+names={"h-circles":("19","Circle theorems"),"h-surds":("29","Surds"),"h-algfrac":("32","Algebraic fractions"),"h-perp":("43","Perpendicular lines"),"h-cts":("44","Completing the square"),
+       "h-histograms":("45","Histograms"),"h-congruence":("55","Congruence"),"h-sinerule":("56","Sine rule"),"h-cosrule":("57","Cosine rule"),"h-area":("58","½ab sin C")}
+full={"h-circles":"Circle theorems","h-surds":"Surds","h-algfrac":"Algebraic fractions","h-perp":"Parallel & perpendicular lines","h-cts":"Completing the square","h-histograms":"Histograms",
+      "h-congruence":"Congruent triangles","h-sinerule":"The sine rule","h-cosrule":"The cosine rule","h-area":"Area of a triangle: ½ab sin C"}
+AF=pick("th5",3); AF['parts'].append(P("Simplify "+__import__('fh').Fr("3x + 6","3"),1,"x + 2"))
+CR=pick("th7",10); CR['parts'][0]['text']=side(CR['parts'][0]['text'],_sk.para_diag(),w=185)
+CK=pick("th7",17); CK['parts'][0]['text']=side(CK['parts'][0]['text'],_sk.kite_diag(),w=170)
+COSK=pick("th7",19); COSK['parts']=COSK['parts'][:1]
+qs=[pick("th4",1),pick("th5",2),AF,pick("th6",3),pick("th6",4),pick("th5",6),pick("th7",3),pick("th7",4),pick("th7",5),pick("th7",6),
+    pick("th4",11),pick("th5",11),pick("th6",11),pick("th6",12),pick("th5",15,refs={"Q7":"Q6"}),CR,pick("th7",11),pick("th7",12),pick("th7",13),
+    pick("th4",21),pick("th5",24,refs={"Q7":"Q6"}),CK,pick("th7",18),COSK,pick("th7",20)]
+RK={k:(int(v[0]),k) for k,v in names.items()}
+qs=order(qs,lambda t:RK[t])
+T=dict(tier="Higher",no=6,grade="Grade 7 tests",gnum=7,title="Grade 7 check: test 1",range="19 to 58",why="It checks the grade 7 topics. It tells you where to start on them if you are aiming for a 7.",names=names,full=full,qs=qs,sg=sgH(names))
+print("marks",sum(p['marks'] for q in qs for p in q['parts']))

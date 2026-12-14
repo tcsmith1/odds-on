@@ -1,0 +1,750 @@
+{
+ "mm": [
+  {
+   "n": 1,
+   "file": "/home/claude/mm/fig/mm_parallel.png",
+   "title": "Angles in parallel lines",
+   "H": false,
+   "note": "Two parallel lines (arrows), a line crossing both, an angle of 62° and three angles a, b and c. Words: parallel, transversal, alternate, corresponding, co-interior.",
+   "w": 764,
+   "h": 605
+  },
+  {
+   "n": 2,
+   "file": "/home/claude/mm/fig/mm_isosceles.png",
+   "title": "Isosceles triangle and an exterior angle",
+   "H": false,
+   "note": "Triangle ABC with AB = AC (tick marks), 40° at A, BC extended to D, angle x outside at C. Words: isosceles, equal sides, base angles, extended, exterior angle.",
+   "w": 671,
+   "h": 638
+  },
+  {
+   "n": 3,
+   "file": "/home/claude/mm/fig/mm_line.png",
+   "title": "Straight-line graph: y = 2x − 1",
+   "H": false,
+   "note": "Axes, the line y = 2x − 1, crossing the y-axis at −1, a gradient triangle 1 across and 2 up. Words: y-intercept, gradient, across, up, steep.",
+   "w": 778,
+   "h": 974
+  },
+  {
+   "n": 4,
+   "file": "/home/claude/mm/fig/mm_graphs.png",
+   "title": "Graph shapes",
+   "H": false,
+   "note": "Four small graphs: A a U-shaped quadratic, B a cubic, C a reciprocal in two parts, D a straight line going down. Words: quadratic, cubic, reciprocal, linear, negative gradient.",
+   "w": 857,
+   "h": 759
+  },
+  {
+   "n": 5,
+   "file": "/home/claude/mm/fig/mm_ineq.png",
+   "title": "Inequalities on a number line",
+   "H": false,
+   "note": "Two number lines from −5 to 5. A: open circle at −2, filled circle at 3, joined. B: filled circle at 1, arrow to the right. Words: open (not included), filled (included), arrow.",
+   "w": 981,
+   "h": 420
+  },
+  {
+   "n": 6,
+   "file": "/home/claude/mm/fig/mm_venn.png",
+   "title": "Venn diagram",
+   "H": false,
+   "note": "A rectangle (ξ) with two overlapping circles A and B: 7 in A only, 4 in the overlap, 9 in B only, 5 outside. Words: universal set, overlap, intersection, outside both.",
+   "w": 795,
+   "h": 541
+  },
+  {
+   "n": 7,
+   "file": "/home/claude/mm/fig/mm_pythag.png",
+   "title": "Pythagoras' theorem",
+   "H": false,
+   "note": "A right-angled triangle: 6 cm up, 8 cm across, the sloping side x. Right angle in the bottom left. Words: right angle, hypotenuse, opposite the right angle.",
+   "w": 763,
+   "h": 574
+  },
+  {
+   "n": 8,
+   "file": "/home/claude/mm/fig/mm_soh.png",
+   "title": "SOH CAH TOA",
+   "H": false,
+   "note": "Right-angled triangle, right angle bottom right, 35° at the bottom left, the sloping side 12 cm, the vertical side x. Words: hypotenuse, opposite, adjacent, angle.",
+   "w": 795,
+   "h": 504
+  },
+  {
+   "n": 9,
+   "file": "/home/claude/mm/fig/mm_enlarge.png",
+   "title": "Enlargement",
+   "H": false,
+   "note": "A grid. Small triangle A, bigger triangle B (scale factor 2), centre of enlargement C with dashed rays through the corners. Words: centre, scale factor, rays, corresponding corners.",
+   "w": 855,
+   "h": 697
+  },
+  {
+   "n": 10,
+   "file": "/home/claude/mm/fig/mm_prism.png",
+   "title": "Prism",
+   "H": false,
+   "note": "A triangular prism: right-angled triangle cross-section 6 cm by 4 cm at the front, length 10 cm going back, hidden edges dashed. Words: cross-section, prism, length, hidden edges.",
+   "w": 826,
+   "h": 517
+  },
+  {
+   "n": 11,
+   "file": "/home/claude/mm/fig/mm_ftree.png",
+   "title": "Frequency tree",
+   "H": false,
+   "note": "80 people split into 50 adults and 30 children. Adults: 35 tea, 15 coffee. Children: 12 tea, 18 coffee. Words: branches, splits into, boxes.",
+   "w": 888,
+   "h": 494
+  },
+  {
+   "n": 12,
+   "file": "/home/claude/mm/fig/mm_tree.png",
+   "title": "Tree diagram",
+   "H": false,
+   "note": "Two spins. First branches R 0.3 and B 0.7; each splits again into R 0.3 and B 0.7. Words: first spin, second spin, branch, probability on each branch.",
+   "w": 701,
+   "h": 605
+  },
+  {
+   "n": 13,
+   "file": "/home/claude/mm/fig/mm_area.png",
+   "title": "Area: triangle and parallelogram",
+   "H": false,
+   "note": "(a) A triangle, base 10 cm, dashed perpendicular height 6 cm. (b) A parallelogram, base 9 cm, dashed perpendicular height 4 cm. Words: base, perpendicular height, right angle, dashed.",
+   "w": 888,
+   "h": 352
+  },
+  {
+   "n": 14,
+   "file": "/home/claude/mm/fig/mm_ftree60.png",
+   "title": "Factor tree",
+   "H": false,
+   "note": "60 splits into 6 and 10. 6 splits into 2 and 3; 10 splits into 2 and 5. The primes are circled. Words: splits into, branches, circled primes.",
+   "w": 578,
+   "h": 477
+  },
+  {
+   "n": 15,
+   "file": "/home/claude/mm/fig/mm_dtime.png",
+   "title": "Distance–time graph",
+   "H": false,
+   "note": "Time (minutes) across to 60, distance from home (km) up to 10. Straight up to 8 km at 20 minutes, flat until 35 minutes, straight back to 0 at 60. Words: horizontal, slope, axes, scale.",
+   "w": 929,
+   "h": 720
+  },
+  {
+   "n": 16,
+   "file": "/home/claude/mm/fig/mm_scatter.png",
+   "title": "Scatter graph",
+   "H": false,
+   "note": "Hours of revision across (0 to 20), test score up (0 to 22), crosses rising left to right, a line of best fit. Words: positive correlation, line of best fit, crosses, axes.",
+   "w": 915,
+   "h": 707
+  },
+  {
+   "n": 17,
+   "file": "/home/claude/mm/fig/mm_bearing.png",
+   "title": "Bearings",
+   "H": false,
+   "note": "Point A with a North arrow, line from A up and right to B (bearing 065°), North arrow at B too. Words: North line, clockwise, bearing, three figures.",
+   "w": 733,
+   "h": 599
+  },
+  {
+   "n": 18,
+   "file": "/home/claude/mm/fig/mm_polygon.png",
+   "title": "Polygon angles",
+   "H": false,
+   "note": "A regular hexagon, flat at the top. At the top-right corner: interior angle i inside, exterior angle e outside, made by extending the top side. Words: regular, hexagon, interior, exterior, extend.",
+   "w": 733,
+   "h": 637
+  },
+  {
+   "n": 19,
+   "file": "/home/claude/mm/fig/mm_loci.png",
+   "title": "Constructions: perpendicular bisector",
+   "H": false,
+   "note": "Line AB, a pair of arcs from A and from B crossing above and below, a straight line through both crossings. Words: arcs, compass, crossing points, at right angles, halfway.",
+   "w": 666,
+   "h": 666
+  },
+  {
+   "n": 20,
+   "file": "/home/claude/mm/fig/mm_ct_centre.png",
+   "title": "Circle theorem: angle at the centre",
+   "H": true,
+   "note": "Circle with centre O. A and B at the bottom, P at the top. Lines PA, PB, OA, OB. Angle x at P, angle 2x at O. Words: centre, circumference, twice, arc.",
+   "w": 733,
+   "h": 719
+  },
+  {
+   "n": 21,
+   "file": "/home/claude/mm/fig/mm_ct_semi.png",
+   "title": "Circle theorem: angle in a semicircle",
+   "H": true,
+   "note": "Diameter AB through the centre O. C on the circle at the top left. Triangle ABC with a right angle at C. Words: diameter, semicircle, right angle, centre.",
+   "w": 733,
+   "h": 719
+  },
+  {
+   "n": 22,
+   "file": "/home/claude/mm/fig/mm_ct_segment.png",
+   "title": "Circle theorem: angles in the same segment",
+   "H": true,
+   "note": "Chord AB at the bottom. C and D on the top arc. Lines from C and from D to A and B, crossing. Equal angles x at C and D. Words: chord, same segment, equal angles.",
+   "w": 733,
+   "h": 719
+  },
+  {
+   "n": 23,
+   "file": "/home/claude/mm/fig/mm_ct_cyclic.png",
+   "title": "Circle theorem: cyclic quadrilateral",
+   "H": true,
+   "note": "Quadrilateral ABCD with all four corners on the circle. Angle x at A, angle 180° − x opposite at C. Words: cyclic, opposite angles, add to 180°.",
+   "w": 733,
+   "h": 719
+  },
+  {
+   "n": 24,
+   "file": "/home/claude/mm/fig/mm_ct_tangent.png",
+   "title": "Circle theorem: tangent and radius",
+   "H": true,
+   "note": "Circle with centre O, a radius OP to the right, a vertical tangent touching at P, right angle between them. Words: radius, tangent, touches, 90°.",
+   "w": 764,
+   "h": 666
+  },
+  {
+   "n": 25,
+   "file": "/home/claude/mm/fig/mm_ct_twotan.png",
+   "title": "Circle theorem: two tangents from a point",
+   "H": true,
+   "note": "Circle centre O, a point T outside on the right, tangents TA and TB (equal: tick marks), radii OA and OB with right angles at A and B. Words: tangents, equal length, right angles, kite.",
+   "w": 888,
+   "h": 556
+  },
+  {
+   "n": 26,
+   "file": "/home/claude/mm/fig/mm_ct_altseg.png",
+   "title": "Circle theorem: alternate segment",
+   "H": true,
+   "note": "A tangent along the bottom touching at A. Triangle ABC inside the circle. Angle x between the tangent and AB, equal angle x at C. Words: tangent, chord, alternate segment.",
+   "w": 764,
+   "h": 697
+  },
+  {
+   "n": 27,
+   "file": "/home/claude/mm/fig/mm_ct_chord.png",
+   "title": "Circle theorem: chord and centre",
+   "H": true,
+   "note": "Chord AB below the centre O. A line from O down to M, the middle of AB, at right angles. Equal tick marks on AM and MB. Words: perpendicular, bisects, chord, midpoint.",
+   "w": 733,
+   "h": 719
+  },
+  {
+   "n": 28,
+   "file": "/home/claude/mm/fig/mm_hist.png",
+   "title": "Histogram",
+   "H": true,
+   "note": "Time t (minutes) across: bars 0–10 (height 1.2), 10–15 (3.2), 15–20 (2.6), 20–40 (0.8). Frequency density up, to 3.5. Words: frequency density, unequal widths, class, bar.",
+   "w": 968,
+   "h": 707
+  },
+  {
+   "n": 29,
+   "file": "/home/claude/mm/fig/mm_cfbox.png",
+   "title": "Cumulative frequency and box plot",
+   "H": true,
+   "note": "An S-shaped curve: crosses at (10, 6), (20, 22), (30, 48), (40, 72), (50, 80). Below it, a box plot on the same scale. Words: cumulative frequency, plotted at the end of each class, median, quartiles, whiskers.",
+   "w": 957,
+   "h": 828
+  },
+  {
+   "n": 30,
+   "file": "/home/claude/mm/fig/mm_vectors.png",
+   "title": "Vectors",
+   "H": true,
+   "note": "Parallelogram OACB: OA is vector a along the bottom, OB is vector b up and right. M is the midpoint of AC; a line from O to M. Words: vector, arrow, parallel (arrow marks), midpoint.",
+   "w": 857,
+   "h": 514
+  }
+ ],
+ "mb": [
+  {
+   "n": 1,
+   "title": "Probability rules",
+   "H": false,
+   "prompt": [
+    {
+     "t": "How do you find a missing probability? What is relative frequency? How do you find expected outcomes?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb01.png",
+   "w": 2080,
+   "h": 530,
+   "sheet": "Higher Gold 1 blurt"
+  },
+  {
+   "n": 2,
+   "title": "Venn diagrams and set notation",
+   "H": false,
+   "prompt": [
+    {
+     "t": "What do ξ, ∩, ∪ and ′ mean?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb02.png",
+   "w": 2080,
+   "h": 594,
+   "sheet": "Higher Gold 2 blurt"
+  },
+  {
+   "n": 3,
+   "title": "Pythagoras' theorem",
+   "H": false,
+   "prompt": [
+    {
+     "t": "Which side is the hypotenuse? How do you find the hypotenuse, and how do you find a shorter side? (The formula is on your formulae sheet.)",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb03.png",
+   "w": 2080,
+   "h": 886,
+   "sheet": "Foundation Best of the rest blurt"
+  },
+  {
+   "n": 4,
+   "title": "SOH CAH TOA",
+   "H": false,
+   "prompt": [
+    {
+     "t": "Label the sides. How do you choose between SOH CAH TOA and Pythagoras? How do you find an angle? (The ratios are on your formulae sheet.)",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb04.png",
+   "w": 2080,
+   "h": 848,
+   "sheet": "Higher Gold 2 blurt"
+  },
+  {
+   "n": 5,
+   "title": "Exact trig values",
+   "H": false,
+   "prompt": [
+    {
+     "t": "Draw the table of sin and cos for 0°, 30°, 45°, 60° and 90°.",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb05.png",
+   "w": 2080,
+   "h": 952,
+   "sheet": "Higher Gold 4 blurt"
+  },
+  {
+   "n": 6,
+   "title": "Compound interest, growth and decay",
+   "H": false,
+   "prompt": [
+    {
+     "t": "How do you use multipliers for repeated change? (The compound interest formula is on your formulae sheet.)",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb06.png",
+   "w": 2080,
+   "h": 380,
+   "sheet": "Higher Gold 3 blurt"
+  },
+  {
+   "n": 7,
+   "title": "Reverse percentages",
+   "H": false,
+   "prompt": [
+    {
+     "t": "How do you find the original amount?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb07.png",
+   "w": 2080,
+   "h": 278,
+   "sheet": "Higher Gold 4 blurt"
+  },
+  {
+   "n": 8,
+   "title": "Laws of indices",
+   "H": false,
+   "prompt": [
+    {
+     "t": "Write the index laws.",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb08.png",
+   "w": 2080,
+   "h": 372,
+   "sheet": "Higher Gold 2 blurt"
+  },
+  {
+   "n": 9,
+   "title": "Fraction arithmetic",
+   "H": false,
+   "prompt": [
+    {
+     "t": "How do you add, subtract, multiply and divide fractions and mixed numbers?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb09.png",
+   "w": 2080,
+   "h": 608,
+   "sheet": "Higher Gold 2 blurt"
+  },
+  {
+   "n": 10,
+   "title": "Angle facts and reasons",
+   "H": false,
+   "prompt": [
+    {
+     "t": "Write the angle facts with their exact reason wording.",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb10.png",
+   "w": 2080,
+   "h": 978,
+   "sheet": "Higher Gold 1 blurt"
+  },
+  {
+   "n": 11,
+   "title": "Angles in parallel lines",
+   "H": false,
+   "prompt": [
+    {
+     "t": "Name the three pairs of angles in parallel lines. Which are equal?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb11.png",
+   "w": 2080,
+   "h": 712,
+   "sheet": "Foundation Silver 2 blurt"
+  },
+  {
+   "n": 12,
+   "title": "Angles in polygons",
+   "H": false,
+   "prompt": [
+    {
+     "t": "What do interior and exterior angles add up to?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb12.png",
+   "w": 2080,
+   "h": 774,
+   "sheet": "Higher Gold 4 blurt"
+  },
+  {
+   "n": 13,
+   "title": "Straight-line graphs",
+   "H": false,
+   "prompt": [
+    {
+     "t": "What are m and c? How do you find the equation through two points?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb13.png",
+   "w": 2080,
+   "h": 530,
+   "sheet": "Higher Gold 1 blurt"
+  },
+  {
+   "n": 14,
+   "title": "Standard form",
+   "H": false,
+   "prompt": [
+    {
+     "t": "What form must A take? How do you multiply and divide?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb14.png",
+   "w": 2080,
+   "h": 450,
+   "sheet": "Higher Gold 3 blurt"
+  },
+  {
+   "n": 15,
+   "title": "Speed, density and pressure",
+   "H": false,
+   "prompt": [
+    {
+     "t": "Write the three formulae and their units. How do you convert minutes into hours?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb15.png",
+   "w": 2080,
+   "h": 500,
+   "sheet": "Higher Gold 3 blurt"
+  },
+  {
+   "n": 16,
+   "title": "Bearings",
+   "H": false,
+   "prompt": [
+    {
+     "t": "Write the three rules for a bearing.",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb16.png",
+   "w": 3120,
+   "h": 1146,
+   "sheet": "Foundation Best of the rest blurt"
+  },
+  {
+   "n": 17,
+   "title": "Tree diagrams",
+   "H": false,
+   "prompt": [
+    {
+     "t": "What do you do along and between the branches? How do you find P(at least one)?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb17.png",
+   "w": 2080,
+   "h": 832,
+   "sheet": "Higher Gold 4 blurt"
+  },
+  {
+   "n": 18,
+   "title": "Transformations",
+   "H": false,
+   "prompt": [
+    {
+     "t": "What must you state to describe each transformation fully?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb18.png",
+   "w": 2080,
+   "h": 528,
+   "sheet": "Higher Gold 3 blurt"
+  },
+  {
+   "n": 19,
+   "title": "Primes, HCF and LCM",
+   "H": false,
+   "prompt": [
+    {
+     "t": "How do you find the HCF and LCM from prime factors?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb19.png",
+   "w": 2080,
+   "h": 698,
+   "sheet": "Higher Gold 3 blurt"
+  },
+  {
+   "n": 20,
+   "title": "Averages from tables",
+   "H": false,
+   "prompt": [
+    {
+     "t": "How do you find the mean from a frequency table? What changes for grouped data?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb20.png",
+   "w": 2080,
+   "h": 578,
+   "sheet": "Foundation Silver 2 blurt"
+  },
+  {
+   "n": 21,
+   "title": "Area and volume units",
+   "H": false,
+   "prompt": [
+    {
+     "t": "How many cm² in 1 m²? How many cm³ in 1 m³?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb21.png",
+   "w": 2080,
+   "h": 262,
+   "sheet": "Foundation Best of the rest blurt"
+  },
+  {
+   "n": 22,
+   "title": "Circles, arcs and sectors",
+   "H": false,
+   "prompt": [
+    {
+     "t": "How do you find arc length and sector area? (Circle formulae are on your formulae sheet.)",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb22.png",
+   "w": 2080,
+   "h": 1020,
+   "sheet": "Higher Gold 4 blurt"
+  },
+  {
+   "n": 23,
+   "title": "Expanding and factorising",
+   "H": false,
+   "prompt": [
+    {
+     "t": "How do you expand a bracket? How do you factorise fully?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb23.png",
+   "w": 2080,
+   "h": 528,
+   "sheet": "Foundation Silver 1 blurt"
+  },
+  {
+   "n": 24,
+   "title": "Direct and inverse proportion",
+   "H": true,
+   "prompt": [
+    {
+     "t": "How do you set up a proportion formula?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb24.png",
+   "w": 2080,
+   "h": 436,
+   "sheet": "Higher Gold 2 blurt"
+  },
+  {
+   "n": 25,
+   "title": "Negative, zero and fractional indices",
+   "H": true,
+   "prompt": [
+    {
+     "t": "What do a",
+     "sup": false
+    },
+    {
+     "t": "−n",
+     "sup": true
+    },
+    {
+     "t": ", a⁰ and a",
+     "sup": false
+    },
+    {
+     "t": "m/n",
+     "sup": true
+    },
+    {
+     "t": " mean?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb25.png",
+   "w": 2080,
+   "h": 586,
+   "sheet": "Higher Platinum blurt"
+  },
+  {
+   "n": 26,
+   "title": "Surds",
+   "H": true,
+   "prompt": [
+    {
+     "t": "How do you simplify a surd? How do you rationalise a denominator?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb26.png",
+   "w": 2080,
+   "h": 342,
+   "sheet": "Higher Diamond 1 blurt"
+  },
+  {
+   "n": 27,
+   "title": "Completing the square",
+   "H": true,
+   "prompt": [
+    {
+     "t": "How do you write x² + bx + c in completed square form? What does it tell you?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb27.png",
+   "w": 3120,
+   "h": 1088,
+   "sheet": "Higher Diamond 1 blurt"
+  },
+  {
+   "n": 28,
+   "title": "Functions",
+   "H": true,
+   "prompt": [
+    {
+     "t": "What do f(3), fg(x) and f",
+     "sup": false
+    },
+    {
+     "t": "−1",
+     "sup": true
+    },
+    {
+     "t": "(x) mean? How do you find an inverse?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb28.png",
+   "w": 2080,
+   "h": 436,
+   "sheet": "Higher Platinum blurt"
+  },
+  {
+   "n": 29,
+   "title": "Recurring decimals",
+   "H": true,
+   "prompt": [
+    {
+     "t": "How do you change a recurring decimal into a fraction?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb29.png",
+   "w": 2080,
+   "h": 514,
+   "sheet": "Higher Gold 4 blurt"
+  },
+  {
+   "n": 30,
+   "title": "Gradients and areas of curves",
+   "H": true,
+   "prompt": [
+    {
+     "t": "How do you estimate a gradient or an area under a curve? What do they mean on a graph?",
+     "sup": false
+    }
+   ],
+   "card": "/home/claude/mm/cards/mb30.png",
+   "w": 3120,
+   "h": 1202,
+   "sheet": "Higher Elite blurt"
+  }
+ ]
+}

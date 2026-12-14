@@ -1,0 +1,27 @@
+from pick import pick, sgH, order
+from testgen import P, Q
+import th4, th5, th6, th7
+import sk as _sk
+from draw import side
+names={"h-circles":("19","Circle theorems"),"h-surds":("29","Surds"),"h-algfrac":("32","Algebraic fractions"),"h-perp":("43","Perpendicular lines"),"h-cts":("44","Completing the square"),
+       "h-histograms":("45","Histograms"),"h-congruence":("55","Congruence"),"h-sinerule":("56","Sine rule"),"h-cosrule":("57","Cosine rule"),"h-area":("58","½ab sin C")}
+full={"h-circles":"Circle theorems","h-surds":"Surds","h-algfrac":"Algebraic fractions","h-perp":"Parallel & perpendicular lines","h-cts":"Completing the square","h-histograms":"Histograms",
+      "h-congruence":"Congruent triangles","h-sinerule":"The sine rule","h-cosrule":"The cosine rule","h-area":"Area of a triangle: ½ab sin C"}
+AF=pick("th5",3); AF['parts'].append(P("Simplify "+__import__('fh').Fr("3x + 6","3"),1,"x + 2"))
+CR=pick("th7",10); CR['parts'][0]['text']=side(CR['parts'][0]['text'],_sk.para_diag(),w=185)
+CK=pick("th7",17); CK['parts'][0]['text']=side(CK['parts'][0]['text'],_sk.kite_diag(),w=170)
+COSK=pick("th7",19); COSK['parts']=COSK['parts'][:1]
+import re
+HG=pick("th5",6); HG['parts'][0]['text']=HG['parts'][0]['text'].replace("how long 70 people waited","how long some people waited at a clinic")
+assert "some people" in HG['parts'][0]['text']
+HIS=re.search(r'<svg.*?</svg>',HG['parts'][0]['text'],re.S).group(0)
+HGR=pick("th5",15); HGR['parts'][0]['text']=HGR['parts'][0]['text'].replace("Use the histogram in Q7.","The histogram from Q6 is shown again.<br>"+HIS)
+HK=pick("th5",24); HK['parts'][0]['text']=HK['parts'][0]['text'].replace("Use the histogram in Q7 to estimate","The histogram from Q6 is shown again.<br>"+HIS+"Use it to estimate")
+assert HIS in HGR['parts'][0]['text'] and HIS in HK['parts'][0]['text']
+qs=[pick("th4",1),pick("th5",2),AF,pick("th6",3),pick("th6",4),HG,pick("th7",3),pick("th7",4),pick("th7",5),pick("th7",6),
+    pick("th4",11),pick("th5",11),pick("th6",11),pick("th6",12),HGR,CR,pick("th7",11),pick("th7",12),pick("th7",13),
+    pick("th4",21),HK,CK,pick("th7",18),COSK,pick("th7",20)]
+RK={k:(int(v[0]),k) for k,v in names.items()}
+qs=order(qs,lambda t:RK[t])
+T=dict(tier="Higher",no=6,grade="Grade 7 tests",gnum=7,title="Grade 7 check: test 1",range="19 to 58",why="It checks the grade 7 topics. It tells you where to start on them if you are aiming for a 7.",names=names,full=full,qs=qs,sg=sgH(names))
+print("marks",sum(p['marks'] for q in qs for p in q['parts']))

@@ -1,0 +1,1243 @@
+{
+ "starters": [
+  [
+   {
+    "topic": 1,
+    "name": "Probability",
+    "level": "Good",
+    "q": "A spinner can land on red, blue or green. P(red) = 0.35 and P(blue) = 0.4. Work out P(green).",
+    "a": "0.25"
+   },
+   {
+    "topic": 2,
+    "name": "Combining ratios",
+    "level": "Good",
+    "q": "Simplify 24 : 36 : 60",
+    "a": "2 : 3 : 5"
+   },
+   {
+    "topic": 3,
+    "name": "y = mx + c",
+    "level": "Good",
+    "q": "Write down the gradient and the y-intercept of y = 5 − 3x",
+    "a": "gradient −3, y-intercept 5"
+   },
+   {
+    "topic": 4,
+    "name": "Percentages",
+    "level": "Good",
+    "q": "Work out 35% of £240",
+    "a": "£84"
+   },
+   {
+    "topic": 5,
+    "name": "Expanding brackets",
+    "level": "Great",
+    "q": "Expand and simplify (x + 5)(x − 3)",
+    "a": "x^{2} + 2x − 15"
+   },
+   {
+    "topic": 6,
+    "name": "Units",
+    "level": "Great",
+    "q": "Convert 4 m^{2} to cm^{2}",
+    "a": "40 000 cm^{2}",
+    "w": "× 100^{2}"
+   },
+   {
+    "topic": 7,
+    "name": "Linear equations",
+    "level": "Great",
+    "q": "Solve 7x − 4 = 3x + 18",
+    "a": "x = 5.5"
+   },
+   {
+    "topic": 8,
+    "name": "Angle facts",
+    "level": "Great",
+    "q": "The triangle is isosceles. Find x.",
+    "a": "70°",
+    "w": "(180 − 40) ÷ 2",
+    "img": "r1"
+   },
+   {
+    "topic": 10,
+    "name": "Index laws",
+    "level": "Killer",
+    "q": "Write 8^{3} × 4^{2} as a single power of 2",
+    "a": "2^{13}"
+   },
+   {
+    "topic": 11,
+    "name": "Fractions",
+    "level": "Killer",
+    "q": "A rectangle measures 2½ cm by 3⅕ cm. Work out its area.",
+    "a": "8 cm^{2}"
+   },
+   {
+    "topic": 16,
+    "name": "Fractional indices",
+    "level": "Killer",
+    "q": "Work out",
+    "a": "4/9",
+    "m": "\\left(\\frac{27}{8}\\right)^{-\\frac{2}{3}}",
+    "am": "\\frac{4}{9}",
+    "mimg": "math/b2f5697e62.png",
+    "aimg": "math/244a82b90c.png"
+   },
+   {
+    "topic": 29,
+    "name": "Surds",
+    "level": "Killer",
+    "q": "Expand and simplify (2 + √3)^{2}",
+    "a": "7 + 4√3"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Probability",
+    "level": "Great",
+    "q": "40 students: 18 are boys. 12 boys like tea, the rest like coffee. 15 girls like coffee. A student is picked at random. Work out P(likes tea).",
+    "a": "¹⁹⁄₄₀",
+    "w": "girls 22, girls tea 7, tea 12 + 7 = 19",
+    "am": "\\frac{19}{40}",
+    "aimg": "math/0bd72fafe7.png"
+   },
+   {
+    "topic": 2,
+    "name": "Combining ratios",
+    "level": "Great",
+    "q": "a : b = 2 : 3 and b : c = 4 : 5. Write a : b : c in its simplest form.",
+    "a": "8 : 12 : 15"
+   },
+   {
+    "topic": 3,
+    "name": "y = mx + c",
+    "level": "Great",
+    "q": "Find the equation of the line through (2, 7) and (5, 16).",
+    "a": "y = 3x + 1"
+   },
+   {
+    "topic": 4,
+    "name": "Percentages",
+    "level": "Great",
+    "q": "A price rises from £40 to £46. Work out the percentage increase.",
+    "a": "15%"
+   },
+   {
+    "topic": 5,
+    "name": "Expanding brackets",
+    "level": "Killer",
+    "q": "Expand and simplify (x + 1)(x + 2)(x − 3)",
+    "a": "x^{3} − 7x − 6"
+   },
+   {
+    "topic": 6,
+    "name": "Units",
+    "level": "Killer",
+    "q": "Convert 2.5 m^{3} to cm^{3}",
+    "a": "2 500 000 cm^{3}",
+    "w": "× 100^{3}"
+   },
+   {
+    "topic": 7,
+    "name": "Linear equations",
+    "level": "Killer",
+    "q": "Solve",
+    "a": "x = 24",
+    "m": "\\frac{x}{3}+\\frac{x}{4}=14",
+    "mimg": "math/296586ab0a.png"
+   },
+   {
+    "topic": 8,
+    "name": "Angle facts",
+    "level": "Killer",
+    "q": "AB = AC. Find angle BAC. Give reasons.",
+    "a": "44°",
+    "w": "ACB = 68° (straight line), ABC = 68° (isosceles), 180 − 136",
+    "img": "k1"
+   },
+   {
+    "topic": 10,
+    "name": "Index laws",
+    "level": "Good",
+    "q": "Simplify a^{5} × a^{3}",
+    "a": "a^{8}"
+   },
+   {
+    "topic": 11,
+    "name": "Fractions",
+    "level": "Good",
+    "q": "Work out",
+    "a": "¹¹⁄₁₂",
+    "m": "\\frac{2}{3}+\\frac{1}{4}",
+    "am": "\\frac{11}{12}",
+    "mimg": "math/409ab68db2.png",
+    "aimg": "math/d354980f7e.png"
+   },
+   {
+    "topic": 16,
+    "name": "Fractional indices",
+    "level": "Good",
+    "q": "Work out",
+    "a": "1/25",
+    "m": "5^{-2}",
+    "am": "\\frac{1}{25}",
+    "mimg": "math/be2c13ee3a.png",
+    "aimg": "math/5e5e8724f4.png"
+   },
+   {
+    "topic": 29,
+    "name": "Surds",
+    "level": "Good",
+    "q": "Simplify √50",
+    "a": "5√2"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Probability",
+    "level": "Killer",
+    "q": "A bag has red and blue counters in the ratio 2 : 3. Two counters are taken, with replacement. Work out P(different colours).",
+    "a": "¹²⁄₂₅",
+    "w": "2 × ²⁄₅ × ³⁄₅",
+    "am": "\\frac{12}{25}",
+    "aimg": "math/367f00d821.png"
+   },
+   {
+    "topic": 2,
+    "name": "Combining ratios",
+    "level": "Killer",
+    "q": "Boys : girls in a club = 3 : 5. Then 6 more boys join and the ratio becomes 1 : 1. How many people were in the club at the start?",
+    "a": "24",
+    "w": "3k + 6 = 5k, k = 3"
+   },
+   {
+    "topic": 3,
+    "name": "y = mx + c",
+    "level": "Killer",
+    "q": "Find the equation of the line perpendicular to y = 2x + 1 that passes through (4, 3).",
+    "a": "y = −½x + 5"
+   },
+   {
+    "topic": 4,
+    "name": "Percentages",
+    "level": "Killer",
+    "q": "A price goes up by 20%, then down by 20%. Work out the overall percentage change.",
+    "a": "4% decrease",
+    "w": "1.2 × 0.8 = 0.96"
+   },
+   {
+    "topic": 5,
+    "name": "Expanding brackets",
+    "level": "Good",
+    "q": "Expand 4(3x − 5)",
+    "a": "12x − 20"
+   },
+   {
+    "topic": 6,
+    "name": "Units",
+    "level": "Good",
+    "q": "Convert 3.4 km to metres.",
+    "a": "3400 m"
+   },
+   {
+    "topic": 7,
+    "name": "Linear equations",
+    "level": "Good",
+    "q": "Solve 5x − 7 = 18",
+    "a": "x = 5"
+   },
+   {
+    "topic": 8,
+    "name": "Angle facts",
+    "level": "Good",
+    "q": "Find x. Give a reason.",
+    "a": "62°: alternate angles are equal",
+    "img": "g1"
+   },
+   {
+    "topic": 10,
+    "name": "Index laws",
+    "level": "Great",
+    "q": "Simplify 3a^{2}b × 4a^{5}b^{3}",
+    "a": "12a^{7}b^{4}"
+   },
+   {
+    "topic": 11,
+    "name": "Fractions",
+    "level": "Great",
+    "q": "Work out",
+    "a": "4¹⁄₁₂",
+    "m": "2\\frac{1}{3}+1\\frac{3}{4}",
+    "am": "4\\frac{1}{12}",
+    "mimg": "math/99f7839421.png",
+    "aimg": "math/b401fdc0ab.png"
+   },
+   {
+    "topic": 16,
+    "name": "Fractional indices",
+    "level": "Great",
+    "q": "Work out",
+    "a": "9",
+    "m": "27^{\\frac{2}{3}}",
+    "mimg": "math/3c66dd50ad.png"
+   },
+   {
+    "topic": 29,
+    "name": "Surds",
+    "level": "Great",
+    "q": "Simplify √18 + √32",
+    "a": "7√2"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Probability",
+    "level": "Good",
+    "q": "A fair dice is rolled 300 times. Estimate how many times it lands on 5.",
+    "a": "50",
+    "w": "300 × ¹⁄₆"
+   },
+   {
+    "topic": 2,
+    "name": "Combining ratios",
+    "level": "Great",
+    "q": "x : y = 3 : 4 and y : z = 6 : 7. Work out x : z",
+    "a": "9 : 14",
+    "w": "9 : 12 and 12 : 14"
+   },
+   {
+    "topic": 3,
+    "name": "y = mx + c",
+    "level": "Killer",
+    "q": "Find the coordinates where y = 3x − 5 meets y = x + 3.",
+    "a": "(4, 7)"
+   },
+   {
+    "topic": 4,
+    "name": "Percentages",
+    "level": "Good",
+    "q": "Increase £60 by 15%",
+    "a": "£69"
+   },
+   {
+    "topic": 5,
+    "name": "Expanding brackets",
+    "level": "Great",
+    "q": "Expand and simplify (2x − 3)^{2}",
+    "a": "4x^{2} − 12x + 9"
+   },
+   {
+    "topic": 6,
+    "name": "Units",
+    "level": "Killer",
+    "q": "Water flows at 15 litres per minute. Work out the rate in cm^{3} per second.",
+    "a": "250 cm^{3}/s",
+    "w": "15 000 ÷ 60"
+   },
+   {
+    "topic": 7,
+    "name": "Linear equations",
+    "level": "Good",
+    "q": "Solve",
+    "a": "x = 17",
+    "m": "\\frac{x+3}{4}=5",
+    "mimg": "math/85858b1deb.png"
+   },
+   {
+    "topic": 8,
+    "name": "Angle facts",
+    "level": "Great",
+    "q": "Find x. Give a reason.",
+    "a": "65°: co-interior angles add up to 180°",
+    "img": "r2"
+   },
+   {
+    "topic": 10,
+    "name": "Index laws",
+    "level": "Killer",
+    "q": "Solve 3^{2x + 1} = 3^{x + 5}",
+    "a": "x = 4"
+   },
+   {
+    "topic": 11,
+    "name": "Fractions",
+    "level": "Good",
+    "q": "Work out",
+    "a": "²⁄₇",
+    "m": "\\frac{3}{5}\\times\\frac{10}{21}",
+    "am": "\\frac{2}{7}",
+    "mimg": "math/4584640ac3.png",
+    "aimg": "math/b3ea87ac5f.png"
+   },
+   {
+    "topic": 16,
+    "name": "Fractional indices",
+    "level": "Great",
+    "q": "Work out",
+    "a": "1/4",
+    "m": "16^{-\\frac{1}{2}}",
+    "am": "\\frac{1}{4}",
+    "mimg": "math/06b330f278.png",
+    "aimg": "math/7d29643bee.png"
+   },
+   {
+    "topic": 29,
+    "name": "Surds",
+    "level": "Killer",
+    "q": "Rationalise the denominator",
+    "a": "√5 + 1",
+    "w": "multiply top and bottom by √5 + 1; the bottom becomes 5 − 1 = 4",
+    "m": "\\frac{4}{\\sqrt{5}-1}",
+    "mimg": "math/4666d55f34.png"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Probability",
+    "level": "Great",
+    "q": "P(rain on Saturday) = 0.3 and P(rain on Sunday) = 0.4, independently. Work out P(rain on both days).",
+    "a": "0.12",
+    "w": "0.3 × 0.4"
+   },
+   {
+    "topic": 2,
+    "name": "Combining ratios",
+    "level": "Killer",
+    "q": "Tom : Sam = 5 : 3 (money). Tom gives Sam £12 and now they have the same. How much did Tom have at the start?",
+    "a": "£60",
+    "w": "5k − 12 = 3k + 12, k = 12"
+   },
+   {
+    "topic": 3,
+    "name": "y = mx + c",
+    "level": "Good",
+    "q": "Work out the gradient of the line through (1, 3) and (4, 15).",
+    "a": "4",
+    "w": "12 ÷ 3"
+   },
+   {
+    "topic": 4,
+    "name": "Percentages",
+    "level": "Great",
+    "q": "A £150 coat is reduced by 20%, then by a further 10% of the sale price. Work out the final price.",
+    "a": "£108",
+    "w": "150 × 0.8 × 0.9"
+   },
+   {
+    "topic": 5,
+    "name": "Expanding brackets",
+    "level": "Killer",
+    "q": "Expand and simplify (x − 2)^{3}",
+    "a": "x^{3} − 6x^{2} + 12x − 8"
+   },
+   {
+    "topic": 6,
+    "name": "Units",
+    "level": "Good",
+    "q": "Convert 2500 g to kilograms.",
+    "a": "2.5 kg"
+   },
+   {
+    "topic": 7,
+    "name": "Linear equations",
+    "level": "Great",
+    "q": "Solve 5(x − 2) = 2(x + 7)",
+    "a": "x = 8"
+   },
+   {
+    "topic": 8,
+    "name": "Angle facts",
+    "level": "Killer",
+    "q": "Find x.",
+    "a": "x = 30",
+    "w": "co-interior: (3x + 10) + (2x + 20) = 180",
+    "img": "k2"
+   },
+   {
+    "topic": 10,
+    "name": "Index laws",
+    "level": "Good",
+    "q": "Simplify x^{9} ÷ x^{4}",
+    "a": "x^{5}"
+   },
+   {
+    "topic": 11,
+    "name": "Fractions",
+    "level": "Great",
+    "q": "Work out",
+    "a": "4¹⁄₂",
+    "m": "3\\frac{1}{2}\\times1\\frac{2}{7}",
+    "am": "4\\frac{1}{2}",
+    "mimg": "math/66f21e8fe2.png",
+    "aimg": "math/17e38e8e3c.png"
+   },
+   {
+    "topic": 16,
+    "name": "Fractional indices",
+    "level": "Killer",
+    "q": "Solve",
+    "a": "x = −2.5",
+    "w": "2^{2x} = 2^{−5}",
+    "m": "4^{x}=\\frac{1}{32}",
+    "mimg": "math/7e18c32a8a.png"
+   },
+   {
+    "topic": 29,
+    "name": "Surds",
+    "level": "Good",
+    "q": "Work out √12 × √3",
+    "a": "6"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Probability",
+    "level": "Killer",
+    "q": "P(pass a test) = 0.7. Two independent tests are taken. Work out P(passes at least one).",
+    "a": "0.91",
+    "w": "1 − 0.3 × 0.3"
+   },
+   {
+    "topic": 2,
+    "name": "Combining ratios",
+    "level": "Good",
+    "q": "Write 45 cm : 2 m in its simplest form.",
+    "a": "9 : 40",
+    "w": "45 : 200"
+   },
+   {
+    "topic": 3,
+    "name": "y = mx + c",
+    "level": "Great",
+    "q": "Find the equation of the line parallel to y = 4x − 3 that passes through (1, 6).",
+    "a": "y = 4x + 2"
+   },
+   {
+    "topic": 4,
+    "name": "Percentages",
+    "level": "Killer",
+    "q": "A rectangle's length rises by 10% and its width by 20%. Work out the percentage increase in its area.",
+    "a": "32%",
+    "w": "1.1 × 1.2 = 1.32"
+   },
+   {
+    "topic": 5,
+    "name": "Expanding brackets",
+    "level": "Good",
+    "q": "Expand and simplify 3(x + 4) + 2(x − 1)",
+    "a": "5x + 10"
+   },
+   {
+    "topic": 6,
+    "name": "Units",
+    "level": "Great",
+    "q": "Convert 72 km/h to m/s",
+    "a": "20 m/s",
+    "w": "72 000 ÷ 3600"
+   },
+   {
+    "topic": 7,
+    "name": "Linear equations",
+    "level": "Killer",
+    "q": "Solve",
+    "a": "x = 4.6",
+    "w": "9x − 3 − 4x − 8 = 12",
+    "m": "\\frac{3x-1}{4}-\\frac{x+2}{3}=1",
+    "mimg": "math/6978668eb8.png"
+   },
+   {
+    "topic": 8,
+    "name": "Angle facts",
+    "level": "Good",
+    "q": "Find x.",
+    "a": "61°",
+    "w": "180 − 48 − 71",
+    "img": "g2"
+   },
+   {
+    "topic": 10,
+    "name": "Index laws",
+    "level": "Great",
+    "q": "Simplify (2x^{3})^{4}",
+    "a": "16x^{12}"
+   },
+   {
+    "topic": 11,
+    "name": "Fractions",
+    "level": "Killer",
+    "q": "Work out x.",
+    "a": "1⁷⁄₈",
+    "w": "1 ÷ x = ⁸⁄₁₅",
+    "m": "\\frac{1}{x}=\\frac{1}{3}+\\frac{1}{5}",
+    "am": "x=\\frac{15}{8}",
+    "mimg": "math/d0f08fb144.png",
+    "aimg": "math/03011a254a.png"
+   },
+   {
+    "topic": 16,
+    "name": "Fractional indices",
+    "level": "Good",
+    "q": "Work out 7^{0}",
+    "a": "1"
+   },
+   {
+    "topic": 29,
+    "name": "Surds",
+    "level": "Great",
+    "q": "Rationalise the denominator",
+    "a": "2√3",
+    "m": "\\frac{6}{\\sqrt{3}}",
+    "w": "multiply top and bottom by √3",
+    "mimg": "math/2e3e883abe.png"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Probability",
+    "level": "Good",
+    "q": "The probability of winning a game is 0.15. Kim plays 60 times. Estimate how many times she wins.",
+    "a": "9",
+    "w": "60 × 0.15"
+   },
+   {
+    "topic": 2,
+    "name": "Combining ratios",
+    "level": "Great",
+    "q": "4x = 5y. Write x : y in its simplest form.",
+    "a": "5 : 4"
+   },
+   {
+    "topic": 3,
+    "name": "y = mx + c",
+    "level": "Killer",
+    "q": "A(−2, 1) and B(4, 13). Find the equation of the line through the midpoint of AB with gradient −1.",
+    "a": "y = −x + 8",
+    "w": "midpoint (1, 7)"
+   },
+   {
+    "topic": 4,
+    "name": "Percentages",
+    "level": "Good",
+    "q": "Write 18 as a percentage of 75",
+    "a": "24%"
+   },
+   {
+    "topic": 5,
+    "name": "Expanding brackets",
+    "level": "Great",
+    "q": "Expand and simplify (3x + 2)(2x − 5)",
+    "a": "6x^{2} − 11x − 10"
+   },
+   {
+    "topic": 6,
+    "name": "Units",
+    "level": "Killer",
+    "q": "A metal has density 8 g/cm^{3}. Work out the mass, in kg, of 0.002 m^{3} of it.",
+    "a": "16 kg",
+    "w": "2000 cm^{3} × 8 = 16 000 g"
+   },
+   {
+    "topic": 7,
+    "name": "Linear equations",
+    "level": "Good",
+    "q": "Solve 3(2x − 1) = 21",
+    "a": "x = 4"
+   },
+   {
+    "topic": 8,
+    "name": "Angle facts",
+    "level": "Great",
+    "q": "Find x.",
+    "a": "119°",
+    "w": "exterior angle = 52 + 67",
+    "img": "r3"
+   },
+   {
+    "topic": 10,
+    "name": "Index laws",
+    "level": "Killer",
+    "q": "Solve 9^{x} = 27^{x − 1}",
+    "a": "x = 3",
+    "w": "3^{2x} = 3^{3x − 3}"
+   },
+   {
+    "topic": 11,
+    "name": "Fractions",
+    "level": "Good",
+    "q": "Work out",
+    "a": "¹¹⁄₂₄",
+    "m": "\\frac{5}{6}-\\frac{3}{8}",
+    "am": "\\frac{11}{24}",
+    "mimg": "math/5fc30ed554.png",
+    "aimg": "math/2ac851860d.png"
+   },
+   {
+    "topic": 16,
+    "name": "Fractional indices",
+    "level": "Great",
+    "q": "Work out",
+    "a": "9",
+    "m": "\\left(\\frac{1}{3}\\right)^{-2}",
+    "mimg": "math/e2ae5472c1.png"
+   },
+   {
+    "topic": 29,
+    "name": "Surds",
+    "level": "Killer",
+    "q": "Expand and simplify (√5 + 2)(√5 − 3)",
+    "a": "−1 − √5"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Probability",
+    "level": "Great",
+    "q": "P(rain) = 0.3 each day, independently. Work out P(no rain on Monday and no rain on Tuesday).",
+    "a": "0.49",
+    "w": "0.7 × 0.7"
+   },
+   {
+    "topic": 2,
+    "name": "Combining ratios",
+    "level": "Killer",
+    "q": "3a = 2b and b : c = 3 : 5. a + b + c = 80. Work out c.",
+    "a": "40",
+    "w": "a : b : c = 2 : 3 : 5"
+   },
+   {
+    "topic": 3,
+    "name": "y = mx + c",
+    "level": "Good",
+    "q": "Does the point (3, 11) lie on the line y = 4x − 1? Show how you know.",
+    "a": "Yes: 4 × 3 − 1 = 11"
+   },
+   {
+    "topic": 4,
+    "name": "Percentages",
+    "level": "Great",
+    "q": "Ben scored 42 out of 60. Ann scored 55 out of 80. Who got the higher percentage?",
+    "a": "Ben (70% vs 68.75%)"
+   },
+   {
+    "topic": 5,
+    "name": "Expanding brackets",
+    "level": "Killer",
+    "q": "Show that (2n + 1)^{2} − (2n − 1)^{2} is always a multiple of 8.",
+    "a": "= 8n, which is 8 × n"
+   },
+   {
+    "topic": 6,
+    "name": "Units",
+    "level": "Good",
+    "q": "How many minutes are there in 2.4 hours?",
+    "a": "144 minutes"
+   },
+   {
+    "topic": 7,
+    "name": "Linear equations",
+    "level": "Great",
+    "q": "Solve",
+    "a": "x = 10",
+    "w": "4x + 2 = 3x + 12",
+    "m": "\\frac{2x+1}{3}=\\frac{x+4}{2}",
+    "mimg": "math/4a71b1f017.png"
+   },
+   {
+    "topic": 8,
+    "name": "Angle facts",
+    "level": "Killer",
+    "q": "A quadrilateral has angles x, 2x, 3x − 20 and 80°. Work out its largest angle.",
+    "a": "130°",
+    "w": "6x + 60 = 360, x = 50"
+   },
+   {
+    "topic": 10,
+    "name": "Index laws",
+    "level": "Good",
+    "q": "Simplify (y^{3})^{4}",
+    "a": "y^{12}"
+   },
+   {
+    "topic": 11,
+    "name": "Fractions",
+    "level": "Great",
+    "q": "Work out",
+    "a": "2",
+    "m": "2\\frac{2}{5}\\div1\\frac{1}{5}",
+    "am": "2",
+    "mimg": "math/05389e9227.png",
+    "aimg": "math/8b89acf3fe.png"
+   },
+   {
+    "topic": 16,
+    "name": "Fractional indices",
+    "level": "Killer",
+    "q": "Work out",
+    "a": "5/4",
+    "m": "\\left(\\frac{64}{125}\\right)^{-\\frac{1}{3}}",
+    "am": "\\frac{5}{4}",
+    "mimg": "math/1ec9da48b3.png",
+    "aimg": "math/2dcfa70ed7.png"
+   },
+   {
+    "topic": 29,
+    "name": "Surds",
+    "level": "Good",
+    "q": "Simplify √72",
+    "a": "6√2"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Probability",
+    "level": "Killer",
+    "q": "Box X: red : green = 1 : 3. Box Y: red : green = 2 : 3. One counter from each box, replaced. Played 200 times. Estimate the number of times both are red.",
+    "a": "20",
+    "w": "¹⁄₄ × ²⁄₅ = ¹⁄₁₀, × 200"
+   },
+   {
+    "topic": 2,
+    "name": "Combining ratios",
+    "level": "Good",
+    "q": "Red : blue = 3 : 5. There are 24 red beads. How many blue beads are there?",
+    "a": "40",
+    "w": "24 ÷ 3 × 5"
+   },
+   {
+    "topic": 3,
+    "name": "y = mx + c",
+    "level": "Great",
+    "q": "Work out the gradient of the line 2y − 6x = 8",
+    "a": "3",
+    "w": "y = 3x + 4"
+   },
+   {
+    "topic": 4,
+    "name": "Percentages",
+    "level": "Killer",
+    "q": "40% of a class are boys. 25% of the boys and 50% of the girls wear glasses. What percentage of the class wear glasses?",
+    "a": "40%",
+    "w": "10% + 30%"
+   },
+   {
+    "topic": 5,
+    "name": "Expanding brackets",
+    "level": "Good",
+    "q": "Expand −2x(x − 7)",
+    "a": "−2x^{2} + 14x"
+   },
+   {
+    "topic": 6,
+    "name": "Units",
+    "level": "Great",
+    "q": "Convert 5000 cm^{3} to litres.",
+    "a": "5 litres"
+   },
+   {
+    "topic": 7,
+    "name": "Linear equations",
+    "level": "Killer",
+    "q": "The angles of a triangle are x, 2x + 10 and 3x − 40. Work out the largest angle.",
+    "a": "80°",
+    "w": "6x − 30 = 180, x = 35"
+   },
+   {
+    "topic": 8,
+    "name": "Angle facts",
+    "level": "Good",
+    "q": "Find x. Give a reason.",
+    "a": "125°: angles around a point add up to 360°",
+    "img": "g3"
+   },
+   {
+    "topic": 10,
+    "name": "Index laws",
+    "level": "Great",
+    "q": "Simplify 12x^{8}y^{3} ÷ 4x^{2}y",
+    "a": "3x^{6}y^{2}"
+   },
+   {
+    "topic": 11,
+    "name": "Fractions",
+    "level": "Killer",
+    "q": "A tank is ⅜ full. After 30 litres are added it is ¾ full. Work out the capacity of the tank.",
+    "a": "80 litres",
+    "w": "⅜ of the tank = 30 litres"
+   },
+   {
+    "topic": 16,
+    "name": "Fractional indices",
+    "level": "Good",
+    "q": "Work out",
+    "a": "7",
+    "m": "49^{\\frac{1}{2}}",
+    "mimg": "math/d453d5a269.png"
+   },
+   {
+    "topic": 29,
+    "name": "Surds",
+    "level": "Great",
+    "q": "Expand and simplify (3 + √2)(3 − √2)",
+    "a": "7"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Probability",
+    "level": "Good",
+    "q": "A bag has red, white and blue counters. P(red) = 0.2, P(white) = 0.45. Work out P(blue).",
+    "a": "0.35"
+   },
+   {
+    "topic": 2,
+    "name": "Combining ratios",
+    "level": "Great",
+    "q": "a : b = 5 : 2 and b : c = 3 : 4. Write a : c in the form n : 1",
+    "a": "1.875 : 1",
+    "w": "15 : 6 : 8, so 15 : 8"
+   },
+   {
+    "topic": 3,
+    "name": "y = mx + c",
+    "level": "Killer",
+    "q": "Show that the lines 3y = 2x + 6 and 2y + 3x = 1 are perpendicular.",
+    "a": "gradients ²⁄₃ and −³⁄₂; product −1"
+   },
+   {
+    "topic": 4,
+    "name": "Percentages",
+    "level": "Good",
+    "q": "Decrease 450 kg by 12%",
+    "a": "396 kg"
+   },
+   {
+    "topic": 5,
+    "name": "Expanding brackets",
+    "level": "Great",
+    "q": "Expand and simplify (x − 4)(x + 4)",
+    "a": "x^{2} − 16"
+   },
+   {
+    "topic": 6,
+    "name": "Units",
+    "level": "Killer",
+    "q": "Convert 30 m/s to km/h",
+    "a": "108 km/h",
+    "w": "30 × 3600 ÷ 1000"
+   },
+   {
+    "topic": 7,
+    "name": "Linear equations",
+    "level": "Good",
+    "q": "Solve 9 − 2x = 1",
+    "a": "x = 4"
+   },
+   {
+    "topic": 8,
+    "name": "Angle facts",
+    "level": "Great",
+    "q": "Find x.",
+    "a": "x = 20",
+    "w": "corresponding angles: 3x + 10 = 2x + 30",
+    "img": "r4"
+   },
+   {
+    "topic": 10,
+    "name": "Index laws",
+    "level": "Killer",
+    "q": "Write 5^{7} ÷ 25^{2} × 125 as a single power of 5",
+    "a": "5^{6}"
+   },
+   {
+    "topic": 11,
+    "name": "Fractions",
+    "level": "Good",
+    "q": "Work out",
+    "a": "²⁄₃",
+    "m": "\\frac{4}{9}\\div\\frac{2}{3}",
+    "am": "\\frac{2}{3}",
+    "mimg": "math/42b21330bf.png",
+    "aimg": "math/f982eb7b8d.png"
+   },
+   {
+    "topic": 16,
+    "name": "Fractional indices",
+    "level": "Great",
+    "q": "Work out",
+    "a": "1/4",
+    "m": "8^{-\\frac{2}{3}}",
+    "am": "\\frac{1}{4}",
+    "mimg": "math/a4b291225b.png",
+    "aimg": "math/7d29643bee.png"
+   },
+   {
+    "topic": 29,
+    "name": "Surds",
+    "level": "Killer",
+    "q": "Simplify",
+    "a": "5",
+    "w": "top: 2√2 + 3√2 = 5√2",
+    "m": "\\frac{\\sqrt{8}+\\sqrt{18}}{\\sqrt{2}}",
+    "mimg": "math/eb495238b0.png"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Probability",
+    "level": "Great",
+    "q": "A coin lands on heads 54 times in 120 throws. Estimate how many heads in 500 throws.",
+    "a": "225",
+    "w": "54⁄120 = 0.45, × 500"
+   },
+   {
+    "topic": 2,
+    "name": "Combining ratios",
+    "level": "Killer",
+    "q": "Red : blue = 2 : 7. 15 red are added and the ratio becomes 1 : 2. How many blue are there?",
+    "a": "70",
+    "w": "2(2k + 15) = 7k, k = 10"
+   },
+   {
+    "topic": 3,
+    "name": "y = mx + c",
+    "level": "Good",
+    "q": "Write the equation of the line with gradient 2 that crosses the y-axis at (0, −7).",
+    "a": "y = 2x − 7"
+   },
+   {
+    "topic": 4,
+    "name": "Percentages",
+    "level": "Great",
+    "q": "A population falls from 2400 to 2100. Work out the percentage decrease.",
+    "a": "12.5%"
+   },
+   {
+    "topic": 5,
+    "name": "Expanding brackets",
+    "level": "Killer",
+    "q": "Expand and simplify (2x + 1)(x − 3)(x + 2)",
+    "a": "2x^{3} − x^{2} − 13x − 6"
+   },
+   {
+    "topic": 6,
+    "name": "Units",
+    "level": "Good",
+    "q": "Convert 0.45 litres to millilitres.",
+    "a": "450 ml"
+   },
+   {
+    "topic": 7,
+    "name": "Linear equations",
+    "level": "Great",
+    "q": "A rectangle has sides (2x + 3) cm and (x + 4) cm. Its perimeter is 50 cm. Work out x.",
+    "a": "x = 6",
+    "w": "6x + 14 = 50"
+   },
+   {
+    "topic": 8,
+    "name": "Angle facts",
+    "level": "Killer",
+    "q": "AB is parallel to CD. Find angle BED.",
+    "a": "85°",
+    "w": "38 + 47 (alternate angles)",
+    "img": "k4"
+   },
+   {
+    "topic": 10,
+    "name": "Index laws",
+    "level": "Good",
+    "q": "Write 5^{3} × 5^{6} as a single power of 5",
+    "a": "5^{9}"
+   },
+   {
+    "topic": 11,
+    "name": "Fractions",
+    "level": "Great",
+    "q": "Work out",
+    "a": "1⁵⁄₁₂",
+    "m": "4\\frac{1}{6}-2\\frac{3}{4}",
+    "am": "1\\frac{5}{12}",
+    "mimg": "math/9952fdac7b.png",
+    "aimg": "math/3743aaf338.png"
+   },
+   {
+    "topic": 16,
+    "name": "Fractional indices",
+    "level": "Killer",
+    "q": "Write as a power of 2",
+    "a": "2^{−3/2}",
+    "am": "2^{-\\frac{3}{2}}",
+    "m": "\\frac{1}{\\sqrt{8}}",
+    "mimg": "math/bc97c94671.png",
+    "aimg": "math/62529238dd.png"
+   },
+   {
+    "topic": 29,
+    "name": "Surds",
+    "level": "Good",
+    "q": "Work out √5 × √20",
+    "a": "10"
+   }
+  ],
+  [
+   {
+    "topic": 1,
+    "name": "Probability",
+    "level": "Killer",
+    "q": "A spinner lands on A, B, C or D. P(A) = x, P(B) = 2x, P(C) = 3x and P(D) = 0.4. Work out P(C).",
+    "a": "0.3",
+    "w": "6x = 0.6, x = 0.1"
+   },
+   {
+    "topic": 2,
+    "name": "Combining ratios",
+    "level": "Good",
+    "q": "Write 2 : 5 in the form 1 : n",
+    "a": "1 : 2.5"
+   },
+   {
+    "topic": 3,
+    "name": "y = mx + c",
+    "level": "Great",
+    "q": "Where does y = 2x + 3 cross the x-axis?",
+    "a": "(−1.5, 0)"
+   },
+   {
+    "topic": 4,
+    "name": "Percentages",
+    "level": "Killer",
+    "q": "A is 25% more than B. B is what percentage less than A?",
+    "a": "20%",
+    "w": "B = A ÷ 1.25 = 0.8A"
+   },
+   {
+    "topic": 5,
+    "name": "Expanding brackets",
+    "level": "Good",
+    "q": "Expand and simplify 5(2x + 1) − 3(x − 4)",
+    "a": "7x + 17"
+   },
+   {
+    "topic": 6,
+    "name": "Units",
+    "level": "Great",
+    "q": "£1 = €1.15. Convert €276 to pounds.",
+    "a": "£240"
+   },
+   {
+    "topic": 7,
+    "name": "Linear equations",
+    "level": "Killer",
+    "q": "Multiply a number by 4 and subtract 7: you get the same as doubling it and adding 12. Find the number.",
+    "a": "9.5",
+    "w": "4n − 7 = 2n + 12"
+   },
+   {
+    "topic": 8,
+    "name": "Angle facts",
+    "level": "Good",
+    "q": "Find x. Give a reason.",
+    "a": "46°: angles on a straight line add up to 180°",
+    "img": "g4"
+   },
+   {
+    "topic": 10,
+    "name": "Index laws",
+    "level": "Great",
+    "q": "2^{n} × 2^{5} = 2^{18} ÷ 2^{3}. Find n.",
+    "a": "n = 10"
+   },
+   {
+    "topic": 11,
+    "name": "Fractions",
+    "level": "Killer",
+    "q": "Work out",
+    "a": "1¹⁹⁄₂₈",
+    "m": "\\left(1\\frac{2}{3}+2\\frac{1}{4}\\right)\\div2\\frac{1}{3}",
+    "am": "1\\frac{19}{28}",
+    "mimg": "math/7d527ecc10.png",
+    "aimg": "math/98c443c858.png"
+   },
+   {
+    "topic": 16,
+    "name": "Fractional indices",
+    "level": "Good",
+    "q": "Work out",
+    "a": "1/8",
+    "m": "2^{-3}",
+    "am": "\\frac{1}{8}",
+    "mimg": "math/1862c4e393.png",
+    "aimg": "math/dcf3bd8a44.png"
+   },
+   {
+    "topic": 29,
+    "name": "Surds",
+    "level": "Great",
+    "q": "Simplify √75 − √27",
+    "a": "2√3"
+   }
+  ]
+ ],
+ "topics": [
+  [
+   1,
+   "Probability"
+  ],
+  [
+   2,
+   "Combining ratios"
+  ],
+  [
+   3,
+   "y = mx + c"
+  ],
+  [
+   4,
+   "Percentages"
+  ],
+  [
+   5,
+   "Expanding brackets"
+  ],
+  [
+   6,
+   "Units"
+  ],
+  [
+   7,
+   "Linear equations"
+  ],
+  [
+   8,
+   "Angle facts"
+  ],
+  [
+   10,
+   "Index laws"
+  ],
+  [
+   11,
+   "Fractions"
+  ],
+  [
+   16,
+   "Fractional indices"
+  ],
+  [
+   29,
+   "Surds"
+  ]
+ ]
+}

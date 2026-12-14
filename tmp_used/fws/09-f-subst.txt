@@ -1,0 +1,66 @@
+ 
+ Substitution 
+ Foundation Top 30 · No. 9
+ Substitution
+  Good
+ Use a = 3, b = 5 and c = 2 . Work out each one.
+ Sparx U201 U585
+1.  a + b
+2.  2a
+3.  4b
+4.  a + 7
+5.  b − a
+6.  3a + 1
+7.  ab
+8.  2b − a
+9.  a²
+10.  10 − b
+11.  5a + 2b
+12.  abc
+13.  b + c − a
+14.  4c − 1
+15.  a + b + c
+16.  3(a + c)
+17.  6c
+18.  a² + c²
+19.  2(b − c)
+20.  c³
+21.  b² − a²
+22.  b + 1 a 
+23.  ac + bc
+24.  (a + b)²
+ Great
+ Negative numbers, then formulae.
+ Sparx U585 U144
+25.  x = −2, y = 4: find 3x
+26.  x = −2, y = 4: find x + y
+27.  x = −2, y = 4: find y − x
+28.  x = −2, y = 4: find x²
+29.  x = −2, y = 4: find 2x²
+30.  x = −2, y = 4: find 5y − 3x
+31.  x = −2, y = 4: find xy
+32.  x = −2, y = 4: find x³
+33.  v = u + at. Find v when u = 5, a = 2, t = 3.
+34.  A = 1 2 bh. Find A when b = 8, h = 5.
+35.  F = 9C 5 + 32. Find F when C = 20.
+36.  P = 2(l + w). Find P when l = 7.5, w = 3.
+37.  T = 40w + 20. Find T when w = 3.
+38.  s = d t . Find s when d = 150, t = 2.5.
+39.  y = 3x − 7. Find y when x = −2.
+40.  C = 25 + 12h. Find C when h = 4.5.
+41.  E = 1 2 mv 2 . Find E when m = 4, v = 5.
+42.  y = x 2 − 4x. Find y when x = −3.
+ Killer
+ Grade 4+ section Work backwards, and reasoning. Exam-style.
+ Sparx U144 U585
+43.  v = u + at. Find a when v = 30, u = 6 and t = 4.
+44.  C = 25 + 12h. A bill was £97. Find h.
+45.  Find the value of (a + b) 2 − (a − b) 2 when a = 5 and b = 2.
+46.  Jay says that when n = −4, n 2 = −16. Is he right? Explain.
+47.  F = 9C 5 + 32. Find C when F = 77.
+48.  The cost of hiring a hall is C = 50 + 8p, where p is the number of people. Jo has £250. What is the most people she can invite?
+49.  y = 2x 2 − 3x. Find y when x = −1.5
+50.  s = ut + 1 2 at 2 . Find s when u = 3, a = −2, t = 4.
+51.  A = (a + b)h 2 . Find h when A = 40, a = 6 and b = 10.
+52.  p = 3 and q = −2. Which is bigger: p 2 − q 2 or (p − q) 2 ? Show working.
+ 

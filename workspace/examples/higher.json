@@ -1,0 +1,8443 @@
+{
+ "1": {
+  "name": "Probability essentials",
+  "papers": 45,
+  "sittings": 15,
+  "p1": true,
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Sample space diagrams",
+    "ws": "Q1–4",
+    "q": [
+     "Two fair spinners are each numbered 1 to 4. Both are spun and the scores are added.",
+     "(a) Complete the sample space diagram.",
+     "(b) Work out P(total of 5)."
+    ],
+    "table": [
+     [
+      "+",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     [
+      "1",
+      "2",
+      "",
+      "",
+      ""
+     ],
+     [
+      "2",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "3",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "4",
+      "",
+      "",
+      "",
+      "8"
+     ]
+    ],
+    "a": [
+     "(a) 16 outcomes in the grid",
+     "(b) Totals of 5: 1+4, 2+3, 3+2, 4+1",
+     "!P(total of 5) = $\\dfrac{4}{16} = \\dfrac{1}{4}$"
+    ],
+    "note": "Count every cell in the grid: there are 16 equally likely outcomes, not 7 possible totals.",
+    "ql": [
+     {
+      "text": "Two fair spinners are each numbered 1 to 4. Both are spun and the scores are added."
+     },
+     {
+      "text": "(a) Complete the sample space diagram."
+     },
+     {
+      "text": "(b) Work out P(total of 5)."
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) 16 outcomes in the grid",
+      "final": false
+     },
+     {
+      "text": "(b) Totals of 5: 1+4, 2+3, 3+2, 4+1",
+      "final": false
+     },
+     {
+      "text": "P(total of 5) = $\\dfrac{4}{16} = \\dfrac{1}{4}$",
+      "final": true,
+      "img": "math/860f9b0f5b.png",
+      "w": 719,
+      "h": 175
+     }
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Probabilities add to 1, then expected outcomes",
+    "ws": "Q5–10",
+    "q": [
+     "The table shows the probabilities of a biased spinner landing on each colour.",
+     "(a) Work out the value of x.",
+     "(b) The spinner is spun 300 times. Estimate the number of times it lands on blue."
+    ],
+    "table": [
+     [
+      "Colour",
+      "Red",
+      "Blue",
+      "Green",
+      "Yellow"
+     ],
+     [
+      "Probability",
+      "0.15",
+      "0.4",
+      "0.3",
+      "x"
+     ]
+    ],
+    "a": [
+     "(a) x = 1 − (0.15 + 0.4 + 0.3)",
+     "!x = 0.15",
+     "!(b) 0.4 × 300 = 120 times"
+    ],
+    "note": "All the probabilities add up to 1. Expected number = probability × number of trials.",
+    "ql": [
+     {
+      "text": "The table shows the probabilities of a biased spinner landing on each colour."
+     },
+     {
+      "text": "(a) Work out the value of x."
+     },
+     {
+      "text": "(b) The spinner is spun 300 times. Estimate the number of times it lands on blue."
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) x = 1 − (0.15 + 0.4 + 0.3)",
+      "final": false
+     },
+     {
+      "text": "x = 0.15",
+      "final": true
+     },
+     {
+      "text": "(b) 0.4 × 300 = 120 times",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Two-way tables",
+    "ws": "Q13–15, 21",
+    "q": [
+     "70 students either walk or take the bus to school. 32 of them are in Year 10. 19 of the Year 10 students walk. 30 students take the bus.",
+     "(a) Complete the two-way table.",
+     "(b) A Year 11 student is chosen at random. Work out the probability that they walk."
+    ],
+    "table": [
+     [
+      "",
+      "Walk",
+      "Bus",
+      "Total"
+     ],
+     [
+      "Year 10",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Year 11",
+      "",
+      "",
+      ""
+     ],
+     [
+      "Total",
+      "",
+      "",
+      "70"
+     ]
+    ],
+    "a": [
+     "(a) Year 10: 19 walk, 13 bus (32)",
+     "Year 11: 21 walk, 17 bus (38)",
+     "Total: 40 walk, 30 bus",
+     "!(b) $\\dfrac{21}{38}$  (out of the 38 Year 11s)"
+    ],
+    "note": "'A Year 11 student is chosen' means the denominator is the Year 11 total, not 70.",
+    "ql": [
+     {
+      "text": "70 students either walk or take the bus to school. 32 of them are in Year 10. 19 of the Year 10 students walk. 30 students take the bus."
+     },
+     {
+      "text": "(a) Complete the two-way table."
+     },
+     {
+      "text": "(b) A Year 11 student is chosen at random. Work out the probability that they walk."
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) Year 10: 19 walk, 13 bus (32)",
+      "final": false
+     },
+     {
+      "text": "Year 11: 21 walk, 17 bus (38)",
+      "final": false
+     },
+     {
+      "text": "Total: 40 walk, 30 bus",
+      "final": false
+     },
+     {
+      "text": "(b) $\\dfrac{21}{38}$  (out of the 38 Year 11s)",
+      "final": true,
+      "img": "math/0e912b9c2b.png",
+      "w": 1070,
+      "h": 175
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Relative frequency",
+    "ws": "Q11–12, 16, 19–22",
+    "q": [
+     "A drawing pin is dropped. The table shows how often it landed point up.",
+     "(a) Write down the best estimate of P(point up). Give a reason.",
+     "(b) The pin is dropped 2000 times. Estimate how many times it lands point up."
+    ],
+    "table": [
+     [
+      "Number of drops",
+      "20",
+      "100",
+      "500"
+     ],
+     [
+      "Lands point up",
+      "12",
+      "54",
+      "265"
+     ]
+    ],
+    "a": [
+     "(a) 265 ÷ 500 = 0.53",
+     "!Best estimate: 0.53",
+     "Reason: it uses the most drops",
+     "!(b) 0.53 × 2000 = 1060 times"
+    ],
+    "note": "Relative frequency = frequency ÷ number of trials. More trials give a more reliable estimate.",
+    "ql": [
+     {
+      "text": "A drawing pin is dropped. The table shows how often it landed point up."
+     },
+     {
+      "text": "(a) Write down the best estimate of P(point up). Give a reason."
+     },
+     {
+      "text": "(b) The pin is dropped 2000 times. Estimate how many times it lands point up."
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) 265 ÷ 500 = 0.53",
+      "final": false
+     },
+     {
+      "text": "Best estimate: 0.53",
+      "final": true
+     },
+     {
+      "text": "Reason: it uses the most drops",
+      "final": false
+     },
+     {
+      "text": "(b) 0.53 × 2000 = 1060 times",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "AND and OR rules",
+    "ws": "Q23–27",
+    "q": [
+     "The probability that Ali's bus is late is 0.15. The probability that his train is late is 0.2. The two events are independent.",
+     "(a) Work out the probability that both are late.",
+     "(b) Work out the probability that exactly one of them is late."
+    ],
+    "a": [
+     "!(a) 0.15 × 0.2 = 0.03",
+     "(b) Only the bus late: 0.15 × 0.8 = 0.12",
+     "Only the train late: 0.85 × 0.2 = 0.17",
+     "!0.12 + 0.17 = 0.29"
+    ],
+    "note": "AND: multiply (independent events). OR: add the separate ways. 'Exactly one' has two ways.",
+    "ql": [
+     {
+      "text": "The probability that Ali's bus is late is 0.15. The probability that his train is late is 0.2. The two events are independent."
+     },
+     {
+      "text": "(a) Work out the probability that both are late."
+     },
+     {
+      "text": "(b) Work out the probability that exactly one of them is late."
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) 0.15 × 0.2 = 0.03",
+      "final": true
+     },
+     {
+      "text": "(b) Only the bus late: 0.15 × 0.8 = 0.12",
+      "final": false
+     },
+     {
+      "text": "Only the train late: 0.85 × 0.2 = 0.17",
+      "final": false
+     },
+     {
+      "text": "0.12 + 0.17 = 0.29",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Problem solving: ratio to probability",
+    "ws": "Q29–34",
+    "q": [
+     "Bag A holds red and blue counters in the ratio 2 : 3. Bag B holds red and blue counters in the ratio 1 : 4.",
+     "In each game, one counter is taken at random from each bag, then both are put back. A game is won if both counters are red.",
+     "Estimate the number of wins in 150 games."
+    ],
+    "a": [
+     "P(red): bag A $\\dfrac{2}{5}$, bag B $\\dfrac{1}{5}$",
+     "P(both red) = $\\dfrac{2}{5} \\times \\dfrac{1}{5} = \\dfrac{2}{25}$",
+     "!$\\dfrac{2}{25} \\times 150 = 12$ wins"
+    ],
+    "note": "Turn each ratio into a probability first: 2 : 3 means 2 out of every 5 are red.",
+    "ql": [
+     {
+      "text": "Bag A holds red and blue counters in the ratio 2 : 3. Bag B holds red and blue counters in the ratio 1 : 4."
+     },
+     {
+      "text": "In each game, one counter is taken at random from each bag, then both are put back. A game is won if both counters are red."
+     },
+     {
+      "text": "Estimate the number of wins in 150 games."
+     }
+    ],
+    "al": [
+     {
+      "text": "P(red): bag A $\\dfrac{2}{5}$, bag B $\\dfrac{1}{5}$",
+      "final": false,
+      "img": "math/00baf9e7ae.png",
+      "w": 821,
+      "h": 175
+     },
+     {
+      "text": "P(both red) = $\\dfrac{2}{5} \\times \\dfrac{1}{5} = \\dfrac{2}{25}$",
+      "final": false,
+      "img": "math/643e5cc47f.png",
+      "w": 814,
+      "h": 175
+     },
+     {
+      "text": "$\\dfrac{2}{25} \\times 150 = 12$ wins",
+      "final": true,
+      "img": "math/c1eca3c1d4.png",
+      "w": 634,
+      "h": 175
+     }
+    ]
+   }
+  ]
+ },
+ "2": {
+  "name": "Combining & changing ratios",
+  "papers": 37,
+  "sittings": 15,
+  "p1": true,
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Combine two ratios",
+    "ws": "Q1–6, 11",
+    "q": [
+     "a : b = 3 : 4 and b : c = 2 : 7",
+     "Find a : b : c"
+    ],
+    "a": [
+     "b is 4 and 2: make it 4 in both",
+     "b : c = 2 : 7 = 4 : 14",
+     "!a : b : c = 3 : 4 : 14"
+    ],
+    "note": "Make the shared letter the same number in both ratios, then join them.",
+    "ql": [
+     {
+      "text": "a : b = 3 : 4 and b : c = 2 : 7"
+     },
+     {
+      "text": "Find a : b : c"
+     }
+    ],
+    "al": [
+     {
+      "text": "b is 4 and 2: make it 4 in both",
+      "final": false
+     },
+     {
+      "text": "b : c = 2 : 7 = 4 : 14",
+      "final": false
+     },
+     {
+      "text": "a : b : c = 3 : 4 : 14",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Combine, then compare the outside parts",
+    "ws": "Q7–10, 12",
+    "q": [
+     "Apples : pears = 5 : 2 and pears : plums = 3 : 4",
+     "Find apples : plums"
+    ],
+    "a": [
+     "Pears are 2 and 3: the LCM is 6",
+     "Apples : pears = 15 : 6",
+     "Pears : plums = 6 : 8",
+     "Apples : pears : plums = 15 : 6 : 8",
+     "!Apples : plums = 15 : 8"
+    ],
+    "note": "Use the lowest common multiple of the shared part. Check whether the answer simplifies.",
+    "ql": [
+     {
+      "text": "Apples : pears = 5 : 2 and pears : plums = 3 : 4"
+     },
+     {
+      "text": "Find apples : plums"
+     }
+    ],
+    "al": [
+     {
+      "text": "Pears are 2 and 3: the LCM is 6",
+      "final": false
+     },
+     {
+      "text": "Apples : pears = 15 : 6",
+      "final": false
+     },
+     {
+      "text": "Pears : plums = 6 : 8",
+      "final": false
+     },
+     {
+      "text": "Apples : pears : plums = 15 : 6 : 8",
+      "final": false
+     },
+     {
+      "text": "Apples : plums = 15 : 8",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Ratio from an equation",
+    "ws": "Q13–17",
+    "q": [
+     "5x = 3y and y : z = 2 : 7",
+     "Find x : z"
+    ],
+    "a": [
+     "5x = 3y, so x : y = 3 : 5",
+     "x : y = 6 : 10 and y : z = 10 : 35",
+     "!x : z = 6 : 35"
+    ],
+    "note": "If 5x = 3y, then x : y = 3 : 5. Check: x = 3 and y = 5 gives 15 = 15.",
+    "ql": [
+     {
+      "text": "5x = 3y and y : z = 2 : 7"
+     },
+     {
+      "text": "Find x : z"
+     }
+    ],
+    "al": [
+     {
+      "text": "5x = 3y, so x : y = 3 : 5",
+      "final": false
+     },
+     {
+      "text": "x : y = 6 : 10 and y : z = 10 : 35",
+      "final": false
+     },
+     {
+      "text": "x : z = 6 : 35",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Decimals and the form n : 1",
+    "ws": "Q18–22",
+    "q": [
+     "P : Q = 7 : 1.5 and Q : R = 3 : 4",
+     "Write P : R in the form n : 1"
+    ],
+    "a": [
+     "× 2 to clear the decimal: P : Q = 14 : 3",
+     "Q is 3 in both: 14 : 3 : 4",
+     "P : R = 14 : 4",
+     "!P : R = 3.5 : 1  (÷ 4)"
+    ],
+    "note": "Clear decimals first. For n : 1, divide both parts by the second number.",
+    "ql": [
+     {
+      "text": "P : Q = 7 : 1.5 and Q : R = 3 : 4"
+     },
+     {
+      "text": "Write P : R in the form n : 1"
+     }
+    ],
+    "al": [
+     {
+      "text": "× 2 to clear the decimal: P : Q = 14 : 3",
+      "final": false
+     },
+     {
+      "text": "Q is 3 in both: 14 : 3 : 4",
+      "final": false
+     },
+     {
+      "text": "P : R = 14 : 4",
+      "final": false
+     },
+     {
+      "text": "P : R = 3.5 : 1  (÷ 4)",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Ratios that change",
+    "ws": "Q24–27, 32",
+    "q": [
+     "In a club, boys : girls = 5 : 3",
+     "8 boys leave and 2 girls join. Now boys : girls = 1 : 1",
+     "How many members were in the club at first?"
+    ],
+    "a": [
+     "Boys = 5k, girls = 3k",
+     "5k − 8 = 3k + 2",
+     "2k = 10, so k = 5",
+     "!At first: 25 + 15 = 40 members"
+    ],
+    "note": "Write each part as a multiple of k, apply the change, then form an equation from the new ratio.",
+    "ql": [
+     {
+      "text": "In a club, boys : girls = 5 : 3"
+     },
+     {
+      "text": "8 boys leave and 2 girls join. Now boys : girls = 1 : 1"
+     },
+     {
+      "text": "How many members were in the club at first?"
+     }
+    ],
+    "al": [
+     {
+      "text": "Boys = 5k, girls = 3k",
+      "final": false
+     },
+     {
+      "text": "5k − 8 = 3k + 2",
+      "final": false
+     },
+     {
+      "text": "2k = 10, so k = 5",
+      "final": false
+     },
+     {
+      "text": "At first: 25 + 15 = 40 members",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Algebraic ratios",
+    "ws": "Q28–31",
+    "q": [
+     "(2x + y) : (x + 3y) = 4 : 3",
+     "Find x : y in its simplest form."
+    ],
+    "a": [
+     "Cross-multiply: 3(2x + y) = 4(x + 3y)",
+     "6x + 3y = 4x + 12y",
+     "2x = 9y",
+     "!x : y = 9 : 2"
+    ],
+    "note": "If A : B = 4 : 3, then 3A = 4B. Cross-multiply, expand, then collect the x terms on one side and the y terms on the other.",
+    "ql": [
+     {
+      "text": "(2x + y) : (x + 3y) = 4 : 3"
+     },
+     {
+      "text": "Find x : y in its simplest form."
+     }
+    ],
+    "al": [
+     {
+      "text": "Cross-multiply: 3(2x + y) = 4(x + 3y)",
+      "final": false
+     },
+     {
+      "text": "6x + 3y = 4x + 12y",
+      "final": false
+     },
+     {
+      "text": "2x = 9y",
+      "final": false
+     },
+     {
+      "text": "x : y = 9 : 2",
+      "final": true
+     }
+    ]
+   }
+  ]
+ },
+ "3": {
+  "name": "Straight-line graphs: y = mx + c",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Gradient and equation from a graph",
+    "ws": "Q1–6",
+    "q": [
+     "The graph shows the straight line L.",
+     "(a) Work out the gradient of L.",
+     "(b) Write down the equation of L."
+    ],
+    "fig": "h03_line",
+    "a": [
+     "Through (0, −2) and (3, 4)",
+     "Gradient = 6 ÷ 3 = 2",
+     "!(a) Gradient = 2",
+     "!(b) y = 2x − 2"
+    ],
+    "note": "Gradient = change in y ÷ change in x. The y-intercept is where the line crosses the y-axis.",
+    "ql": [
+     {
+      "text": "The graph shows the straight line L."
+     },
+     {
+      "text": "(a) Work out the gradient of L."
+     },
+     {
+      "text": "(b) Write down the equation of L."
+     }
+    ],
+    "al": [
+     {
+      "text": "Through (0, −2) and (3, 4)",
+      "final": false
+     },
+     {
+      "text": "Gradient = 6 ÷ 3 = 2",
+      "final": false
+     },
+     {
+      "text": "(a) Gradient = 2",
+      "final": true
+     },
+     {
+      "text": "(b) y = 2x − 2",
+      "final": true
+     }
+    ],
+    "figwh": [
+     743,
+     753
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Reading y = mx + c, and gradient from two points",
+    "ws": "Q7–16",
+    "q": [
+     "(a) Write down the gradient and the y-intercept of y = 5 − 3x",
+     "(b) Work out the gradient of the line through (−1, 6) and (3, −2)."
+    ],
+    "a": [
+     "!(a) Gradient −3, y-intercept (0, 5)",
+     "(b) Change in y: −2 − 6 = −8",
+     "Change in x: 3 − (−1) = 4",
+     "!Gradient = −8 ÷ 4 = −2"
+    ],
+    "note": "In y = 5 − 3x the gradient is the number in front of x, sign included: −3. Watch the double negative in 3 − (−1).",
+    "ql": [
+     {
+      "text": "(a) Write down the gradient and the y-intercept of y = 5 − 3x"
+     },
+     {
+      "text": "(b) Work out the gradient of the line through (−1, 6) and (3, −2)."
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) Gradient −3, y-intercept (0, 5)",
+      "final": true
+     },
+     {
+      "text": "(b) Change in y: −2 − 6 = −8",
+      "final": false
+     },
+     {
+      "text": "Change in x: 3 − (−1) = 4",
+      "final": false
+     },
+     {
+      "text": "Gradient = −8 ÷ 4 = −2",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Rearrange into y = mx + c",
+    "ws": "Q17–19, 26–27",
+    "q": [
+     "A line has equation 4x + 2y = 10",
+     "(a) Find its gradient and y-intercept.",
+     "(b) Where does it cross the x-axis?"
+    ],
+    "a": [
+     "2y = −4x + 10",
+     "y = −2x + 5",
+     "!(a) Gradient −2, y-intercept (0, 5)",
+     "!(b) y = 0: x = 2.5, so (2.5, 0)"
+    ],
+    "note": "Get y on its own before reading off m and c. On the x-axis, y = 0.",
+    "ql": [
+     {
+      "text": "A line has equation 4x + 2y = 10"
+     },
+     {
+      "text": "(a) Find its gradient and y-intercept."
+     },
+     {
+      "text": "(b) Where does it cross the x-axis?"
+     }
+    ],
+    "al": [
+     {
+      "text": "2y = −4x + 10",
+      "final": false
+     },
+     {
+      "text": "y = −2x + 5",
+      "final": false
+     },
+     {
+      "text": "(a) Gradient −2, y-intercept (0, 5)",
+      "final": true
+     },
+     {
+      "text": "(b) y = 0: x = 2.5, so (2.5, 0)",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Equation of a line through two points",
+    "ws": "Q20–25",
+    "q": [
+     "Find the equation of the line through (2, 1) and (5, 10)."
+    ],
+    "a": [
+     "Gradient = (10 − 1) ÷ (5 − 2) = 3",
+     "y = 3x + c, and (2, 1) is on it",
+     "1 = 6 + c, so c = −5",
+     "!y = 3x − 5"
+    ],
+    "note": "Find m first, then substitute one point to find c. Check with the other point: 3 × 5 − 5 = 10.",
+    "ql": [
+     {
+      "text": "Find the equation of the line through (2, 1) and (5, 10)."
+     }
+    ],
+    "al": [
+     {
+      "text": "Gradient = (10 − 1) ÷ (5 − 2) = 3",
+      "final": false
+     },
+     {
+      "text": "y = 3x + c, and (2, 1) is on it",
+      "final": false
+     },
+     {
+      "text": "1 = 6 + c, so c = −5",
+      "final": false
+     },
+     {
+      "text": "y = 3x − 5",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Points on the same line",
+    "ws": "Q29–31, 35–36",
+    "q": [
+     "A(1, 4), B(3, 10) and C(7, k) lie on a straight line.",
+     "Find the value of k."
+    ],
+    "a": [
+     "Gradient AB = 6 ÷ 2 = 3",
+     "4 = 3 × 1 + c, so y = 3x + 1",
+     "!k = 3 × 7 + 1 = 22"
+    ],
+    "note": "Use two known points to get the equation, then substitute the third point's x.",
+    "ql": [
+     {
+      "text": "A(1, 4), B(3, 10) and C(7, k) lie on a straight line."
+     },
+     {
+      "text": "Find the value of k."
+     }
+    ],
+    "al": [
+     {
+      "text": "Gradient AB = 6 ÷ 2 = 3",
+      "final": false
+     },
+     {
+      "text": "4 = 3 × 1 + c, so y = 3x + 1",
+      "final": false
+     },
+     {
+      "text": "k = 3 × 7 + 1 = 22",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Intercepts and area",
+    "ws": "Q32, 34, 38",
+    "q": [
+     "Line L has gradient $-\\dfrac{1}{2}$ and passes through (6, 4).",
+     "Work out the area of the triangle formed by L and the two axes."
+    ],
+    "a": [
+     "4 = $-\\dfrac{1}{2} \\times 6 + c$, so c = 7",
+     "Crosses the y-axis at (0, 7)",
+     "y = 0: x = 14, so (14, 0)",
+     "!Area = ½ × 14 × 7 = 49 square units"
+    ],
+    "note": "Sketch it. The triangle's base and height are the two intercepts.",
+    "ql": [
+     {
+      "text": "Line L has gradient $-\\dfrac{1}{2}$ and passes through (6, 4).",
+      "img": "math/12a475a22d.png",
+      "w": 1650,
+      "h": 174
+     },
+     {
+      "text": "Work out the area of the triangle formed by L and the two axes."
+     }
+    ],
+    "al": [
+     {
+      "text": "4 = $-\\dfrac{1}{2} \\times 6 + c$, so c = 7",
+      "final": false,
+      "img": "math/ffb8e37a13.png",
+      "w": 732,
+      "h": 174
+     },
+     {
+      "text": "Crosses the y-axis at (0, 7)",
+      "final": false
+     },
+     {
+      "text": "y = 0: x = 14, so (14, 0)",
+      "final": false
+     },
+     {
+      "text": "Area = ½ × 14 × 7 = 49 square units",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 36,
+  "sittings": 15,
+  "p1": false
+ },
+ "4": {
+  "name": "Percentages of amounts & percentage change",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Percentages without a calculator",
+    "ws": "Percentages of amounts Q1–12",
+    "q": [
+     "No calculator.",
+     "(a) Work out 35% of 240",
+     "(b) Increase 160 by 15%"
+    ],
+    "a": [
+     "(a) 10% = 24, so 30% = 72 and 5% = 12",
+     "!35% = 72 + 12 = 84",
+     "(b) 10% = 16 and 5% = 8, so 15% = 24",
+     "!160 + 24 = 184"
+    ],
+    "note": "Build from 10%, 5% and 1%. Increase means add the percentage on.",
+    "ql": [
+     {
+      "text": "No calculator."
+     },
+     {
+      "text": "(a) Work out 35% of 240"
+     },
+     {
+      "text": "(b) Increase 160 by 15%"
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) 10% = 24, so 30% = 72 and 5% = 12",
+      "final": false
+     },
+     {
+      "text": "35% = 72 + 12 = 84",
+      "final": true
+     },
+     {
+      "text": "(b) 10% = 16 and 5% = 8, so 15% = 24",
+      "final": false
+     },
+     {
+      "text": "160 + 24 = 184",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "One amount as a percentage of another",
+    "ws": "Percentage change Q1–12",
+    "q": [
+     "(a) Write 27 out of 45 as a percentage.",
+     "(b) What percentage of 80 is 28?"
+    ],
+    "a": [
+     "(a) 27 ÷ 45 = 0.6",
+     "!0.6 × 100 = 60%",
+     "(b) 28 ÷ 80 = 0.35",
+     "!35%"
+    ],
+    "note": "Divide the part by the whole, then multiply by 100.",
+    "ql": [
+     {
+      "text": "(a) Write 27 out of 45 as a percentage."
+     },
+     {
+      "text": "(b) What percentage of 80 is 28?"
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) 27 ÷ 45 = 0.6",
+      "final": false
+     },
+     {
+      "text": "0.6 × 100 = 60%",
+      "final": true
+     },
+     {
+      "text": "(b) 28 ÷ 80 = 0.35",
+      "final": false
+     },
+     {
+      "text": "35%",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Multipliers",
+    "ws": "Percentages of amounts Q13–24",
+    "q": [
+     "(a) Write down the multiplier for a 12% decrease.",
+     "(b) A TV costs £385. In a sale it has 12% off. Work out the sale price."
+    ],
+    "a": [
+     "!(a) 100% − 12% = 88%, so 0.88",
+     "!(b) 385 × 0.88 = £338.80"
+    ],
+    "note": "Increase by r%: multiply by 1 + r/100. Decrease: 1 − r/100. One calculation, no adding back.",
+    "ql": [
+     {
+      "text": "(a) Write down the multiplier for a 12% decrease."
+     },
+     {
+      "text": "(b) A TV costs £385. In a sale it has 12% off. Work out the sale price."
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) 100% − 12% = 88%, so 0.88",
+      "final": true
+     },
+     {
+      "text": "(b) 385 × 0.88 = £338.80",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Percentage change",
+    "ws": "Percentage change Q13–24",
+    "q": [
+     "A ticket price rises from £64 to £72.",
+     "Work out the percentage increase."
+    ],
+    "a": [
+     "Change = 72 − 64 = £8",
+     "8 ÷ 64 × 100",
+     "!= 12.5% increase"
+    ],
+    "note": "Percentage change = change ÷ original × 100. Always divide by the original amount.",
+    "ql": [
+     {
+      "text": "A ticket price rises from £64 to £72."
+     },
+     {
+      "text": "Work out the percentage increase."
+     }
+    ],
+    "al": [
+     {
+      "text": "Change = 72 − 64 = £8",
+      "final": false
+     },
+     {
+      "text": "8 ÷ 64 × 100",
+      "final": false
+     },
+     {
+      "text": "= 12.5% increase",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Successive percentage changes",
+    "ws": "Percentages of amounts Q26, Percentage change Q26–27",
+    "q": [
+     "A price rises by 25%. The new price then falls by 20%.",
+     "Work out the overall percentage change."
+    ],
+    "a": [
+     "Multipliers: 1.25 and 0.8",
+     "1.25 × 0.8 = 1",
+     "!No overall change (0%)"
+    ],
+    "note": "Never add or subtract the percentages. Multiply the multipliers. Try £100 to convince the class.",
+    "ql": [
+     {
+      "text": "A price rises by 25%. The new price then falls by 20%."
+     },
+     {
+      "text": "Work out the overall percentage change."
+     }
+    ],
+    "al": [
+     {
+      "text": "Multipliers: 1.25 and 0.8",
+      "final": false
+     },
+     {
+      "text": "1.25 × 0.8 = 1",
+      "final": false
+     },
+     {
+      "text": "No overall change (0%)",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Percentages of percentages",
+    "ws": "Percentages of amounts Q29, Percentage change Q29, 35",
+    "q": [
+     "60% of the members of a club are adults. The rest are children.",
+     "35% of the adults are women. 30% of the children are girls.",
+     "What percentage of the members are female?"
+    ],
+    "a": [
+     "Women: 0.6 × 0.35 = 0.21",
+     "Girls: 0.4 × 0.3 = 0.12",
+     "!0.21 + 0.12 = 0.33, so 33%"
+    ],
+    "note": "Multiply along each branch, then add. Imagine 100 members: 60 adults, so 21 women; 40 children, so 12 girls.",
+    "ql": [
+     {
+      "text": "60% of the members of a club are adults. The rest are children."
+     },
+     {
+      "text": "35% of the adults are women. 30% of the children are girls."
+     },
+     {
+      "text": "What percentage of the members are female?"
+     }
+    ],
+    "al": [
+     {
+      "text": "Women: 0.6 × 0.35 = 0.21",
+      "final": false
+     },
+     {
+      "text": "Girls: 0.4 × 0.3 = 0.12",
+      "final": false
+     },
+     {
+      "text": "0.21 + 0.12 = 0.33, so 33%",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 36,
+  "sittings": 15,
+  "p1": false
+ },
+ "5": {
+  "name": "Expanding brackets",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Single brackets",
+    "ws": "Q1–7",
+    "q": [
+     "Expand and simplify",
+     "4(2x − 3) − 3(x − 5)"
+    ],
+    "a": [
+     "8x − 12 − 3x + 15",
+     "!5x + 3"
+    ],
+    "note": "−3 × −5 = +15: the sign in front of the bracket multiplies everything inside.",
+    "ql": [
+     {
+      "text": "Expand and simplify"
+     },
+     {
+      "text": "4(2x − 3) − 3(x − 5)"
+     }
+    ],
+    "al": [
+     {
+      "text": "8x − 12 − 3x + 15",
+      "final": false
+     },
+     {
+      "text": "5x + 3",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Double brackets",
+    "ws": "Q8–12",
+    "q": [
+     "Expand and simplify",
+     "(a) (x + 6)(x − 4)",
+     "(b) (x − 5)²"
+    ],
+    "a": [
+     "(a) x² − 4x + 6x − 24",
+     "!x² + 2x − 24",
+     "(b) (x − 5)(x − 5) = x² − 5x − 5x + 25",
+     "!x² − 10x + 25"
+    ],
+    "note": "Four multiplications every time. (x − 5)² is not x² + 25: write it as two brackets.",
+    "ql": [
+     {
+      "text": "Expand and simplify"
+     },
+     {
+      "text": "(a) (x + 6)(x − 4)"
+     },
+     {
+      "text": "(b) (x − 5)²"
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) x² − 4x + 6x − 24",
+      "final": false
+     },
+     {
+      "text": "x² + 2x − 24",
+      "final": true
+     },
+     {
+      "text": "(b) (x − 5)(x − 5) = x² − 5x − 5x + 25",
+      "final": false
+     },
+     {
+      "text": "x² − 10x + 25",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Coefficients in front of x",
+    "ws": "Q13–18",
+    "q": [
+     "Expand and simplify",
+     "(3x − 2)(2x + 5)"
+    ],
+    "a": [
+     "6x² + 15x − 4x − 10",
+     "!6x² + 11x − 10"
+    ],
+    "note": "Use a grid or FOIL: 3x × 2x = 6x², then the two middle terms, then −2 × 5.",
+    "ql": [
+     {
+      "text": "Expand and simplify"
+     },
+     {
+      "text": "(3x − 2)(2x + 5)"
+     }
+    ],
+    "al": [
+     {
+      "text": "6x² + 15x − 4x − 10",
+      "final": false
+     },
+     {
+      "text": "6x² + 11x − 10",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Show that",
+    "ws": "Q19–24",
+    "q": [
+     "Show that",
+     "(x + 5)² − (x − 1)² = 12x + 24"
+    ],
+    "a": [
+     "(x + 5)² = x² + 10x + 25",
+     "(x − 1)² = x² − 2x + 1",
+     "x² + 10x + 25 − x² + 2x − 1",
+     "!= 12x + 24 ✓"
+    ],
+    "note": "Expand each square in full, then subtract the whole bracket: every sign in the second one changes.",
+    "ql": [
+     {
+      "text": "Show that"
+     },
+     {
+      "text": "(x + 5)² − (x − 1)² = 12x + 24"
+     }
+    ],
+    "al": [
+     {
+      "text": "(x + 5)² = x² + 10x + 25",
+      "final": false
+     },
+     {
+      "text": "(x − 1)² = x² − 2x + 1",
+      "final": false
+     },
+     {
+      "text": "x² + 10x + 25 − x² + 2x − 1",
+      "final": false
+     },
+     {
+      "text": "= 12x + 24 ✓",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Triple brackets",
+    "ws": "Q25–30",
+    "q": [
+     "Expand and simplify",
+     "(x + 2)(x − 3)(x + 4)"
+    ],
+    "a": [
+     "(x + 2)(x − 3) = x² − x − 6",
+     "(x² − x − 6)(x + 4)",
+     "= x³ + 4x² − x² − 4x − 6x − 24",
+     "!x³ + 3x² − 10x − 24"
+    ],
+    "note": "Expand two brackets first, then multiply each of the three terms by both terms of the last bracket: 6 products.",
+    "ql": [
+     {
+      "text": "Expand and simplify"
+     },
+     {
+      "text": "(x + 2)(x − 3)(x + 4)"
+     }
+    ],
+    "al": [
+     {
+      "text": "(x + 2)(x − 3) = x² − x − 6",
+      "final": false
+     },
+     {
+      "text": "(x² − x − 6)(x + 4)",
+      "final": false
+     },
+     {
+      "text": "= x³ + 4x² − x² − 4x − 6x − 24",
+      "final": false
+     },
+     {
+      "text": "x³ + 3x² − 10x − 24",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Identities: find the unknowns",
+    "ws": "Q33–34",
+    "q": [
+     "(ax + 3)(2x − b) ≡ 8x² − 14x − 15",
+     "Find the values of a and b."
+    ],
+    "a": [
+     "x² terms: 2a = 8, so a = 4",
+     "Numbers: −3b = −15, so b = 5",
+     "Check x terms: −20x + 6x = −14x ✓",
+     "!a = 4 and b = 5"
+    ],
+    "note": "≡ means true for every x, so match the x², x and number terms. Use the third to check.",
+    "ql": [
+     {
+      "text": "(ax + 3)(2x − b) ≡ 8x² − 14x − 15"
+     },
+     {
+      "text": "Find the values of a and b."
+     }
+    ],
+    "al": [
+     {
+      "text": "x² terms: 2a = 8, so a = 4",
+      "final": false
+     },
+     {
+      "text": "Numbers: −3b = −15, so b = 5",
+      "final": false
+     },
+     {
+      "text": "Check x terms: −20x + 6x = −14x ✓",
+      "final": false
+     },
+     {
+      "text": "a = 4 and b = 5",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 32,
+  "sittings": 14,
+  "p1": false
+ },
+ "6": {
+  "name": "Units & conversions",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Metric units and time",
+    "ws": "Q1–10",
+    "q": [
+     "Convert",
+     "(a) 2.75 km to metres",
+     "(b) 640 ml to litres",
+     "(c) 1 hour 24 minutes to hours"
+    ],
+    "a": [
+     "!(a) 2.75 × 1000 = 2750 m",
+     "!(b) 640 ÷ 1000 = 0.64 litres",
+     "(c) 24 ÷ 60 = 0.4",
+     "!1.4 hours"
+    ],
+    "note": "1 hour 24 minutes is not 1.24 hours: divide the minutes by 60.",
+    "ql": [
+     {
+      "text": "Convert"
+     },
+     {
+      "text": "(a) 2.75 km to metres"
+     },
+     {
+      "text": "(b) 640 ml to litres"
+     },
+     {
+      "text": "(c) 1 hour 24 minutes to hours"
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) 2.75 × 1000 = 2750 m",
+      "final": true
+     },
+     {
+      "text": "(b) 640 ÷ 1000 = 0.64 litres",
+      "final": true
+     },
+     {
+      "text": "(c) 24 ÷ 60 = 0.4",
+      "final": false
+     },
+     {
+      "text": "1.4 hours",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Exchange rates",
+    "ws": "Q11–12, 22",
+    "q": [
+     "£1 = €1.15",
+     "(a) Change £60 to euros.",
+     "(b) Change €92 to pounds."
+    ],
+    "a": [
+     "!(a) 60 × 1.15 = €69",
+     "!(b) 92 ÷ 1.15 = £80"
+    ],
+    "note": "Pounds to euros: multiply. Euros to pounds: divide. Sense check: you get more euros than pounds.",
+    "ql": [
+     {
+      "text": "£1 = €1.15"
+     },
+     {
+      "text": "(a) Change £60 to euros."
+     },
+     {
+      "text": "(b) Change €92 to pounds."
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) 60 × 1.15 = €69",
+      "final": true
+     },
+     {
+      "text": "(b) 92 ÷ 1.15 = £80",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Area and volume units",
+    "ws": "Q13–17",
+    "q": [
+     "(a) Change 3.2 m² to cm²",
+     "(b) Change 6500 cm³ to litres (1 litre = 1000 cm³)"
+    ],
+    "a": [
+     "(a) 1 m² = 100 × 100 = 10 000 cm²",
+     "!3.2 × 10 000 = 32 000 cm²",
+     "!(b) 6500 ÷ 1000 = 6.5 litres"
+    ],
+    "note": "Square the length factor for area (100² = 10 000) and cube it for volume (100³ = 1 000 000).",
+    "ql": [
+     {
+      "text": "(a) Change 3.2 m² to cm²"
+     },
+     {
+      "text": "(b) Change 6500 cm³ to litres (1 litre = 1000 cm³)"
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) 1 m² = 100 × 100 = 10 000 cm²",
+      "final": false
+     },
+     {
+      "text": "3.2 × 10 000 = 32 000 cm²",
+      "final": true
+     },
+     {
+      "text": "(b) 6500 ÷ 1000 = 6.5 litres",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Compound units",
+    "ws": "Q19–20, 23–24",
+    "q": [
+     "Change 54 km/h to m/s."
+    ],
+    "a": [
+     "54 km/h = 54 000 m in 3600 s",
+     "!54 000 ÷ 3600 = 15 m/s"
+    ],
+    "note": "Convert the distance and the time separately. Shortcut: km/h ÷ 3.6 = m/s.",
+    "ql": [
+     {
+      "text": "Change 54 km/h to m/s."
+     }
+    ],
+    "al": [
+     {
+      "text": "54 km/h = 54 000 m in 3600 s",
+      "final": false
+     },
+     {
+      "text": "54 000 ÷ 3600 = 15 m/s",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Convert inside a problem",
+    "ws": "Q25, 28, 34",
+    "q": [
+     "A fish tank is a cuboid 80 cm long, 0.5 m wide and 45 cm high.",
+     "How many litres of water does it hold when full?"
+    ],
+    "a": [
+     "0.5 m = 50 cm",
+     "80 × 50 × 45 = 180 000 cm³",
+     "!180 000 ÷ 1000 = 180 litres"
+    ],
+    "note": "Get every length into the same unit before multiplying, then convert cm³ to litres.",
+    "ql": [
+     {
+      "text": "A fish tank is a cuboid 80 cm long, 0.5 m wide and 45 cm high."
+     },
+     {
+      "text": "How many litres of water does it hold when full?"
+     }
+    ],
+    "al": [
+     {
+      "text": "0.5 m = 50 cm",
+      "final": false
+     },
+     {
+      "text": "80 × 50 × 45 = 180 000 cm³",
+      "final": false
+     },
+     {
+      "text": "180 000 ÷ 1000 = 180 litres",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Compare speeds",
+    "ws": "Q30–31",
+    "q": [
+     "A cheetah runs at 28 m/s. A car travels at 95 km/h.",
+     "Which is faster? Show how you know."
+    ],
+    "a": [
+     "28 m/s × 3600 = 100 800 m per hour",
+     "= 100.8 km/h",
+     "!The cheetah: 100.8 km/h > 95 km/h"
+    ],
+    "note": "Put both speeds in the same unit before comparing, and say which is faster.",
+    "ql": [
+     {
+      "text": "A cheetah runs at 28 m/s. A car travels at 95 km/h."
+     },
+     {
+      "text": "Which is faster? Show how you know."
+     }
+    ],
+    "al": [
+     {
+      "text": "28 m/s × 3600 = 100 800 m per hour",
+      "final": false
+     },
+     {
+      "text": "= 100.8 km/h",
+      "final": false
+     },
+     {
+      "text": "The cheetah: 100.8 km/h > 95 km/h",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 30,
+  "sittings": 15,
+  "p1": false
+ },
+ "7": {
+  "name": "Solving linear equations",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Two-step equations",
+    "ws": "Q1–12",
+    "q": [
+     "Solve",
+     "(a) 5x − 8 = 27",
+     "(b) $\\dfrac{x}{4} + 3 = 9$"
+    ],
+    "a": [
+     "(a) 5x = 35",
+     "!x = 7",
+     "(b) $\\dfrac{x}{4} = 6$",
+     "!x = 24"
+    ],
+    "note": "Undo in reverse order: deal with + and − first, then × and ÷.",
+    "ql": [
+     {
+      "text": "Solve"
+     },
+     {
+      "text": "(a) 5x − 8 = 27"
+     },
+     {
+      "text": "(b) $\\dfrac{x}{4} + 3 = 9$",
+      "img": "math/b9f044a4a1.png",
+      "w": 399,
+      "h": 160
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) 5x = 35",
+      "final": false
+     },
+     {
+      "text": "x = 7",
+      "final": true
+     },
+     {
+      "text": "(b) $\\dfrac{x}{4} = 6$",
+      "final": false,
+      "img": "math/b245343a81.png",
+      "w": 288,
+      "h": 160
+     },
+     {
+      "text": "x = 24",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Negatives",
+    "ws": "Q5, 8, 12",
+    "q": [
+     "Solve",
+     "(a) 12 − 3x = 3",
+     "(b) 4x + 11 = 3"
+    ],
+    "a": [
+     "(a) 12 = 3 + 3x, so 9 = 3x",
+     "!x = 3",
+     "(b) 4x = −8",
+     "!x = −2"
+    ],
+    "note": "With −3x, add 3x to both sides to keep x positive. Answers can be negative.",
+    "ql": [
+     {
+      "text": "Solve"
+     },
+     {
+      "text": "(a) 12 − 3x = 3"
+     },
+     {
+      "text": "(b) 4x + 11 = 3"
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) 12 = 3 + 3x, so 9 = 3x",
+      "final": false
+     },
+     {
+      "text": "x = 3",
+      "final": true
+     },
+     {
+      "text": "(b) 4x = −8",
+      "final": false
+     },
+     {
+      "text": "x = −2",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Unknowns on both sides and brackets",
+    "ws": "Q13–23",
+    "q": [
+     "Solve",
+     "(a) 6x − 5 = 2x + 19",
+     "(b) 5(x − 3) = 2x + 9"
+    ],
+    "a": [
+     "(a) 4x = 24",
+     "!x = 6",
+     "(b) 5x − 15 = 2x + 9, so 3x = 24",
+     "!x = 8"
+    ],
+    "note": "Expand first, then collect x terms on the side with more x.",
+    "ql": [
+     {
+      "text": "Solve"
+     },
+     {
+      "text": "(a) 6x − 5 = 2x + 19"
+     },
+     {
+      "text": "(b) 5(x − 3) = 2x + 9"
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) 4x = 24",
+      "final": false
+     },
+     {
+      "text": "x = 6",
+      "final": true
+     },
+     {
+      "text": "(b) 5x − 15 = 2x + 9, so 3x = 24",
+      "final": false
+     },
+     {
+      "text": "x = 8",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Equations with fractions",
+    "ws": "Q16, 24",
+    "q": [
+     "Solve",
+     "$\\dfrac{2x + 1}{3} = x - 2$"
+    ],
+    "a": [
+     "× 3: 2x + 1 = 3(x − 2)",
+     "2x + 1 = 3x − 6",
+     "!x = 7"
+    ],
+    "note": "Multiply both sides by the denominator first. Put the whole right-hand side in a bracket.",
+    "ql": [
+     {
+      "text": "Solve"
+     },
+     {
+      "text": "$\\dfrac{2x + 1}{3} = x - 2$",
+      "img": "math/f766188597.png",
+      "w": 425,
+      "h": 175
+     }
+    ],
+    "al": [
+     {
+      "text": "× 3: 2x + 1 = 3(x − 2)",
+      "final": false
+     },
+     {
+      "text": "2x + 1 = 3x − 6",
+      "final": false
+     },
+     {
+      "text": "x = 7",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Form and solve",
+    "ws": "Q25–34",
+    "q": [
+     "The angles of a triangle are x, 3x − 10 and 2x + 40, in degrees.",
+     "Work out the size of the largest angle."
+    ],
+    "a": [
+     "x + 3x − 10 + 2x + 40 = 180",
+     "6x + 30 = 180, so x = 25",
+     "Angles: 25°, 65°, 90°",
+     "!Largest angle = 90°"
+    ],
+    "note": "Form the equation from a fact (angles in a triangle sum to 180°), solve, then answer the actual question.",
+    "ql": [
+     {
+      "text": "The angles of a triangle are x, 3x − 10 and 2x + 40, in degrees."
+     },
+     {
+      "text": "Work out the size of the largest angle."
+     }
+    ],
+    "al": [
+     {
+      "text": "x + 3x − 10 + 2x + 40 = 180",
+      "final": false
+     },
+     {
+      "text": "6x + 30 = 180, so x = 25",
+      "final": false
+     },
+     {
+      "text": "Angles: 25°, 65°, 90°",
+      "final": false
+     },
+     {
+      "text": "Largest angle = 90°",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Two fractions",
+    "ws": "Q27, 35",
+    "q": [
+     "Solve",
+     "$\\dfrac{x + 1}{3} + \\dfrac{x - 1}{5} = 6$"
+    ],
+    "a": [
+     "× 15: 5(x + 1) + 3(x − 1) = 90",
+     "5x + 5 + 3x − 3 = 90",
+     "8x = 88",
+     "!x = 11"
+    ],
+    "note": "Multiply every term by the common denominator (15), including the right-hand side.",
+    "ql": [
+     {
+      "text": "Solve"
+     },
+     {
+      "text": "$\\dfrac{x + 1}{3} + \\dfrac{x - 1}{5} = 6$",
+      "img": "math/07589137f7.png",
+      "w": 504,
+      "h": 175
+     }
+    ],
+    "al": [
+     {
+      "text": "× 15: 5(x + 1) + 3(x − 1) = 90",
+      "final": false
+     },
+     {
+      "text": "5x + 5 + 3x − 3 = 90",
+      "final": false
+     },
+     {
+      "text": "8x = 88",
+      "final": false
+     },
+     {
+      "text": "x = 11",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 30,
+  "sittings": 15,
+  "p1": false
+ },
+ "8": {
+  "name": "Angle facts with reasons",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Angles around a point",
+    "ws": "Q1–12",
+    "fig": "h08_point",
+    "q": [
+     "Work out the size of angle x.",
+     "Give a reason for your answer."
+    ],
+    "a": [
+     "360 − 140 − 95",
+     "!x = 125°",
+     "Angles around a point add up to 360°"
+    ],
+    "note": "Every answer needs the reason written as a full rule, not just 'around a point'.",
+    "ql": [
+     {
+      "text": "Work out the size of angle x."
+     },
+     {
+      "text": "Give a reason for your answer."
+     }
+    ],
+    "al": [
+     {
+      "text": "360 − 140 − 95",
+      "final": false
+     },
+     {
+      "text": "x = 125°",
+      "final": true
+     },
+     {
+      "text": "Angles around a point add up to 360°",
+      "final": false
+     }
+    ],
+    "figwh": [
+     636,
+     636
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Angles in parallel lines",
+    "ws": "Q1–12",
+    "fig": "h08_alt",
+    "q": [
+     "The two lines with arrows are parallel.",
+     "Work out the size of angle x.",
+     "Give a reason for your answer."
+    ],
+    "a": [
+     "!x = 58°",
+     "Alternate angles are equal"
+    ],
+    "note": "Name the pair: alternate (Z), corresponding (F) or co-interior (C, adding to 180°). 'Z angles' won't get the mark.",
+    "ql": [
+     {
+      "text": "The two lines with arrows are parallel."
+     },
+     {
+      "text": "Work out the size of angle x."
+     },
+     {
+      "text": "Give a reason for your answer."
+     }
+    ],
+    "al": [
+     {
+      "text": "x = 58°",
+      "final": true
+     },
+     {
+      "text": "Alternate angles are equal",
+      "final": false
+     }
+    ],
+    "figwh": [
+     687,
+     543
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Isosceles triangle and exterior angle",
+    "ws": "Q13–17",
+    "fig": "h08_isoext",
+    "q": [
+     "AB = AC. BCD is a straight line.",
+     "Work out the size of angle x.",
+     "Give reasons for each step."
+    ],
+    "a": [
+     "Angle B = angle C = (180 − 40) ÷ 2 = 70°",
+     "Base angles of an isosceles triangle",
+     "are equal; angles in a triangle = 180°",
+     "!x = 180 − 70 = 110°",
+     "Angles on a straight line add up to 180°"
+    ],
+    "note": "One reason per step. The tick marks tell you which two sides are equal, so which two angles are equal.",
+    "ql": [
+     {
+      "text": "AB = AC. BCD is a straight line."
+     },
+     {
+      "text": "Work out the size of angle x."
+     },
+     {
+      "text": "Give reasons for each step."
+     }
+    ],
+    "al": [
+     {
+      "text": "Angle B = angle C = (180 − 40) ÷ 2 = 70°",
+      "final": false
+     },
+     {
+      "text": "Base angles of an isosceles triangle",
+      "final": false
+     },
+     {
+      "text": "are equal; angles in a triangle = 180°",
+      "final": false
+     },
+     {
+      "text": "x = 180 − 70 = 110°",
+      "final": true
+     },
+     {
+      "text": "Angles on a straight line add up to 180°",
+      "final": false
+     }
+    ],
+    "figwh": [
+     719,
+     677
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Algebra with angles",
+    "ws": "Q18–20",
+    "fig": "h08_quad",
+    "q": [
+     "The diagram shows a quadrilateral.",
+     "(a) Work out the value of x.",
+     "(b) Work out the size of the largest angle."
+    ],
+    "a": [
+     "2x + x + 30 + 3x − 10 + 100 = 360",
+     "6x + 120 = 360",
+     "!(a) x = 40",
+     "Angles: 80°, 70°, 110°, 100°",
+     "!(b) Largest angle = 110°"
+    ],
+    "note": "Angles in a quadrilateral add up to 360°. Substitute x back in to answer part (b).",
+    "ql": [
+     {
+      "text": "The diagram shows a quadrilateral."
+     },
+     {
+      "text": "(a) Work out the value of x."
+     },
+     {
+      "text": "(b) Work out the size of the largest angle."
+     }
+    ],
+    "al": [
+     {
+      "text": "2x + x + 30 + 3x − 10 + 100 = 360",
+      "final": false
+     },
+     {
+      "text": "6x + 120 = 360",
+      "final": false
+     },
+     {
+      "text": "(a) x = 40",
+      "final": true
+     },
+     {
+      "text": "Angles: 80°, 70°, 110°, 100°",
+      "final": false
+     },
+     {
+      "text": "(b) Largest angle = 110°",
+      "final": true
+     }
+    ],
+    "figwh": [
+     826,
+     520
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Parallel lines: the extra line trick",
+    "ws": "Q21–22",
+    "fig": "h08_zz",
+    "q": [
+     "The two lines with arrows are parallel.",
+     "Work out the size of angle x.",
+     "Give reasons."
+    ],
+    "a": [
+     "Draw a line through P parallel to both",
+     "It splits x into 40° and 65°",
+     "Alternate angles are equal (twice)",
+     "!x = 40 + 65 = 105°"
+    ],
+    "note": "When an angle sits between two parallel lines, draw a third parallel line through its vertex.",
+    "ql": [
+     {
+      "text": "The two lines with arrows are parallel."
+     },
+     {
+      "text": "Work out the size of angle x."
+     },
+     {
+      "text": "Give reasons."
+     }
+    ],
+    "al": [
+     {
+      "text": "Draw a line through P parallel to both",
+      "final": false
+     },
+     {
+      "text": "It splits x into 40° and 65°",
+      "final": false
+     },
+     {
+      "text": "Alternate angles are equal (twice)",
+      "final": false
+     },
+     {
+      "text": "x = 40 + 65 = 105°",
+      "final": true
+     }
+    ],
+    "figwh": [
+     795,
+     594
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Several rules together",
+    "ws": "Q21, 23–25",
+    "fig": "h08_isopar",
+    "q": [
+     "DAE is parallel to BC, and AB = AC.",
+     "Work out the size of angle x.",
+     "Give reasons for each step."
+    ],
+    "a": [
+     "ABC = 52° (alternate angles are equal)",
+     "ACB = 52° (base angles of an isosceles",
+     "triangle are equal)",
+     "!x = 180 − 52 − 52 = 76°",
+     "Angles in a triangle add up to 180°"
+    ],
+    "note": "Find angles you aren't asked for first, and label them on the diagram as you go.",
+    "ql": [
+     {
+      "text": "DAE is parallel to BC, and AB = AC."
+     },
+     {
+      "text": "Work out the size of angle x."
+     },
+     {
+      "text": "Give reasons for each step."
+     }
+    ],
+    "al": [
+     {
+      "text": "ABC = 52° (alternate angles are equal)",
+      "final": false
+     },
+     {
+      "text": "ACB = 52° (base angles of an isosceles",
+      "final": false
+     },
+     {
+      "text": "triangle are equal)",
+      "final": false
+     },
+     {
+      "text": "x = 180 − 52 − 52 = 76°",
+      "final": true
+     },
+     {
+      "text": "Angles in a triangle add up to 180°",
+      "final": false
+     }
+    ],
+    "figwh": [
+     795,
+     468
+    ]
+   }
+  ],
+  "papers": 30,
+  "sittings": 15,
+  "p1": false
+ },
+ "9": {
+  "name": "Area & perimeter",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Area of a trapezium",
+    "ws": "Q1–7",
+    "fig": "h09_trap",
+    "q": [
+     "Work out the area of the trapezium."
+    ],
+    "a": [
+     "Area = ½(a + b)h",
+     "½ × (6 + 10) × 5",
+     "!= 40 cm²"
+    ],
+    "note": "Add the parallel sides, halve, then multiply by the perpendicular height. The formula is not on the formula sheet.",
+    "ql": [
+     {
+      "text": "Work out the area of the trapezium."
+     }
+    ],
+    "al": [
+     {
+      "text": "Area = ½(a + b)h",
+      "final": false
+     },
+     {
+      "text": "½ × (6 + 10) × 5",
+      "final": false
+     },
+     {
+      "text": "= 40 cm²",
+      "final": true
+     }
+    ],
+    "figwh": [
+     713,
+     482
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Compound shapes",
+    "ws": "Q8, 12",
+    "fig": "h09_L",
+    "q": [
+     "The diagram shows an L-shape.",
+     "(a) Work out its area.",
+     "(b) Work out its perimeter."
+    ],
+    "a": [
+     "Missing sides: 6 cm and 5 cm",
+     "Area = 10 × 3 + 4 × 5",
+     "!(a) 50 cm²",
+     "10 + 3 + 6 + 5 + 4 + 8",
+     "!(b) 36 cm"
+    ],
+    "note": "Split into rectangles for area. For perimeter, find the missing sides first and count every edge once.",
+    "ql": [
+     {
+      "text": "The diagram shows an L-shape."
+     },
+     {
+      "text": "(a) Work out its area."
+     },
+     {
+      "text": "(b) Work out its perimeter."
+     }
+    ],
+    "al": [
+     {
+      "text": "Missing sides: 6 cm and 5 cm",
+      "final": false
+     },
+     {
+      "text": "Area = 10 × 3 + 4 × 5",
+      "final": false
+     },
+     {
+      "text": "(a) 50 cm²",
+      "final": true
+     },
+     {
+      "text": "10 + 3 + 6 + 5 + 4 + 8",
+      "final": false
+     },
+     {
+      "text": "(b) 36 cm",
+      "final": true
+     }
+    ],
+    "figwh": [
+     744,
+     575
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Working backwards",
+    "ws": "Q9–17, 19",
+    "q": [
+     "(a) A triangle has area 36 cm² and perpendicular height 8 cm. Work out its base.",
+     "(b) A square has perimeter 26 cm. Work out its area."
+    ],
+    "a": [
+     "(a) ½ × b × 8 = 36, so 4b = 36",
+     "!b = 9 cm",
+     "(b) Side = 26 ÷ 4 = 6.5 cm",
+     "!Area = 6.5² = 42.25 cm²"
+    ],
+    "note": "Write the formula, substitute what you know, then solve for what you don't.",
+    "ql": [
+     {
+      "text": "(a) A triangle has area 36 cm² and perpendicular height 8 cm. Work out its base."
+     },
+     {
+      "text": "(b) A square has perimeter 26 cm. Work out its area."
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) ½ × b × 8 = 36, so 4b = 36",
+      "final": false
+     },
+     {
+      "text": "b = 9 cm",
+      "final": true
+     },
+     {
+      "text": "(b) Side = 26 ÷ 4 = 6.5 cm",
+      "final": false
+     },
+     {
+      "text": "Area = 6.5² = 42.25 cm²",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Mixed units",
+    "ws": "Q15, 18",
+    "q": [
+     "A rectangle is 1.5 m long and 80 cm wide.",
+     "Work out its area in cm²."
+    ],
+    "a": [
+     "1.5 m = 150 cm",
+     "!150 × 80 = 12 000 cm²"
+    ],
+    "note": "Convert the lengths to the same unit first. Converting m² to cm² afterwards means × 10 000, not × 100.",
+    "ql": [
+     {
+      "text": "A rectangle is 1.5 m long and 80 cm wide."
+     },
+     {
+      "text": "Work out its area in cm²."
+     }
+    ],
+    "al": [
+     {
+      "text": "1.5 m = 150 cm",
+      "final": false
+     },
+     {
+      "text": "150 × 80 = 12 000 cm²",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Paths and borders",
+    "ws": "Q21, 30",
+    "q": [
+     "A rectangular pond is 6 m by 4 m.",
+     "A path 1.5 m wide goes all the way round the pond.",
+     "Work out the area of the path."
+    ],
+    "a": [
+     "Outer rectangle: 9 m by 7 m",
+     "9 × 7 = 63 m²",
+     "Pond: 6 × 4 = 24 m²",
+     "!Path = 63 − 24 = 39 m²"
+    ],
+    "note": "The path adds 1.5 m on both sides, so add 3 m to each length. Big rectangle minus small rectangle.",
+    "ql": [
+     {
+      "text": "A rectangular pond is 6 m by 4 m."
+     },
+     {
+      "text": "A path 1.5 m wide goes all the way round the pond."
+     },
+     {
+      "text": "Work out the area of the path."
+     }
+    ],
+    "al": [
+     {
+      "text": "Outer rectangle: 9 m by 7 m",
+      "final": false
+     },
+     {
+      "text": "9 × 7 = 63 m²",
+      "final": false
+     },
+     {
+      "text": "Pond: 6 × 4 = 24 m²",
+      "final": false
+     },
+     {
+      "text": "Path = 63 − 24 = 39 m²",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Multi-step cost problems",
+    "ws": "Q22, 25–26, 29",
+    "q": [
+     "A wall is 5 m by 2.4 m. It has a door 0.9 m by 2 m, which is not painted.",
+     "The wall needs two coats of paint. 1 litre covers 6 m².",
+     "Paint comes in 2.5 litre tins costing £14 each. Work out the cost of the paint."
+    ],
+    "a": [
+     "Wall: 5 × 2.4 − 0.9 × 2 = 10.2 m²",
+     "Two coats: 20.4 m²",
+     "20.4 ÷ 6 = 3.4 litres",
+     "3.4 ÷ 2.5 = 1.36, so 2 tins",
+     "!Cost = 2 × £14 = £28"
+    ],
+    "note": "Plan the steps: area, coats, litres, tins (round up), cost.",
+    "ql": [
+     {
+      "text": "A wall is 5 m by 2.4 m. It has a door 0.9 m by 2 m, which is not painted."
+     },
+     {
+      "text": "The wall needs two coats of paint. 1 litre covers 6 m²."
+     },
+     {
+      "text": "Paint comes in 2.5 litre tins costing £14 each. Work out the cost of the paint."
+     }
+    ],
+    "al": [
+     {
+      "text": "Wall: 5 × 2.4 − 0.9 × 2 = 10.2 m²",
+      "final": false
+     },
+     {
+      "text": "Two coats: 20.4 m²",
+      "final": false
+     },
+     {
+      "text": "20.4 ÷ 6 = 3.4 litres",
+      "final": false
+     },
+     {
+      "text": "3.4 ÷ 2.5 = 1.36, so 2 tins",
+      "final": false
+     },
+     {
+      "text": "Cost = 2 × £14 = £28",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 29,
+  "sittings": 14,
+  "p1": false
+ },
+ "10": {
+  "name": "Laws of indices",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "The three index laws",
+    "ws": "Q1–6",
+    "q": [
+     "Write each as a single power.",
+     "(a) $7^{5} \\times 7^{3}$",
+     "(b) $5^{9} \\div 5^{4}$",
+     "(c) $(2^{3})^{4}$"
+    ],
+    "a": [
+     "!(a) $7^{8}$",
+     "!(b) $5^{5}$",
+     "!(c) $2^{12}$"
+    ],
+    "note": "Multiply: add the powers. Divide: subtract. Power of a power: multiply. The base stays the same.",
+    "ql": [
+     {
+      "text": "Write each as a single power."
+     },
+     {
+      "text": "(a) $7^{5} \\times 7^{3}$",
+      "img": "math/73f6b879cb.png",
+      "w": 339,
+      "h": 98
+     },
+     {
+      "text": "(b) $5^{9} \\div 5^{4}$",
+      "img": "math/d517e44302.png",
+      "w": 342,
+      "h": 98
+     },
+     {
+      "text": "(c) $(2^{3})^{4}$",
+      "img": "math/d242405451.png",
+      "w": 274,
+      "h": 98
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) $7^{8}$",
+      "final": true,
+      "img": "math/9546e4a896.png",
+      "w": 199,
+      "h": 100
+     },
+     {
+      "text": "(b) $5^{5}$",
+      "final": true,
+      "img": "math/e6a31d1f95.png",
+      "w": 202,
+      "h": 98
+     },
+     {
+      "text": "(c) $2^{12}$",
+      "final": true,
+      "img": "math/2df364cbc8.png",
+      "w": 222,
+      "h": 98
+     }
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Letters and the power zero",
+    "ws": "Q7–12",
+    "q": [
+     "Simplify",
+     "(a) $a^{6} \\times a$",
+     "(b) $x^{7} \\div x^{7}$",
+     "(c) $(y^{5})^{2}$"
+    ],
+    "a": [
+     "!(a) $a^{7}$  (a means $a^{1}$)",
+     "!(b) $x^{0} = 1$",
+     "!(c) $y^{10}$"
+    ],
+    "note": "A letter on its own has power 1. Anything to the power 0 is 1.",
+    "ql": [
+     {
+      "text": "Simplify"
+     },
+     {
+      "text": "(a) $a^{6} \\times a$",
+      "img": "math/db7926b99b.png",
+      "w": 310,
+      "h": 100
+     },
+     {
+      "text": "(b) $x^{7} \\div x^{7}$",
+      "img": "math/83a9ecfaa0.png",
+      "w": 335,
+      "h": 98
+     },
+     {
+      "text": "(c) $(y^{5})^{2}$",
+      "img": "math/6122db1d38.png",
+      "w": 272,
+      "h": 98
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) $a^{7}$  (a means $a^{1}$)",
+      "final": true,
+      "img": "math/87fdd4756d.png",
+      "w": 677,
+      "h": 98
+     },
+     {
+      "text": "(b) $x^{0} = 1$",
+      "final": true,
+      "img": "math/a465432367.png",
+      "w": 309,
+      "h": 98
+     },
+     {
+      "text": "(c) $y^{10}$",
+      "final": true,
+      "img": "math/83653a1899.png",
+      "w": 220,
+      "h": 98
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Numbers in front",
+    "ws": "Q17–20",
+    "q": [
+     "Simplify",
+     "(a) $3x^{4} \\times 5x^{2}$",
+     "(b) $20a^{8} \\div 4a^{3}$"
+    ],
+    "a": [
+     "!(a) $15x^{6}$",
+     "!(b) $5a^{5}$"
+    ],
+    "note": "Deal with the numbers normally (× or ÷), then use the index laws on the letters.",
+    "ql": [
+     {
+      "text": "Simplify"
+     },
+     {
+      "text": "(a) $3x^{4} \\times 5x^{2}$",
+      "img": "math/14098fcc1b.png",
+      "w": 416,
+      "h": 98
+     },
+     {
+      "text": "(b) $20a^{8} \\div 4a^{3}$",
+      "img": "math/61bcb6073b.png",
+      "w": 476,
+      "h": 100
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) $15x^{6}$",
+      "final": true,
+      "img": "math/6c4e48f2c5.png",
+      "w": 280,
+      "h": 100
+     },
+     {
+      "text": "(b) $5a^{5}$",
+      "final": true,
+      "img": "math/6aa7028b71.png",
+      "w": 248,
+      "h": 98
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "More than one law",
+    "ws": "Q13–16, 21–24",
+    "q": [
+     "Simplify fully",
+     "(a) $\\dfrac{(x^{3})^{4} \\times x^{2}}{x^{5}}$",
+     "(b) $(2y^{3})^{4}$"
+    ],
+    "a": [
+     "(a) $\\dfrac{x^{12} \\times x^{2}}{x^{5}} = \\dfrac{x^{14}}{x^{5}}$",
+     "!$x^{9}$",
+     "(b) $2^{4} \\times y^{12}$",
+     "!$16y^{12}$"
+    ],
+    "note": "Work top to bottom, one law at a time. In (2y³)⁴ the 2 is raised to the power 4 as well.",
+    "ql": [
+     {
+      "text": "Simplify fully"
+     },
+     {
+      "text": "(a) $\\dfrac{(x^{3})^{4} \\times x^{2}}{x^{5}}$",
+      "img": "math/5156e7e6ca.png",
+      "w": 425,
+      "h": 192
+     },
+     {
+      "text": "(b) $(2y^{3})^{4}$",
+      "img": "math/4466e5209b.png",
+      "w": 323,
+      "h": 98
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) $\\dfrac{x^{12} \\times x^{2}}{x^{5}} = \\dfrac{x^{14}}{x^{5}}$",
+      "final": false,
+      "img": "math/2138e4361a.png",
+      "w": 550,
+      "h": 192
+     },
+     {
+      "text": "$x^{9}$",
+      "final": true,
+      "img": "math/d79de1b274.png",
+      "w": 83,
+      "h": 98
+     },
+     {
+      "text": "(b) $2^{4} \\times y^{12}$",
+      "final": false,
+      "img": "math/677a762d00.png",
+      "w": 370,
+      "h": 98
+     },
+     {
+      "text": "$16y^{12}$",
+      "final": true,
+      "img": "math/91ef7e9c41.png",
+      "w": 199,
+      "h": 98
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Change to the same base",
+    "ws": "Q25–31",
+    "q": [
+     "Write $4^{3} \\times 8^{2}$ as a power of 2."
+    ],
+    "a": [
+     "$4 = 2^{2}$ and $8 = 2^{3}$",
+     "$(2^{2})^{3} \\times (2^{3})^{2} = 2^{6} \\times 2^{6}$",
+     "!$2^{12}$"
+    ],
+    "note": "Rewrite every number as a power of the base you're asked for before using the laws.",
+    "ql": [
+     {
+      "text": "Write $4^{3} \\times 8^{2}$ as a power of 2.",
+      "img": "math/582de99c0b.png",
+      "w": 997,
+      "h": 98
+     }
+    ],
+    "al": [
+     {
+      "text": "$4 = 2^{2}$ and $8 = 2^{3}$",
+      "final": false,
+      "img": "math/efc487c289.png",
+      "w": 547,
+      "h": 98
+     },
+     {
+      "text": "$(2^{2})^{3} \\times (2^{3})^{2} = 2^{6} \\times 2^{6}$",
+      "final": false,
+      "img": "math/0af2510dd9.png",
+      "w": 680,
+      "h": 100
+     },
+     {
+      "text": "$2^{12}$",
+      "final": true,
+      "img": "math/4d354ce86e.png",
+      "w": 117,
+      "h": 98
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Index equations",
+    "ws": "Q32–35",
+    "q": [
+     "$3^{x} \\times 9^{x + 1} = 3^{11}$",
+     "Work out the value of x."
+    ],
+    "a": [
+     "$9^{x + 1} = 3^{2x + 2}$",
+     "$3^{x + 2x + 2} = 3^{11}$",
+     "3x + 2 = 11",
+     "!x = 3"
+    ],
+    "note": "Same base on both sides, so the powers must be equal. That gives an ordinary equation.",
+    "ql": [
+     {
+      "text": "$3^{x} \\times 9^{x + 1} = 3^{11}$",
+      "img": "math/8ba0a51323.png",
+      "w": 470,
+      "h": 98
+     },
+     {
+      "text": "Work out the value of x."
+     }
+    ],
+    "al": [
+     {
+      "text": "$9^{x + 1} = 3^{2x + 2}$",
+      "final": false,
+      "img": "math/6dc4e139db.png",
+      "w": 404,
+      "h": 98
+     },
+     {
+      "text": "$3^{x + 2x + 2} = 3^{11}$",
+      "final": false,
+      "img": "math/42d3fcfc10.png",
+      "w": 434,
+      "h": 98
+     },
+     {
+      "text": "3x + 2 = 11",
+      "final": false
+     },
+     {
+      "text": "x = 3",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 28,
+  "sittings": 15,
+  "p1": true
+ },
+ "11": {
+  "name": "Fraction arithmetic",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Adding and subtracting fractions",
+    "ws": "Q1–5",
+    "q": [
+     "Work out, giving each answer in its simplest form.",
+     "(a) $\\dfrac{2}{3} + \\dfrac{1}{5}$",
+     "(b) $\\dfrac{5}{6} - \\dfrac{3}{8}$"
+    ],
+    "a": [
+     "!(a) $\\dfrac{10}{15} + \\dfrac{3}{15} = \\dfrac{13}{15}$",
+     "!(b) $\\dfrac{20}{24} - \\dfrac{9}{24} = \\dfrac{11}{24}$"
+    ],
+    "note": "Use a common denominator (the lowest common multiple). Only add or subtract the numerators.",
+    "ql": [
+     {
+      "text": "Work out, giving each answer in its simplest form."
+     },
+     {
+      "text": "(a) $\\dfrac{2}{3} + \\dfrac{1}{5}$",
+      "img": "math/be4a81fa15.png",
+      "w": 295,
+      "h": 175
+     },
+     {
+      "text": "(b) $\\dfrac{5}{6} - \\dfrac{3}{8}$",
+      "img": "math/d5249bc6ce.png",
+      "w": 299,
+      "h": 175
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) $\\dfrac{10}{15} + \\dfrac{3}{15} = \\dfrac{13}{15}$",
+      "final": true,
+      "img": "math/62dd934842.png",
+      "w": 545,
+      "h": 175
+     },
+     {
+      "text": "(b) $\\dfrac{20}{24} - \\dfrac{9}{24} = \\dfrac{11}{24}$",
+      "final": true,
+      "img": "math/213887291c.png",
+      "w": 548,
+      "h": 174
+     }
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Multiplying and dividing fractions",
+    "ws": "Q6–10",
+    "q": [
+     "Work out, giving each answer in its simplest form.",
+     "(a) $\\dfrac{4}{9} \\times \\dfrac{3}{8}$",
+     "(b) $\\dfrac{3}{5} \\div \\dfrac{9}{10}$"
+    ],
+    "a": [
+     "!(a) $\\dfrac{12}{72} = \\dfrac{1}{6}$",
+     "!(b) $\\dfrac{3}{5} \\times \\dfrac{10}{9} = \\dfrac{30}{45} = \\dfrac{2}{3}$"
+    ],
+    "note": "Multiply: tops times tops, bottoms times bottoms. Divide: keep, change, flip. Cancel first to keep numbers small.",
+    "ql": [
+     {
+      "text": "Work out, giving each answer in its simplest form."
+     },
+     {
+      "text": "(a) $\\dfrac{4}{9} \\times \\dfrac{3}{8}$",
+      "img": "math/037e2eee13.png",
+      "w": 295,
+      "h": 175
+     },
+     {
+      "text": "(b) $\\dfrac{3}{5} \\div \\dfrac{9}{10}$",
+      "img": "math/ff1cc7fa9d.png",
+      "w": 341,
+      "h": 175
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) $\\dfrac{12}{72} = \\dfrac{1}{6}$",
+      "final": true,
+      "img": "math/7b8c17f2a4.png",
+      "w": 340,
+      "h": 175
+     },
+     {
+      "text": "(b) $\\dfrac{3}{5} \\times \\dfrac{10}{9} = \\dfrac{30}{45} = \\dfrac{2}{3}$",
+      "final": true,
+      "img": "math/03cbe364ad.png",
+      "w": 627,
+      "h": 175
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Adding and subtracting mixed numbers",
+    "ws": "Q15–16, 19, 25",
+    "q": [
+     "Work out",
+     "(a) $2\\dfrac{3}{4} + 1\\dfrac{2}{3}$",
+     "(b) $3\\dfrac{1}{5} - 1\\dfrac{1}{2}$"
+    ],
+    "a": [
+     "(a) $\\dfrac{33}{12} + \\dfrac{20}{12}$",
+     "!$= \\dfrac{53}{12} = 4\\dfrac{5}{12}$",
+     "(b) $\\dfrac{32}{10} - \\dfrac{15}{10}$",
+     "!$= \\dfrac{17}{10} = 1\\dfrac{7}{10}$"
+    ],
+    "note": "Changing to improper fractions always works, even when the second fraction part is bigger.",
+    "ql": [
+     {
+      "text": "Work out"
+     },
+     {
+      "text": "(a) $2\\dfrac{3}{4} + 1\\dfrac{2}{3}$",
+      "img": "math/d2d4c58bb6.png",
+      "w": 379,
+      "h": 175
+     },
+     {
+      "text": "(b) $3\\dfrac{1}{5} - 1\\dfrac{1}{2}$",
+      "img": "math/2eb263912f.png",
+      "w": 383,
+      "h": 175
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) $\\dfrac{33}{12} + \\dfrac{20}{12}$",
+      "final": false,
+      "img": "math/f660de706b.png",
+      "w": 379,
+      "h": 174
+     },
+     {
+      "text": "$= \\dfrac{53}{12} = 4\\dfrac{5}{12}$",
+      "final": true,
+      "img": "math/6156885243.png",
+      "w": 380,
+      "h": 174
+     },
+     {
+      "text": "(b) $\\dfrac{32}{10} - \\dfrac{15}{10}$",
+      "final": false,
+      "img": "math/4c69929e10.png",
+      "w": 383,
+      "h": 175
+     },
+     {
+      "text": "$= \\dfrac{17}{10} = 1\\dfrac{7}{10}$",
+      "final": true,
+      "img": "math/cb5b44e261.png",
+      "w": 380,
+      "h": 175
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Multiplying and dividing mixed numbers",
+    "ws": "Q17–18, 20–21",
+    "q": [
+     "Work out",
+     "(a) $2\\dfrac{1}{2} \\times 1\\dfrac{3}{5}$",
+     "(b) $2\\dfrac{2}{3} \\div 1\\dfrac{1}{9}$"
+    ],
+    "a": [
+     "!(a) $\\dfrac{5}{2} \\times \\dfrac{8}{5} = 4$",
+     "(b) $\\dfrac{8}{3} \\times \\dfrac{9}{10} = \\dfrac{72}{30}$",
+     "!$= 2\\dfrac{2}{5}$"
+    ],
+    "note": "Always convert mixed numbers to improper fractions before × or ÷. Never multiply the whole numbers separately.",
+    "ql": [
+     {
+      "text": "Work out"
+     },
+     {
+      "text": "(a) $2\\dfrac{1}{2} \\times 1\\dfrac{3}{5}$",
+      "img": "math/78dbe5cb5e.png",
+      "w": 379,
+      "h": 175
+     },
+     {
+      "text": "(b) $2\\dfrac{2}{3} \\div 1\\dfrac{1}{9}$",
+      "img": "math/99e2cdfdb3.png",
+      "w": 383,
+      "h": 175
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) $\\dfrac{5}{2} \\times \\dfrac{8}{5} = 4$",
+      "final": true,
+      "img": "math/e76d45cb89.png",
+      "w": 408,
+      "h": 178
+     },
+     {
+      "text": "(b) $\\dfrac{8}{3} \\times \\dfrac{9}{10} = \\dfrac{72}{30}$",
+      "final": false,
+      "img": "math/c61ddde245.png",
+      "w": 504,
+      "h": 178
+     },
+     {
+      "text": "$= 2\\dfrac{2}{5}$",
+      "final": true,
+      "img": "math/1366bc7332.png",
+      "w": 175,
+      "h": 175
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Fraction of what is left",
+    "ws": "Q32, 39",
+    "q": [
+     "Ella spends $\\dfrac{1}{4}$ of her money on clothes.",
+     "She spends $\\dfrac{2}{3}$ of what is left on food.",
+     "What fraction of her money does she have left?"
+    ],
+    "a": [
+     "After clothes: $\\dfrac{3}{4}$ left",
+     "Food: $\\dfrac{2}{3} \\times \\dfrac{3}{4} = \\dfrac{1}{2}$",
+     "!Left: $\\dfrac{3}{4} - \\dfrac{1}{2} = \\dfrac{1}{4}$"
+    ],
+    "note": "'Of what is left' means multiply by the remaining fraction, not the whole.",
+    "ql": [
+     {
+      "text": "Ella spends $\\dfrac{1}{4}$ of her money on clothes.",
+      "img": "math/8b2eed9224.png",
+      "w": 1324,
+      "h": 174
+     },
+     {
+      "text": "She spends $\\dfrac{2}{3}$ of what is left on food.",
+      "img": "math/30300c71a3.png",
+      "w": 1249,
+      "h": 175
+     },
+     {
+      "text": "What fraction of her money does she have left?"
+     }
+    ],
+    "al": [
+     {
+      "text": "After clothes: $\\dfrac{3}{4}$ left",
+      "final": false,
+      "img": "math/6d2f983884.png",
+      "w": 674,
+      "h": 174
+     },
+     {
+      "text": "Food: $\\dfrac{2}{3} \\times \\dfrac{3}{4} = \\dfrac{1}{2}$",
+      "final": false,
+      "img": "math/6405b192d7.png",
+      "w": 517,
+      "h": 175
+     },
+     {
+      "text": "Left: $\\dfrac{3}{4} - \\dfrac{1}{2} = \\dfrac{1}{4}$",
+      "final": true,
+      "img": "math/a41ff19c01.png",
+      "w": 480,
+      "h": 174
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Working back to the whole",
+    "ws": "Q33, 36, 41",
+    "q": [
+     "$\\dfrac{1}{3}$ of a class walk to school and $\\dfrac{2}{5}$ come by bus.",
+     "The other 8 students cycle.",
+     "How many students are in the class?"
+    ],
+    "a": [
+     "$1 - \\dfrac{1}{3} - \\dfrac{2}{5} = \\dfrac{4}{15}$",
+     "$\\dfrac{4}{15}$ of the class = 8",
+     "$8 \\div 4 \\times 15$",
+     "!30 students"
+    ],
+    "note": "Find the fraction that the known amount represents, then scale up: 4 parts = 8, so 15 parts = 30.",
+    "ql": [
+     {
+      "text": "$\\dfrac{1}{3}$ of a class walk to school and $\\dfrac{2}{5}$ come by bus.",
+      "img": "math/b9bcf07db3.png",
+      "w": 1578,
+      "h": 175
+     },
+     {
+      "text": "The other 8 students cycle."
+     },
+     {
+      "text": "How many students are in the class?"
+     }
+    ],
+    "al": [
+     {
+      "text": "$1 - \\dfrac{1}{3} - \\dfrac{2}{5} = \\dfrac{4}{15}$",
+      "final": false,
+      "img": "math/6b37563cb1.png",
+      "w": 459,
+      "h": 175
+     },
+     {
+      "text": "$\\dfrac{4}{15}$ of the class = 8",
+      "final": false,
+      "img": "math/55d2f4b476.png",
+      "w": 627,
+      "h": 175
+     },
+     {
+      "text": "$8 \\div 4 \\times 15$",
+      "final": false,
+      "img": "math/724e02dcaa.png",
+      "w": 317,
+      "h": 95
+     },
+     {
+      "text": "30 students",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 28,
+  "sittings": 15,
+  "p1": true
+ },
+ "12": {
+  "name": "Sharing in a ratio",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Sharing an amount",
+    "ws": "Q1–7",
+    "q": [
+     "(a) Share £84 in the ratio 3 : 4",
+     "(b) Share £180 in the ratio 2 : 3 : 4"
+    ],
+    "a": [
+     "(a) 7 parts: 84 ÷ 7 = 12",
+     "!£36 and £48",
+     "(b) 9 parts: 180 ÷ 9 = 20",
+     "!£40, £60 and £80"
+    ],
+    "note": "Add the parts, find one part, then multiply. Check the shares add up to the total.",
+    "ql": [
+     {
+      "text": "(a) Share £84 in the ratio 3 : 4"
+     },
+     {
+      "text": "(b) Share £180 in the ratio 2 : 3 : 4"
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) 7 parts: 84 ÷ 7 = 12",
+      "final": false
+     },
+     {
+      "text": "£36 and £48",
+      "final": true
+     },
+     {
+      "text": "(b) 9 parts: 180 ÷ 9 = 20",
+      "final": false
+     },
+     {
+      "text": "£40, £60 and £80",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Simplifying ratios",
+    "ws": "Q8–12",
+    "q": [
+     "(a) Simplify 36 : 60",
+     "(b) Write 40 minutes : 2 hours in its simplest form.",
+     "(c) Write 4 : 14 in the form 1 : n"
+    ],
+    "a": [
+     "!(a) 3 : 5  (÷ 12)",
+     "(b) 40 : 120",
+     "!1 : 3",
+     "!(c) 1 : 3.5  (÷ 4)"
+    ],
+    "note": "Same units first. For 1 : n, divide both parts by the first number: n can be a decimal.",
+    "ql": [
+     {
+      "text": "(a) Simplify 36 : 60"
+     },
+     {
+      "text": "(b) Write 40 minutes : 2 hours in its simplest form."
+     },
+     {
+      "text": "(c) Write 4 : 14 in the form 1 : n"
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) 3 : 5  (÷ 12)",
+      "final": true
+     },
+     {
+      "text": "(b) 40 : 120",
+      "final": false
+     },
+     {
+      "text": "1 : 3",
+      "final": true
+     },
+     {
+      "text": "(c) 1 : 3.5  (÷ 4)",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "When you know one share",
+    "ws": "Q13–14, 20, 24",
+    "q": [
+     "Apples : oranges = 5 : 3",
+     "There are 40 apples in a box.",
+     "How many pieces of fruit are in the box altogether?"
+    ],
+    "a": [
+     "5 parts = 40, so 1 part = 8",
+     "8 parts in total",
+     "!8 × 8 = 64 pieces of fruit"
+    ],
+    "note": "The 40 is the apples' share, not the total. Use it to find one part.",
+    "ql": [
+     {
+      "text": "Apples : oranges = 5 : 3"
+     },
+     {
+      "text": "There are 40 apples in a box."
+     },
+     {
+      "text": "How many pieces of fruit are in the box altogether?"
+     }
+    ],
+    "al": [
+     {
+      "text": "5 parts = 40, so 1 part = 8",
+      "final": false
+     },
+     {
+      "text": "8 parts in total",
+      "final": false
+     },
+     {
+      "text": "8 × 8 = 64 pieces of fruit",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "When you know the difference",
+    "ws": "Q15–17, 23",
+    "q": [
+     "Some money is shared between A, B and C in the ratio 2 : 3 : 7",
+     "C gets £45 more than A.",
+     "How much does B get?"
+    ],
+    "a": [
+     "Difference: 7 − 2 = 5 parts",
+     "5 parts = £45, so 1 part = £9",
+     "!B = 3 × 9 = £27"
+    ],
+    "note": "The difference between shares is a number of parts too.",
+    "ql": [
+     {
+      "text": "Some money is shared between A, B and C in the ratio 2 : 3 : 7"
+     },
+     {
+      "text": "C gets £45 more than A."
+     },
+     {
+      "text": "How much does B get?"
+     }
+    ],
+    "al": [
+     {
+      "text": "Difference: 7 − 2 = 5 parts",
+      "final": false
+     },
+     {
+      "text": "5 parts = £45, so 1 part = £9",
+      "final": false
+     },
+     {
+      "text": "B = 3 × 9 = £27",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Ratio, fractions and percentages",
+    "ws": "Q27–28",
+    "q": [
+     "Ann gets $\\dfrac{1}{4}$ of a prize. Ben and Cat share the rest in the ratio 2 : 1.",
+     "Ben spends 20% of his share.",
+     "What fraction of the whole prize does Ben have left?"
+    ],
+    "a": [
+     "Rest = $\\dfrac{3}{4}$; Ben gets $\\dfrac{2}{3} \\times \\dfrac{3}{4} = \\dfrac{1}{2}$",
+     "He keeps 80%: $0.8 \\times \\dfrac{1}{2}$",
+     "!$= \\dfrac{2}{5}$ of the prize"
+    ],
+    "note": "Work in fractions of the whole prize throughout. A ratio of 2 : 1 means 2 out of 3 parts.",
+    "ql": [
+     {
+      "text": "Ann gets $\\dfrac{1}{4}$ of a prize. Ben and Cat share the rest in the ratio 2 : 1.",
+      "img": "math/4bca72bfc6.png",
+      "w": 2224,
+      "h": 174
+     },
+     {
+      "text": "Ben spends 20% of his share."
+     },
+     {
+      "text": "What fraction of the whole prize does Ben have left?"
+     }
+    ],
+    "al": [
+     {
+      "text": "Rest = $\\dfrac{3}{4}$; Ben gets $\\dfrac{2}{3} \\times \\dfrac{3}{4} = \\dfrac{1}{2}$",
+      "final": false,
+      "img": "math/ab859827dc.png",
+      "w": 936,
+      "h": 175
+     },
+     {
+      "text": "He keeps 80%: $0.8 \\times \\dfrac{1}{2}$",
+      "final": false,
+      "img": "math/2d1f1a8a6f.png",
+      "w": 752,
+      "h": 174
+     },
+     {
+      "text": "$= \\dfrac{2}{5}$ of the prize",
+      "final": true,
+      "img": "math/fcd7f0dc41.png",
+      "w": 546,
+      "h": 175
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Ratios that change over time",
+    "ws": "Q25–26, 29, 35",
+    "q": [
+     "The ages of a father and his son are in the ratio 8 : 3",
+     "In 12 years' time, the ratio will be 2 : 1",
+     "How old are they now?"
+    ],
+    "a": [
+     "Now: 8k and 3k",
+     "8k + 12 = 2(3k + 12)",
+     "8k + 12 = 6k + 24, so k = 6",
+     "!Father 48, son 18"
+    ],
+    "note": "Both ages go up by 12. Check: 60 : 30 = 2 : 1.",
+    "ql": [
+     {
+      "text": "The ages of a father and his son are in the ratio 8 : 3"
+     },
+     {
+      "text": "In 12 years' time, the ratio will be 2 : 1"
+     },
+     {
+      "text": "How old are they now?"
+     }
+    ],
+    "al": [
+     {
+      "text": "Now: 8k and 3k",
+      "final": false
+     },
+     {
+      "text": "8k + 12 = 2(3k + 12)",
+      "final": false
+     },
+     {
+      "text": "8k + 12 = 6k + 24, so k = 6",
+      "final": false
+     },
+     {
+      "text": "Father 48, son 18",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 27,
+  "sittings": 15,
+  "p1": false
+ },
+ "13": {
+  "name": "Recognising graph shapes",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Match the equation to the graph",
+    "ws": "Q1–8",
+    "fig": "h13_match",
+    "q": [
+     "Match each equation to its graph.",
+     "y = x² − 4",
+     "y = 3 − 2x",
+     "$y = \\dfrac{1}{x}$",
+     "$y = \\dfrac{1}{3}x^{3}$"
+    ],
+    "a": [
+     "!y = x² − 4: C (quadratic)",
+     "!y = 3 − 2x: A (straight line)",
+     "!$y = \\dfrac{1}{x}$: B (reciprocal)",
+     "!$y = \\dfrac{1}{3}x^{3}$: D (cubic)"
+    ],
+    "note": "Highest power tells you the family: x (line), x² (U or ∩), x³ (S-shape), 1/x (two separate curves).",
+    "ql": [
+     {
+      "text": "Match each equation to its graph."
+     },
+     {
+      "text": "y = x² − 4"
+     },
+     {
+      "text": "y = 3 − 2x"
+     },
+     {
+      "text": "$y = \\dfrac{1}{x}$",
+      "img": "math/4ad3bec07a.png",
+      "w": 170,
+      "h": 174
+     },
+     {
+      "text": "$y = \\dfrac{1}{3}x^{3}$",
+      "img": "math/dc51ad28b8.png",
+      "w": 241,
+      "h": 175
+     }
+    ],
+    "al": [
+     {
+      "text": "y = x² − 4: C (quadratic)",
+      "final": true
+     },
+     {
+      "text": "y = 3 − 2x: A (straight line)",
+      "final": true
+     },
+     {
+      "text": "$y = \\dfrac{1}{x}$: B (reciprocal)",
+      "final": true,
+      "img": "math/d4f374c5e9.png",
+      "w": 672,
+      "h": 174
+     },
+     {
+      "text": "$y = \\dfrac{1}{3}x^{3}$: D (cubic)",
+      "final": true,
+      "img": "math/a1f225049c.png",
+      "w": 586,
+      "h": 175
+     }
+    ],
+    "figwh": [
+     826,
+     737
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Name the type of graph",
+    "ws": "Q9–11",
+    "q": [
+     "What type of graph does each equation give?",
+     "(a) y = 4 − x²",
+     "(b) y = 2x³ + 1",
+     "$\\mathrm{(c)}\\ y = \\dfrac{6}{x}$",
+     "(d) y = 5x − 2"
+    ],
+    "a": [
+     "!(a) Quadratic: ∩-shaped (−x²)",
+     "!(b) Cubic",
+     "!(c) Reciprocal",
+     "!(d) Straight line"
+    ],
+    "note": "A negative x² term turns the U upside down.",
+    "ql": [
+     {
+      "text": "What type of graph does each equation give?"
+     },
+     {
+      "text": "(a) y = 4 − x²"
+     },
+     {
+      "text": "(b) y = 2x³ + 1"
+     },
+     {
+      "text": "$\\mathrm{(c)}\\ y = \\dfrac{6}{x}$",
+      "img": "math/25a50b84c6.png",
+      "w": 278,
+      "h": 176
+     },
+     {
+      "text": "(d) y = 5x − 2"
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) Quadratic: ∩-shaped (−x²)",
+      "final": true
+     },
+     {
+      "text": "(b) Cubic",
+      "final": true
+     },
+     {
+      "text": "(c) Reciprocal",
+      "final": true
+     },
+     {
+      "text": "(d) Straight line",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Where a quadratic crosses the axes",
+    "ws": "Q13–15, 22",
+    "q": [
+     "y = (x − 3)(x + 2)",
+     "(a) Where does the graph cross the x-axis?",
+     "(b) Where does it cross the y-axis?"
+    ],
+    "a": [
+     "(a) y = 0 when x − 3 = 0 or x + 2 = 0",
+     "!(3, 0) and (−2, 0)",
+     "(b) x = 0: y = (−3)(2)",
+     "!(0, −6)"
+    ],
+    "note": "x-axis: set y = 0, so each bracket = 0 (watch the signs). y-axis: set x = 0.",
+    "ql": [
+     {
+      "text": "y = (x − 3)(x + 2)"
+     },
+     {
+      "text": "(a) Where does the graph cross the x-axis?"
+     },
+     {
+      "text": "(b) Where does it cross the y-axis?"
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) y = 0 when x − 3 = 0 or x + 2 = 0",
+      "final": false
+     },
+     {
+      "text": "(3, 0) and (−2, 0)",
+      "final": true
+     },
+     {
+      "text": "(b) x = 0: y = (−3)(2)",
+      "final": false
+     },
+     {
+      "text": "(0, −6)",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Roots of a cubic",
+    "ws": "Q17, 28",
+    "q": [
+     "Where does y = x³ − 9x cross the x-axis?"
+    ],
+    "a": [
+     "x³ − 9x = x(x² − 9)",
+     "= x(x − 3)(x + 3)",
+     "!x = 0, 3 and −3"
+    ],
+    "note": "Take out the common factor x first, then the difference of two squares.",
+    "ql": [
+     {
+      "text": "Where does y = x³ − 9x cross the x-axis?"
+     }
+    ],
+    "al": [
+     {
+      "text": "x³ − 9x = x(x² − 9)",
+      "final": false
+     },
+     {
+      "text": "= x(x − 3)(x + 3)",
+      "final": false
+     },
+     {
+      "text": "x = 0, 3 and −3",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Exponential graphs",
+    "ws": "Q25–26, 30",
+    "q": [
+     "The graph of $y = ab^{x}$ passes through (0, 5) and (2, 45).",
+     "Work out the values of a and b."
+    ],
+    "a": [
+     "x = 0: $5 = a \\times b^{0} = a$",
+     "x = 2: $45 = 5 \\times b^{2}$",
+     "$b^{2} = 9$",
+     "!a = 5 and b = 3"
+    ],
+    "note": "Any number to the power 0 is 1, so the point (0, a) gives a straight away. b is positive for exponential growth.",
+    "ql": [
+     {
+      "text": "The graph of $y = ab^{x}$ passes through (0, 5) and (2, 45).",
+      "img": "math/68c4e50601.png",
+      "w": 1812,
+      "h": 95
+     },
+     {
+      "text": "Work out the values of a and b."
+     }
+    ],
+    "al": [
+     {
+      "text": "x = 0: $5 = a \\times b^{0} = a$",
+      "final": false,
+      "img": "math/37b3b686dd.png",
+      "w": 623,
+      "h": 98
+     },
+     {
+      "text": "x = 2: $45 = 5 \\times b^{2}$",
+      "final": false,
+      "img": "math/c37c7f9928.png",
+      "w": 554,
+      "h": 98
+     },
+     {
+      "text": "$b^{2} = 9$",
+      "final": false,
+      "img": "math/96ab4dbc66.png",
+      "w": 203,
+      "h": 98
+     },
+     {
+      "text": "a = 5 and b = 3",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Equation from roots and intercept",
+    "ws": "Q21, 29, 34",
+    "q": [
+     "A quadratic graph crosses the x-axis at −1 and 4.",
+     "It crosses the y-axis at −8.",
+     "Find its equation in the form y = ax² + bx + c."
+    ],
+    "a": [
+     "y = k(x + 1)(x − 4)",
+     "x = 0: −8 = k × 1 × (−4), so k = 2",
+     "y = 2(x² − 3x − 4)",
+     "!y = 2x² − 6x − 8"
+    ],
+    "note": "Roots give the brackets (signs swap). The y-intercept gives the multiplier k.",
+    "ql": [
+     {
+      "text": "A quadratic graph crosses the x-axis at −1 and 4."
+     },
+     {
+      "text": "It crosses the y-axis at −8."
+     },
+     {
+      "text": "Find its equation in the form y = ax² + bx + c."
+     }
+    ],
+    "al": [
+     {
+      "text": "y = k(x + 1)(x − 4)",
+      "final": false
+     },
+     {
+      "text": "x = 0: −8 = k × 1 × (−4), so k = 2",
+      "final": false
+     },
+     {
+      "text": "y = 2(x² − 3x − 4)",
+      "final": false
+     },
+     {
+      "text": "y = 2x² − 6x − 8",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 27,
+  "sittings": 15,
+  "p1": false
+ },
+ "14": {
+  "name": "Bounds & error intervals",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Error intervals from rounding",
+    "ws": "Q1–7, 10–12",
+    "q": [
+     "Write down the error interval for each value.",
+     "(a) x = 6.3, rounded to 1 decimal place",
+     "(b) y = 450, rounded to the nearest 10"
+    ],
+    "a": [
+     "!(a) 6.25 ≤ x < 6.35",
+     "!(b) 445 ≤ y < 455",
+     "Half a unit either side"
+    ],
+    "note": "Lower bound ≤ x < upper bound: the upper bound itself would round up, so it gets <.",
+    "ql": [
+     {
+      "text": "Write down the error interval for each value."
+     },
+     {
+      "text": "(a) x = 6.3, rounded to 1 decimal place"
+     },
+     {
+      "text": "(b) y = 450, rounded to the nearest 10"
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) 6.25 ≤ x < 6.35",
+      "final": true
+     },
+     {
+      "text": "(b) 445 ≤ y < 455",
+      "final": true
+     },
+     {
+      "text": "Half a unit either side",
+      "final": false
+     }
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Significant figures and truncation",
+    "ws": "Q5, 8–9, 12",
+    "q": [
+     "Write down the error interval for each value.",
+     "(a) x = 3000, rounded to 1 significant figure",
+     "(b) x = 5.7, truncated to 1 decimal place"
+    ],
+    "a": [
+     "(a) The unit is 1000, so ± 500",
+     "!2500 ≤ x < 3500",
+     "(b) Truncated: chopped, not rounded",
+     "!5.7 ≤ x < 5.8"
+    ],
+    "note": "Truncation only ever chops digits off, so the value could be anything up to the next step.",
+    "ql": [
+     {
+      "text": "Write down the error interval for each value."
+     },
+     {
+      "text": "(a) x = 3000, rounded to 1 significant figure"
+     },
+     {
+      "text": "(b) x = 5.7, truncated to 1 decimal place"
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) The unit is 1000, so ± 500",
+      "final": false
+     },
+     {
+      "text": "2500 ≤ x < 3500",
+      "final": true
+     },
+     {
+      "text": "(b) Truncated: chopped, not rounded",
+      "final": false
+     },
+     {
+      "text": "5.7 ≤ x < 5.8",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Bounds of a calculation",
+    "ws": "Q13–16, 20",
+    "q": [
+     "A rectangle is 9 cm by 6 cm, both measured to the nearest cm.",
+     "(a) Work out the upper bound of its area.",
+     "(b) Work out the lower bound of its perimeter."
+    ],
+    "a": [
+     "Bounds: 8.5 to 9.5, and 5.5 to 6.5",
+     "!(a) 9.5 × 6.5 = 61.75 cm²",
+     "!(b) 2 × (8.5 + 5.5) = 28 cm"
+    ],
+    "note": "To make an answer as big as possible when adding or multiplying, use the upper bounds.",
+    "ql": [
+     {
+      "text": "A rectangle is 9 cm by 6 cm, both measured to the nearest cm."
+     },
+     {
+      "text": "(a) Work out the upper bound of its area."
+     },
+     {
+      "text": "(b) Work out the lower bound of its perimeter."
+     }
+    ],
+    "al": [
+     {
+      "text": "Bounds: 8.5 to 9.5, and 5.5 to 6.5",
+      "final": false
+     },
+     {
+      "text": "(a) 9.5 × 6.5 = 61.75 cm²",
+      "final": true
+     },
+     {
+      "text": "(b) 2 × (8.5 + 5.5) = 28 cm",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Bounds with division",
+    "ws": "Q17–19, 21",
+    "q": [
+     "A runner covers 200 m, to the nearest metre, in 24.6 seconds, to 1 d.p.",
+     "Work out the upper bound of her average speed."
+    ],
+    "a": [
+     "Distance: upper bound 200.5 m",
+     "Time: lower bound 24.55 s",
+     "200.5 ÷ 24.55 = 8.167…",
+     "!8.17 m/s (3 s.f.)"
+    ],
+    "note": "To make a division as big as possible: biggest top ÷ smallest bottom.",
+    "ql": [
+     {
+      "text": "A runner covers 200 m, to the nearest metre, in 24.6 seconds, to 1 d.p."
+     },
+     {
+      "text": "Work out the upper bound of her average speed."
+     }
+    ],
+    "al": [
+     {
+      "text": "Distance: upper bound 200.5 m",
+      "final": false
+     },
+     {
+      "text": "Time: lower bound 24.55 s",
+      "final": false
+     },
+     {
+      "text": "200.5 ÷ 24.55 = 8.167…",
+      "final": false
+     },
+     {
+      "text": "8.17 m/s (3 s.f.)",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Bounds in context",
+    "ws": "Q25, 34",
+    "q": [
+     "A lift can carry 500 kg, to the nearest 10 kg.",
+     "Boxes weigh 32 kg each, to the nearest kg.",
+     "What is the greatest number of boxes the lift can definitely carry?"
+    ],
+    "a": [
+     "Worst case: lift limit 495 kg",
+     "Worst case: box 32.5 kg",
+     "495 ÷ 32.5 = 15.2…",
+     "!15 boxes"
+    ],
+    "note": "'Definitely' means plan for the worst case: the lowest limit and the heaviest boxes. Round down.",
+    "ql": [
+     {
+      "text": "A lift can carry 500 kg, to the nearest 10 kg."
+     },
+     {
+      "text": "Boxes weigh 32 kg each, to the nearest kg."
+     },
+     {
+      "text": "What is the greatest number of boxes the lift can definitely carry?"
+     }
+    ],
+    "al": [
+     {
+      "text": "Worst case: lift limit 495 kg",
+      "final": false
+     },
+     {
+      "text": "Worst case: box 32.5 kg",
+      "final": false
+     },
+     {
+      "text": "495 ÷ 32.5 = 15.2…",
+      "final": false
+     },
+     {
+      "text": "15 boxes",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "A suitable degree of accuracy",
+    "ws": "Q26",
+    "q": [
+     "a = 24.6 to 1 d.p. and b = 3.12 to 2 d.p.",
+     "Work out a ÷ b to a suitable degree of accuracy.",
+     "Give a reason for your answer."
+    ],
+    "a": [
+     "Upper: 24.65 ÷ 3.115 = 7.913…",
+     "Lower: 24.55 ÷ 3.125 = 7.856",
+     "Both round to 7.9 (2 s.f.)",
+     "!a ÷ b = 7.9"
+    ],
+    "note": "Find both bounds. The suitable accuracy is the most precise rounding where they agree.",
+    "ql": [
+     {
+      "text": "a = 24.6 to 1 d.p. and b = 3.12 to 2 d.p."
+     },
+     {
+      "text": "Work out a ÷ b to a suitable degree of accuracy."
+     },
+     {
+      "text": "Give a reason for your answer."
+     }
+    ],
+    "al": [
+     {
+      "text": "Upper: 24.65 ÷ 3.115 = 7.913…",
+      "final": false
+     },
+     {
+      "text": "Lower: 24.55 ÷ 3.125 = 7.856",
+      "final": false
+     },
+     {
+      "text": "Both round to 7.9 (2 s.f.)",
+      "final": false
+     },
+     {
+      "text": "a ÷ b = 7.9",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 25,
+  "sittings": 15,
+  "p1": false
+ },
+ "15": {
+  "name": "Venn diagrams & set notation",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Reading a Venn diagram",
+    "ws": "Q1–9",
+    "fig": "h15_v1",
+    "q": [
+     "The Venn diagram shows 25 people.",
+     "(a) Find n(A ∪ B).",
+     "(b) Find P(A ∩ B).",
+     "(c) Find P(A′)."
+    ],
+    "a": [
+     "!(a) 9 + 5 + 7 = 21",
+     "!(b) $\\dfrac{5}{25} = \\dfrac{1}{5}$",
+     "!(c) $\\dfrac{7 + 4}{25} = \\dfrac{11}{25}$"
+    ],
+    "note": "∪ union: in A or B or both. ∩ intersection: in both. A′: not in A, including outside both circles.",
+    "ql": [
+     {
+      "text": "The Venn diagram shows 25 people."
+     },
+     {
+      "text": "(a) Find n(A ∪ B)."
+     },
+     {
+      "text": "(b) Find P(A ∩ B)."
+     },
+     {
+      "text": "(c) Find P(A′)."
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) 9 + 5 + 7 = 21",
+      "final": true
+     },
+     {
+      "text": "(b) $\\dfrac{5}{25} = \\dfrac{1}{5}$",
+      "final": true,
+      "img": "math/5cfbf42a93.png",
+      "w": 343,
+      "h": 175
+     },
+     {
+      "text": "(c) $\\dfrac{7 + 4}{25} = \\dfrac{11}{25}$",
+      "final": true,
+      "img": "math/e4c10bd819.png",
+      "w": 444,
+      "h": 175
+     }
+    ],
+    "figwh": [
+     795,
+     541
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Listing sets",
+    "ws": "Q10–12",
+    "q": [
+     "ξ = {1, 2, 3, …, 12}",
+     "A = multiples of 3, B = factors of 12",
+     "List the members of (a) A ∩ B  (b) A ∪ B  (c) A′"
+    ],
+    "a": [
+     "!(a) {3, 6, 12}",
+     "!(b) {1, 2, 3, 4, 6, 9, 12}",
+     "!(c) {1, 2, 4, 5, 7, 8, 10, 11}"
+    ],
+    "note": "Write A and B out in full first. Each number appears once in a union.",
+    "ql": [
+     {
+      "text": "ξ = {1, 2, 3, …, 12}"
+     },
+     {
+      "text": "A = multiples of 3, B = factors of 12"
+     },
+     {
+      "text": "List the members of (a) A ∩ B  (b) A ∪ B  (c) A′"
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) {3, 6, 12}",
+      "final": true
+     },
+     {
+      "text": "(b) {1, 2, 3, 4, 6, 9, 12}",
+      "final": true
+     },
+     {
+      "text": "(c) {1, 2, 4, 5, 7, 8, 10, 11}",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Drawing a Venn diagram from information",
+    "ws": "Q19–20, 23–24",
+    "q": [
+     "There are 50 students. 28 study French, 19 study Spanish and 8 study both.",
+     "(a) Draw a Venn diagram.",
+     "(b) A student is chosen at random. Find P(neither)."
+    ],
+    "a": [
+     "(a) Both: 8; French only: 28 − 8 = 20",
+     "Spanish only: 19 − 8 = 11",
+     "Neither: 50 − 20 − 8 − 11 = 11",
+     "!(b) P(neither) = $\\dfrac{11}{50}$"
+    ],
+    "note": "Always fill the overlap first, then subtract it from each circle's total.",
+    "ql": [
+     {
+      "text": "There are 50 students. 28 study French, 19 study Spanish and 8 study both."
+     },
+     {
+      "text": "(a) Draw a Venn diagram."
+     },
+     {
+      "text": "(b) A student is chosen at random. Find P(neither)."
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) Both: 8; French only: 28 − 8 = 20",
+      "final": false
+     },
+     {
+      "text": "Spanish only: 19 − 8 = 11",
+      "final": false
+     },
+     {
+      "text": "Neither: 50 − 20 − 8 − 11 = 11",
+      "final": false
+     },
+     {
+      "text": "(b) P(neither) = $\\dfrac{11}{50}$",
+      "final": true,
+      "img": "math/8515e306f6.png",
+      "w": 651,
+      "h": 175
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Harder set notation",
+    "ws": "Q13–18",
+    "fig": "h15_v2",
+    "q": [
+     "The Venn diagram shows 30 people.",
+     "Find (a) P(A ∩ B′)  (b) P((A ∪ B)′)  (c) P(A′ ∪ B)"
+    ],
+    "a": [
+     "!(a) A only: $\\dfrac{12}{30} = \\dfrac{2}{5}$",
+     "!(b) Outside both: $\\dfrac{4}{30} = \\dfrac{2}{15}$",
+     "(c) Not A, or in B: 6 + 8 + 4",
+     "!$\\dfrac{18}{30} = \\dfrac{3}{5}$"
+    ],
+    "note": "Shade each part separately (A′, then B), then combine: ∩ is where both are shaded, ∪ is anything shaded.",
+    "ql": [
+     {
+      "text": "The Venn diagram shows 30 people."
+     },
+     {
+      "text": "Find (a) P(A ∩ B′)  (b) P((A ∪ B)′)  (c) P(A′ ∪ B)"
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) A only: $\\dfrac{12}{30} = \\dfrac{2}{5}$",
+      "final": true,
+      "img": "math/53d37b78e7.png",
+      "w": 600,
+      "h": 175
+     },
+     {
+      "text": "(b) Outside both: $\\dfrac{4}{30} = \\dfrac{2}{15}$",
+      "final": true,
+      "img": "math/95e105b49e.png",
+      "w": 880,
+      "h": 175
+     },
+     {
+      "text": "(c) Not A, or in B: 6 + 8 + 4",
+      "final": false
+     },
+     {
+      "text": "$\\dfrac{18}{30} = \\dfrac{3}{5}$",
+      "final": true,
+      "img": "math/cda59ba79b.png",
+      "w": 228,
+      "h": 178
+     }
+    ],
+    "figwh": [
+     795,
+     541
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Conditional probability",
+    "ws": "Q25–28, 30, 34",
+    "fig": "h15_v2",
+    "q": [
+     "The Venn diagram shows 30 people.",
+     "(a) A person in B is chosen at random. Find the probability they are also in A.",
+     "(b) A person in A is chosen at random. Find the probability they are also in B."
+    ],
+    "a": [
+     "!(a) $\\dfrac{6}{6 + 8} = \\dfrac{6}{14} = \\dfrac{3}{7}$",
+     "!(b) $\\dfrac{6}{12 + 6} = \\dfrac{6}{18} = \\dfrac{1}{3}$"
+    ],
+    "note": "'Given B' means the denominator is only the people in B. Same overlap, different denominators.",
+    "ql": [
+     {
+      "text": "The Venn diagram shows 30 people."
+     },
+     {
+      "text": "(a) A person in B is chosen at random. Find the probability they are also in A."
+     },
+     {
+      "text": "(b) A person in A is chosen at random. Find the probability they are also in B."
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) $\\dfrac{6}{6 + 8} = \\dfrac{6}{14} = \\dfrac{3}{7}$",
+      "final": true,
+      "img": "math/ef514ec6a5.png",
+      "w": 570,
+      "h": 177
+     },
+     {
+      "text": "(b) $\\dfrac{6}{12 + 6} = \\dfrac{6}{18} = \\dfrac{1}{3}$",
+      "final": true,
+      "img": "math/aa78b50f8b.png",
+      "w": 616,
+      "h": 177
+     }
+    ],
+    "figwh": [
+     795,
+     541
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Algebra in a Venn diagram",
+    "ws": "Q29, 33",
+    "fig": "h15_v3",
+    "q": [
+     "There are 60 members of ξ.",
+     "(a) Work out the value of x.",
+     "(b) Find P(B)."
+    ],
+    "a": [
+     "3x + x + 2x + 4 + 8 = 60",
+     "6x + 12 = 60",
+     "!(a) x = 8",
+     "B: 8 + 2 × 8 + 4 = 28",
+     "!(b) $\\dfrac{28}{60} = \\dfrac{7}{15}$"
+    ],
+    "note": "Everything in the diagram adds up to n(ξ). B includes the overlap.",
+    "ql": [
+     {
+      "text": "There are 60 members of ξ."
+     },
+     {
+      "text": "(a) Work out the value of x."
+     },
+     {
+      "text": "(b) Find P(B)."
+     }
+    ],
+    "al": [
+     {
+      "text": "3x + x + 2x + 4 + 8 = 60",
+      "final": false
+     },
+     {
+      "text": "6x + 12 = 60",
+      "final": false
+     },
+     {
+      "text": "(a) x = 8",
+      "final": true
+     },
+     {
+      "text": "B: 8 + 2 × 8 + 4 = 28",
+      "final": false
+     },
+     {
+      "text": "(b) $\\dfrac{28}{60} = \\dfrac{7}{15}$",
+      "final": true,
+      "img": "math/d2c180f04c.png",
+      "w": 386,
+      "h": 178
+     }
+    ],
+    "figwh": [
+     795,
+     541
+    ]
+   }
+  ],
+  "papers": 24,
+  "sittings": 15,
+  "p1": false
+ },
+ "16": {
+  "name": "Negative, zero & fractional indices",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Zero and negative powers",
+    "ws": "Q1–3, 9–12",
+    "q": [
+     "No calculator. Work out",
+     "(a) $6^{0}$",
+     "(b) $5^{-1}$",
+     "(c) $2^{-3}$"
+    ],
+    "a": [
+     "!(a) 1",
+     "!(b) $\\dfrac{1}{5}$",
+     "!(c) $\\dfrac{1}{2^{3}} = \\dfrac{1}{8}$"
+    ],
+    "note": "A negative power means 'one over' (the reciprocal). Anything to the power 0 is 1.",
+    "ql": [
+     {
+      "text": "No calculator. Work out"
+     },
+     {
+      "text": "(a) $6^{0}$",
+      "img": "math/04c5364fa9.png",
+      "w": 196,
+      "h": 98
+     },
+     {
+      "text": "(b) $5^{-1}$",
+      "img": "math/8110807de7.png",
+      "w": 229,
+      "h": 98
+     },
+     {
+      "text": "(c) $2^{-3}$",
+      "img": "math/0952429999.png",
+      "w": 221,
+      "h": 98
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) 1",
+      "final": true
+     },
+     {
+      "text": "(b) $\\dfrac{1}{5}$",
+      "final": true,
+      "img": "math/d495e3be88.png",
+      "w": 181,
+      "h": 175
+     },
+     {
+      "text": "(c) $\\dfrac{1}{2^{3}} = \\dfrac{1}{8}$",
+      "final": true,
+      "img": "math/68cbe76a62.png",
+      "w": 324,
+      "h": 180
+     }
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Negative powers of fractions",
+    "ws": "Q4–5, 13–15",
+    "q": [
+     "No calculator. Work out",
+     "(a) $\\left(\\dfrac{2}{3}\\right)^{-1}$",
+     "(b) $\\left(\\dfrac{1}{4}\\right)^{-2}$"
+    ],
+    "a": [
+     "!(a) $\\dfrac{3}{2}$",
+     "!(b) Flip: $4^{2} = 16$"
+    ],
+    "note": "Flip the fraction to make the power positive, then apply the power.",
+    "ql": [
+     {
+      "text": "No calculator. Work out"
+     },
+     {
+      "text": "(a) $\\left(\\dfrac{2}{3}\\right)^{-1}$",
+      "img": "math/c042600d3b.png",
+      "w": 335,
+      "h": 202
+     },
+     {
+      "text": "(b) $\\left(\\dfrac{1}{4}\\right)^{-2}$",
+      "img": "math/adb6501ab7.png",
+      "w": 338,
+      "h": 201
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) $\\dfrac{3}{2}$",
+      "final": true,
+      "img": "math/f25af97d58.png",
+      "w": 177,
+      "h": 174
+     },
+     {
+      "text": "(b) Flip: $4^{2} = 16$",
+      "final": true,
+      "img": "math/7c55e33fba.png",
+      "w": 521,
+      "h": 98
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Fractional powers are roots",
+    "ws": "Q17–18, 25–30",
+    "q": [
+     "No calculator. Work out",
+     "(a) $36^{\\frac{1}{2}}$",
+     "(b) $125^{\\frac{1}{3}}$",
+     "(c) $81^{\\frac{1}{4}}$"
+    ],
+    "a": [
+     "!(a) √36 = 6",
+     "!(b) ∛125 = 5",
+     "!(c) 4th root of 81 = 3"
+    ],
+    "note": "A power of 1/n means the nth root.",
+    "ql": [
+     {
+      "text": "No calculator. Work out"
+     },
+     {
+      "text": "(a) $36^{\\frac{1}{2}}$",
+      "img": "math/ee1c161a41.png",
+      "w": 237,
+      "h": 119
+     },
+     {
+      "text": "(b) $125^{\\frac{1}{3}}$",
+      "img": "math/1c2e175260.png",
+      "w": 283,
+      "h": 120
+     },
+     {
+      "text": "(c) $81^{\\frac{1}{4}}$",
+      "img": "math/a6b955d240.png",
+      "w": 232,
+      "h": 119
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) √36 = 6",
+      "final": true
+     },
+     {
+      "text": "(b) ∛125 = 5",
+      "final": true
+     },
+     {
+      "text": "(c) 4th root of 81 = 3",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Negative fractional powers",
+    "ws": "Q19–24, 31",
+    "q": [
+     "No calculator. Work out",
+     "(a) $49^{-\\frac{1}{2}}$",
+     "(b) $\\left(\\dfrac{8}{27}\\right)^{\\frac{1}{3}}$"
+    ],
+    "a": [
+     "!(a) $\\dfrac{1}{\\sqrt{49}} = \\dfrac{1}{7}$",
+     "!(b) Cube roots 2 and 3: $\\dfrac{2}{3}$"
+    ],
+    "note": "Deal with each part of the power separately: the minus flips, the denominator is a root.",
+    "ql": [
+     {
+      "text": "No calculator. Work out"
+     },
+     {
+      "text": "(a) $49^{-\\frac{1}{2}}$",
+      "img": "math/76ec9cab0d.png",
+      "w": 266,
+      "h": 119
+     },
+     {
+      "text": "(b) $\\left(\\dfrac{8}{27}\\right)^{\\frac{1}{3}}$",
+      "img": "math/6237e4bbbf.png",
+      "w": 352,
+      "h": 222
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) $\\dfrac{1}{\\sqrt{49}} = \\dfrac{1}{7}$",
+      "final": true,
+      "img": "math/3a8cc7cdb9.png",
+      "w": 427,
+      "h": 199
+     },
+     {
+      "text": "(b) Cube roots 2 and 3: $\\dfrac{2}{3}$",
+      "final": true,
+      "img": "math/3618a79ed7.png",
+      "w": 870,
+      "h": 175
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Roots then powers",
+    "ws": "Q32–36, 40",
+    "q": [
+     "No calculator. Work out",
+     "(a) $8^{\\frac{2}{3}}$",
+     "(b) $16^{\\frac{3}{4}}$",
+     "(c) $25^{-\\frac{3}{2}}$"
+    ],
+    "a": [
+     "!(a) ∛8 = 2, then 2² = 4",
+     "!(b) 4th root of 16 = 2, then 2³ = 8",
+     "!(c) √25 = 5, 5³ = 125, so $\\dfrac{1}{125}$"
+    ],
+    "note": "Root first (denominator), then power (numerator), then flip if negative. The numbers stay small.",
+    "ql": [
+     {
+      "text": "No calculator. Work out"
+     },
+     {
+      "text": "(a) $8^{\\frac{2}{3}}$",
+      "img": "math/cc28ff658b.png",
+      "w": 195,
+      "h": 120
+     },
+     {
+      "text": "(b) $16^{\\frac{3}{4}}$",
+      "img": "math/9f7945e336.png",
+      "w": 241,
+      "h": 120
+     },
+     {
+      "text": "(c) $25^{-\\frac{3}{2}}$",
+      "img": "math/ce2b7f886b.png",
+      "w": 261,
+      "h": 120
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) ∛8 = 2, then 2² = 4",
+      "final": true
+     },
+     {
+      "text": "(b) 4th root of 16 = 2, then 2³ = 8",
+      "final": true
+     },
+     {
+      "text": "(c) √25 = 5, 5³ = 125, so $\\dfrac{1}{125}$",
+      "final": true,
+      "img": "math/4a2a62aa24.png",
+      "w": 956,
+      "h": 175
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Fractions and equations",
+    "ws": "Q37–39, 44–46",
+    "q": [
+     "(a) Work out $\\left(\\dfrac{27}{64}\\right)^{-\\frac{2}{3}}$",
+     "(b) Solve $4^{x} = \\dfrac{1}{32}$"
+    ],
+    "a": [
+     "(a) Flip: 64 over 27; cube root: 4 over 3",
+     "!Square: $\\dfrac{16}{9}$",
+     "(b) $2^{2x} = 2^{-5}$, so 2x = −5",
+     "!$x = -\\dfrac{5}{2}$"
+    ],
+    "note": "For equations, write both sides as powers of the same base (here 2), then equate the powers.",
+    "ql": [
+     {
+      "text": "(a) Work out $\\left(\\dfrac{27}{64}\\right)^{-\\frac{2}{3}}$",
+      "img": "math/8e187fda15.png",
+      "w": 714,
+      "h": 220
+     },
+     {
+      "text": "(b) Solve $4^{x} = \\dfrac{1}{32}$",
+      "img": "math/d153211ad4.png",
+      "w": 558,
+      "h": 175
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) Flip: 64 over 27; cube root: 4 over 3",
+      "final": false
+     },
+     {
+      "text": "Square: $\\dfrac{16}{9}$",
+      "final": true,
+      "img": "math/bbf281136f.png",
+      "w": 391,
+      "h": 176
+     },
+     {
+      "text": "(b) $2^{2x} = 2^{-5}$, so 2x = −5",
+      "final": false,
+      "img": "math/80ad44ea97.png",
+      "w": 773,
+      "h": 98
+     },
+     {
+      "text": "$x = -\\dfrac{5}{2}$",
+      "final": true,
+      "img": "math/4e799f5619.png",
+      "w": 211,
+      "h": 174
+     }
+    ]
+   }
+  ],
+  "papers": 23,
+  "sittings": 15,
+  "p1": true
+ },
+ "17": {
+  "name": "Linear inequalities",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Number lines and integers",
+    "ws": "Q1–4, 9–10, 12",
+    "fig": "h17_nl",
+    "q": [
+     "(a) Write down the inequality shown on the number line.",
+     "(b) List the integers that satisfy it."
+    ],
+    "a": [
+     "Open: not included; filled: included",
+     "!(a) −2 < x ≤ 3",
+     "!(b) −1, 0, 1, 2, 3"
+    ],
+    "note": "Open circle means < or >. Filled circle means ≤ or ≥.",
+    "ql": [
+     {
+      "text": "(a) Write down the inequality shown on the number line."
+     },
+     {
+      "text": "(b) List the integers that satisfy it."
+     }
+    ],
+    "al": [
+     {
+      "text": "Open: not included; filled: included",
+      "final": false
+     },
+     {
+      "text": "(a) −2 < x ≤ 3",
+      "final": true
+     },
+     {
+      "text": "(b) −1, 0, 1, 2, 3",
+      "final": true
+     }
+    ],
+    "figwh": [
+     981,
+     251
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Solving inequalities",
+    "ws": "Q5–8, 11",
+    "q": [
+     "Solve",
+     "(a) 4x − 3 ≥ 13",
+     "(b) $\\dfrac{x}{2} + 1 < 6$"
+    ],
+    "a": [
+     "(a) 4x ≥ 16",
+     "!x ≥ 4",
+     "(b) $\\dfrac{x}{2} < 5$",
+     "!x < 10"
+    ],
+    "note": "Solve like an equation, keeping the inequality sign throughout. The answer is a range, not one number.",
+    "ql": [
+     {
+      "text": "Solve"
+     },
+     {
+      "text": "(a) 4x − 3 ≥ 13"
+     },
+     {
+      "text": "(b) $\\dfrac{x}{2} + 1 < 6$",
+      "img": "math/cdb21f1a53.png",
+      "w": 399,
+      "h": 160
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) 4x ≥ 16",
+      "final": false
+     },
+     {
+      "text": "x ≥ 4",
+      "final": true
+     },
+     {
+      "text": "(b) $\\dfrac{x}{2} < 5$",
+      "final": false,
+      "img": "math/d0c6a64630.png",
+      "w": 288,
+      "h": 160
+     },
+     {
+      "text": "x < 10",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Both sides, and negative x",
+    "ws": "Q13–15, 19–20",
+    "q": [
+     "Solve",
+     "(a) 7x − 4 > 3x + 10",
+     "(b) 5 − 2x ≤ 11"
+    ],
+    "a": [
+     "(a) 4x > 14",
+     "!x > 3.5",
+     "(b) −2x ≤ 6",
+     "!x ≥ −3  (sign flips)"
+    ],
+    "note": "Dividing or multiplying by a negative flips the sign. Or add 2x to both sides to avoid it.",
+    "ql": [
+     {
+      "text": "Solve"
+     },
+     {
+      "text": "(a) 7x − 4 > 3x + 10"
+     },
+     {
+      "text": "(b) 5 − 2x ≤ 11"
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) 4x > 14",
+      "final": false
+     },
+     {
+      "text": "x > 3.5",
+      "final": true
+     },
+     {
+      "text": "(b) −2x ≤ 6",
+      "final": false
+     },
+     {
+      "text": "x ≥ −3  (sign flips)",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Double inequalities",
+    "ws": "Q17–18, 24",
+    "q": [
+     "Solve −7 < 3x + 2 ≤ 14",
+     "List the integers that satisfy the inequality."
+    ],
+    "a": [
+     "−9 < 3x ≤ 12",
+     "!−3 < x ≤ 4",
+     "!Integers: −2, −1, 0, 1, 2, 3, 4"
+    ],
+    "note": "Do the same thing to all three parts. Check the ends: −3 is not included, 4 is.",
+    "ql": [
+     {
+      "text": "Solve −7 < 3x + 2 ≤ 14"
+     },
+     {
+      "text": "List the integers that satisfy the inequality."
+     }
+    ],
+    "al": [
+     {
+      "text": "−9 < 3x ≤ 12",
+      "final": false
+     },
+     {
+      "text": "−3 < x ≤ 4",
+      "final": true
+     },
+     {
+      "text": "Integers: −2, −1, 0, 1, 2, 3, 4",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Form and solve in context",
+    "ws": "Q25–26, 32–33",
+    "q": [
+     "Jo has £15. She buys a magazine for £3.40 and some stickers costing 45p each.",
+     "What is the greatest number of stickers she can buy?"
+    ],
+    "a": [
+     "3.40 + 0.45n ≤ 15",
+     "0.45n ≤ 11.60",
+     "n ≤ 25.7…",
+     "!25 stickers"
+    ],
+    "note": "Form the inequality, solve, then interpret: a whole number of stickers, rounded down.",
+    "ql": [
+     {
+      "text": "Jo has £15. She buys a magazine for £3.40 and some stickers costing 45p each."
+     },
+     {
+      "text": "What is the greatest number of stickers she can buy?"
+     }
+    ],
+    "al": [
+     {
+      "text": "3.40 + 0.45n ≤ 15",
+      "final": false
+     },
+     {
+      "text": "0.45n ≤ 11.60",
+      "final": false
+     },
+     {
+      "text": "n ≤ 25.7…",
+      "final": false
+     },
+     {
+      "text": "25 stickers",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Two inequalities together",
+    "ws": "Q27, 30, 36",
+    "q": [
+     "x satisfies both 2x + 3 > 9 and 5x − 4 ≤ 21",
+     "List the possible integer values of x."
+    ],
+    "a": [
+     "2x > 6, so x > 3",
+     "5x ≤ 25, so x ≤ 5",
+     "3 < x ≤ 5",
+     "!x = 4 or 5"
+    ],
+    "note": "Solve each separately, then find where both are true. A number line sketch helps.",
+    "ql": [
+     {
+      "text": "x satisfies both 2x + 3 > 9 and 5x − 4 ≤ 21"
+     },
+     {
+      "text": "List the possible integer values of x."
+     }
+    ],
+    "al": [
+     {
+      "text": "2x > 6, so x > 3",
+      "final": false
+     },
+     {
+      "text": "5x ≤ 25, so x ≤ 5",
+      "final": false
+     },
+     {
+      "text": "3 < x ≤ 5",
+      "final": false
+     },
+     {
+      "text": "x = 4 or 5",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 23,
+  "sittings": 15,
+  "p1": false
+ },
+ "18": {
+  "name": "Pythagoras' theorem",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Finding the hypotenuse",
+    "ws": "Q1–2, 4, 6, 9",
+    "fig": "h18_hyp",
+    "q": [
+     "Work out the length x."
+    ],
+    "a": [
+     "x² = 12² + 9² = 144 + 81 = 225",
+     "!x = √225 = 15 cm"
+    ],
+    "note": "The hypotenuse is opposite the right angle and is the longest side. For the hypotenuse, add the squares.",
+    "ql": [
+     {
+      "text": "Work out the length x."
+     }
+    ],
+    "al": [
+     {
+      "text": "x² = 12² + 9² = 144 + 81 = 225",
+      "final": false
+     },
+     {
+      "text": "x = √225 = 15 cm",
+      "final": true
+     }
+    ],
+    "figwh": [
+     733,
+     533
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Finding a shorter side",
+    "ws": "Q3, 5, 7–8, 10",
+    "fig": "h18_leg",
+    "q": [
+     "Work out the length x.",
+     "Give your answer to 1 decimal place."
+    ],
+    "a": [
+     "x² = 10² − 7² = 100 − 49 = 51",
+     "x = √51 = 7.141…",
+     "!x = 7.1 cm"
+    ],
+    "note": "For a shorter side, subtract: hypotenuse² minus the other side². Sense check: x must be less than 10.",
+    "ql": [
+     {
+      "text": "Work out the length x."
+     },
+     {
+      "text": "Give your answer to 1 decimal place."
+     }
+    ],
+    "al": [
+     {
+      "text": "x² = 10² − 7² = 100 − 49 = 51",
+      "final": false
+     },
+     {
+      "text": "x = √51 = 7.141…",
+      "final": false
+     },
+     {
+      "text": "x = 7.1 cm",
+      "final": true
+     }
+    ],
+    "figwh": [
+     642,
+     574
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Two steps: height, then area",
+    "ws": "Q14, 17, 20",
+    "fig": "h18_iso",
+    "q": [
+     "The diagram shows an isosceles triangle.",
+     "Work out its area."
+    ],
+    "a": [
+     "Split it into two right-angled triangles",
+     "Height² = 10² − 6² = 64, so height = 8 cm",
+     "!Area = ½ × 12 × 8 = 48 cm²"
+    ],
+    "note": "The height of an isosceles triangle cuts the base in half. That's where the right angle comes from.",
+    "ql": [
+     {
+      "text": "The diagram shows an isosceles triangle."
+     },
+     {
+      "text": "Work out its area."
+     }
+    ],
+    "al": [
+     {
+      "text": "Split it into two right-angled triangles",
+      "final": false
+     },
+     {
+      "text": "Height² = 10² − 6² = 64, so height = 8 cm",
+      "final": false
+     },
+     {
+      "text": "Area = ½ × 12 × 8 = 48 cm²",
+      "final": true
+     }
+    ],
+    "figwh": [
+     702,
+     494
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Distance between two points",
+    "ws": "Q11, 19",
+    "q": [
+     "Work out the distance between the points (−3, 4) and (5, −2)."
+    ],
+    "a": [
+     "Across: 5 − (−3) = 8",
+     "Up/down: 4 − (−2) = 6",
+     "!Distance = √(8² + 6²) = √100 = 10 units"
+    ],
+    "note": "Sketch the points and draw the right-angled triangle. The differences are the two shorter sides.",
+    "ql": [
+     {
+      "text": "Work out the distance between the points (−3, 4) and (5, −2)."
+     }
+    ],
+    "al": [
+     {
+      "text": "Across: 5 − (−3) = 8",
+      "final": false
+     },
+     {
+      "text": "Up/down: 4 − (−2) = 6",
+      "final": false
+     },
+     {
+      "text": "Distance = √(8² + 6²) = √100 = 10 units",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Pythagoras in 3D",
+    "ws": "Q23–27",
+    "fig": "h18_cuboid",
+    "q": [
+     "The diagram shows a cuboid.",
+     "Work out the length of the diagonal AG.",
+     "Give your answer to 3 significant figures."
+    ],
+    "a": [
+     "AC² = 6² + 4² = 52 (the base diagonal)",
+     "AG² = AC² + CG² = 52 + 3²",
+     "AG = √61 = 7.810…",
+     "!AG = 7.81 cm"
+    ],
+    "note": "Find the diagonal across the base first, then use it with the height. Shortcut: √(6² + 4² + 3²).",
+    "ql": [
+     {
+      "text": "The diagram shows a cuboid."
+     },
+     {
+      "text": "Work out the length of the diagonal AG."
+     },
+     {
+      "text": "Give your answer to 3 significant figures."
+     }
+    ],
+    "al": [
+     {
+      "text": "AC² = 6² + 4² = 52 (the base diagonal)",
+      "final": false
+     },
+     {
+      "text": "AG² = AC² + CG² = 52 + 3²",
+      "final": false
+     },
+     {
+      "text": "AG = √61 = 7.810…",
+      "final": false
+     },
+     {
+      "text": "AG = 7.81 cm",
+      "final": true
+     }
+    ],
+    "figwh": [
+     797,
+     466
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Pythagoras with algebra",
+    "ws": "Q28–29",
+    "q": [
+     "A right-angled triangle has sides x cm, (x + 2) cm and (x + 4) cm.",
+     "Work out the value of x."
+    ],
+    "a": [
+     "x + 4 is the hypotenuse:",
+     "x² + (x + 2)² = (x + 4)²",
+     "x² + x² + 4x + 4 = x² + 8x + 16",
+     "x² − 4x − 12 = 0, so (x − 6)(x + 2) = 0",
+     "!x = 6 (a length can't be −2)"
+    ],
+    "note": "The longest expression is the hypotenuse. Check: 6, 8, 10 works.",
+    "ql": [
+     {
+      "text": "A right-angled triangle has sides x cm, (x + 2) cm and (x + 4) cm."
+     },
+     {
+      "text": "Work out the value of x."
+     }
+    ],
+    "al": [
+     {
+      "text": "x + 4 is the hypotenuse:",
+      "final": false
+     },
+     {
+      "text": "x² + (x + 2)² = (x + 4)²",
+      "final": false
+     },
+     {
+      "text": "x² + x² + 4x + 4 = x² + 8x + 16",
+      "final": false
+     },
+     {
+      "text": "x² − 4x − 12 = 0, so (x − 6)(x + 2) = 0",
+      "final": false
+     },
+     {
+      "text": "x = 6 (a length can't be −2)",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 23,
+  "sittings": 15,
+  "p1": false
+ },
+ "19": {
+  "name": "Circle theorems",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Angle at the centre",
+    "ws": "Q1, 9",
+    "fig": "h19_centre",
+    "q": [
+     "A, B and C are points on the circle, centre O.",
+     "Work out the size of angle x.",
+     "Give a reason for your answer."
+    ],
+    "a": [
+     "!x = 2 × 38 = 76°",
+     "Angle at the centre is twice the angle",
+     "at the circumference"
+    ],
+    "note": "Both angles must stand on the same arc (AB). Learn the reasons word for word.",
+    "ql": [
+     {
+      "text": "A, B and C are points on the circle, centre O."
+     },
+     {
+      "text": "Work out the size of angle x."
+     },
+     {
+      "text": "Give a reason for your answer."
+     }
+    ],
+    "al": [
+     {
+      "text": "x = 2 × 38 = 76°",
+      "final": true
+     },
+     {
+      "text": "Angle at the centre is twice the angle",
+      "final": false
+     },
+     {
+      "text": "at the circumference",
+      "final": false
+     }
+    ],
+    "figwh": [
+     666,
+     666
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Cyclic quadrilaterals",
+    "ws": "Q4, 11",
+    "fig": "h19_cyclic",
+    "q": [
+     "A, B, C and D are points on the circle.",
+     "Work out the size of angle x.",
+     "Give a reason for your answer."
+    ],
+    "a": [
+     "!x = 180 − 112 = 68°",
+     "Opposite angles of a cyclic quadrilateral",
+     "add up to 180°"
+    ],
+    "note": "All four corners must be on the circle. Opposite means across the diagonal, not next to each other.",
+    "ql": [
+     {
+      "text": "A, B, C and D are points on the circle."
+     },
+     {
+      "text": "Work out the size of angle x."
+     },
+     {
+      "text": "Give a reason for your answer."
+     }
+    ],
+    "al": [
+     {
+      "text": "x = 180 − 112 = 68°",
+      "final": true
+     },
+     {
+      "text": "Opposite angles of a cyclic quadrilateral",
+      "final": false
+     },
+     {
+      "text": "add up to 180°",
+      "final": false
+     }
+    ],
+    "figwh": [
+     666,
+     666
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Tangents and radii",
+    "ws": "Q15, 17–18",
+    "fig": "h19_tangents",
+    "q": [
+     "PA and PB are tangents to the circle, centre O.",
+     "Work out the size of angle x.",
+     "Give reasons for your answer."
+    ],
+    "a": [
+     "OAP = OBP = 90°: a tangent meets",
+     "a radius at 90°",
+     "!x = 360 − 90 − 90 − 46 = 134°",
+     "Angles in a quadrilateral add up to 360°"
+    ],
+    "note": "Two theorems plus an angle fact. Mark the right angles on the diagram first.",
+    "ql": [
+     {
+      "text": "PA and PB are tangents to the circle, centre O."
+     },
+     {
+      "text": "Work out the size of angle x."
+     },
+     {
+      "text": "Give reasons for your answer."
+     }
+    ],
+    "al": [
+     {
+      "text": "OAP = OBP = 90°: a tangent meets",
+      "final": false
+     },
+     {
+      "text": "a radius at 90°",
+      "final": false
+     },
+     {
+      "text": "x = 360 − 90 − 90 − 46 = 134°",
+      "final": true
+     },
+     {
+      "text": "Angles in a quadrilateral add up to 360°",
+      "final": false
+     }
+    ],
+    "figwh": [
+     826,
+     527
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Angle in a semicircle",
+    "ws": "Q13, 16",
+    "fig": "h19_semi",
+    "q": [
+     "AB is a diameter of the circle, centre O.",
+     "Work out the size of angle x.",
+     "Give reasons for your answer."
+    ],
+    "a": [
+     "ACB = 90°: angle in a semicircle",
+     "is a right angle",
+     "!x = 180 − 90 − 34 = 56°",
+     "Angles in a triangle add up to 180°"
+    ],
+    "note": "Spot the diameter: any triangle drawn on it has a right angle at the circumference.",
+    "ql": [
+     {
+      "text": "AB is a diameter of the circle, centre O."
+     },
+     {
+      "text": "Work out the size of angle x."
+     },
+     {
+      "text": "Give reasons for your answer."
+     }
+    ],
+    "al": [
+     {
+      "text": "ACB = 90°: angle in a semicircle",
+      "final": false
+     },
+     {
+      "text": "is a right angle",
+      "final": false
+     },
+     {
+      "text": "x = 180 − 90 − 34 = 56°",
+      "final": true
+     },
+     {
+      "text": "Angles in a triangle add up to 180°",
+      "final": false
+     }
+    ],
+    "figwh": [
+     666,
+     666
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "The alternate segment theorem",
+    "ws": "Q21–23, 26",
+    "fig": "h19_altseg",
+    "q": [
+     "TAS is a tangent to the circle at A.",
+     "Work out the size of angle x.",
+     "Give reasons for your answer."
+    ],
+    "a": [
+     "ACB = 58°: alternate segment theorem",
+     "!x = 180 − 72 − 58 = 50°",
+     "Angles in a triangle add up to 180°"
+    ],
+    "note": "The angle between a tangent and a chord equals the angle in the alternate segment: here SAB and ACB.",
+    "ql": [
+     {
+      "text": "TAS is a tangent to the circle at A."
+     },
+     {
+      "text": "Work out the size of angle x."
+     },
+     {
+      "text": "Give reasons for your answer."
+     }
+    ],
+    "al": [
+     {
+      "text": "ACB = 58°: alternate segment theorem",
+      "final": false
+     },
+     {
+      "text": "x = 180 − 72 − 58 = 50°",
+      "final": true
+     },
+     {
+      "text": "Angles in a triangle add up to 180°",
+      "final": false
+     }
+    ],
+    "figwh": [
+     764,
+     578
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Combining theorems",
+    "ws": "Q24–25",
+    "fig": "h19_cyccentre",
+    "q": [
+     "A, B, C and D are points on the circle, centre O.",
+     "Work out the size of angle x.",
+     "Give reasons for each step."
+    ],
+    "a": [
+     "ABC = 140 ÷ 2 = 70°: angle at the centre",
+     "is twice the angle at the circumference",
+     "!x = 180 − 70 = 110°",
+     "Opposite angles of a cyclic quad = 180°"
+    ],
+    "note": "Find an angle you aren't asked for first (ABC), then use a second theorem.",
+    "ql": [
+     {
+      "text": "A, B, C and D are points on the circle, centre O."
+     },
+     {
+      "text": "Work out the size of angle x."
+     },
+     {
+      "text": "Give reasons for each step."
+     }
+    ],
+    "al": [
+     {
+      "text": "ABC = 140 ÷ 2 = 70°: angle at the centre",
+      "final": false
+     },
+     {
+      "text": "is twice the angle at the circumference",
+      "final": false
+     },
+     {
+      "text": "x = 180 − 70 = 110°",
+      "final": true
+     },
+     {
+      "text": "Opposite angles of a cyclic quad = 180°",
+      "final": false
+     }
+    ],
+    "figwh": [
+     666,
+     669
+    ]
+   }
+  ],
+  "papers": 22,
+  "sittings": 15,
+  "p1": false
+ },
+ "20": {
+  "name": "Functions",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Substituting into a function",
+    "ws": "Q1–5, 10",
+    "q": [
+     "f(x) = 4x − 7",
+     "Work out (a) f(5)  (b) f(−2)"
+    ],
+    "a": [
+     "(a) 4 × 5 − 7",
+     "!f(5) = 13",
+     "(b) 4 × (−2) − 7",
+     "!f(−2) = −15"
+    ],
+    "note": "f(5) means replace every x with 5. Brackets around negatives avoid sign errors.",
+    "ql": [
+     {
+      "text": "f(x) = 4x − 7"
+     },
+     {
+      "text": "Work out (a) f(5)  (b) f(−2)"
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) 4 × 5 − 7",
+      "final": false
+     },
+     {
+      "text": "f(5) = 13",
+      "final": true
+     },
+     {
+      "text": "(b) 4 × (−2) − 7",
+      "final": false
+     },
+     {
+      "text": "f(−2) = −15",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Solving f(x) = k",
+    "ws": "Q6–7, 9, 12",
+    "q": [
+     "g(x) = 3x + 8",
+     "(a) Solve g(x) = 2",
+     "(b) Write an expression for g(2a)."
+    ],
+    "a": [
+     "(a) 3x + 8 = 2, so 3x = −6",
+     "!x = −2",
+     "!(b) g(2a) = 3(2a) + 8 = 6a + 8"
+    ],
+    "note": "g(x) = 2 is an equation to solve. g(2a) is a substitution: x becomes 2a.",
+    "ql": [
+     {
+      "text": "g(x) = 3x + 8"
+     },
+     {
+      "text": "(a) Solve g(x) = 2"
+     },
+     {
+      "text": "(b) Write an expression for g(2a)."
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) 3x + 8 = 2, so 3x = −6",
+      "final": false
+     },
+     {
+      "text": "x = −2",
+      "final": true
+     },
+     {
+      "text": "(b) g(2a) = 3(2a) + 8 = 6a + 8",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Composite functions",
+    "ws": "Q13–14, 18–21",
+    "q": [
+     "f(x) = 3x − 1 and g(x) = x² + 2",
+     "Work out (a) fg(3)  (b) gf(3)"
+    ],
+    "a": [
+     "(a) g(3) = 11, then f(11) = 33 − 1",
+     "!fg(3) = 32",
+     "(b) f(3) = 8, then g(8) = 64 + 2",
+     "!gf(3) = 66"
+    ],
+    "note": "fg(3) means do g first, then f: work from the inside (right) outwards. Order matters.",
+    "ql": [
+     {
+      "text": "f(x) = 3x − 1 and g(x) = x² + 2"
+     },
+     {
+      "text": "Work out (a) fg(3)  (b) gf(3)"
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) g(3) = 11, then f(11) = 33 − 1",
+      "final": false
+     },
+     {
+      "text": "fg(3) = 32",
+      "final": true
+     },
+     {
+      "text": "(b) f(3) = 8, then g(8) = 64 + 2",
+      "final": false
+     },
+     {
+      "text": "gf(3) = 66",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Inverse functions",
+    "ws": "Q15–17, 22–23",
+    "q": [
+     "f(x) = 2x + 9",
+     "(a) Find f⁻¹(x).",
+     "(b) Work out f⁻¹(15)."
+    ],
+    "a": [
+     "(a) y = 2x + 9, so x = $\\dfrac{y - 9}{2}$",
+     "!f⁻¹(x) = $\\dfrac{x - 9}{2}$",
+     "!(b) $\\dfrac{15 - 9}{2} = 3$"
+    ],
+    "note": "Write y = …, rearrange to make x the subject, then swap y for x. Check: f(3) = 15.",
+    "ql": [
+     {
+      "text": "f(x) = 2x + 9"
+     },
+     {
+      "text": "(a) Find f⁻¹(x)."
+     },
+     {
+      "text": "(b) Work out f⁻¹(15)."
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) y = 2x + 9, so x = $\\dfrac{y - 9}{2}$",
+      "final": false,
+      "img": "math/a35328b937.png",
+      "w": 846,
+      "h": 177
+     },
+     {
+      "text": "f⁻¹(x) = $\\dfrac{x - 9}{2}$",
+      "final": true,
+      "img": "math/70be7aae3a.png",
+      "w": 415,
+      "h": 174
+     },
+     {
+      "text": "(b) $\\dfrac{15 - 9}{2} = 3$",
+      "final": true,
+      "img": "math/e98bde52a4.png",
+      "w": 443,
+      "h": 174
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Solving with composite functions",
+    "ws": "Q25, 30, 32",
+    "q": [
+     "f(x) = x − 4 and g(x) = 3x²",
+     "Solve fg(x) = 71"
+    ],
+    "a": [
+     "fg(x) = f(3x²) = 3x² − 4",
+     "3x² − 4 = 71, so 3x² = 75",
+     "x² = 25",
+     "!x = 5 or x = −5"
+    ],
+    "note": "Build the composite as an expression first, then solve. Square roots give two answers.",
+    "ql": [
+     {
+      "text": "f(x) = x − 4 and g(x) = 3x²"
+     },
+     {
+      "text": "Solve fg(x) = 71"
+     }
+    ],
+    "al": [
+     {
+      "text": "fg(x) = f(3x²) = 3x² − 4",
+      "final": false
+     },
+     {
+      "text": "3x² − 4 = 71, so 3x² = 75",
+      "final": false
+     },
+     {
+      "text": "x² = 25",
+      "final": false
+     },
+     {
+      "text": "x = 5 or x = −5",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Finding unknowns",
+    "ws": "Q29, 31",
+    "q": [
+     "f(x) = ax + b",
+     "f(2) = 11 and f⁻¹(23) = 6",
+     "Work out the values of a and b."
+    ],
+    "a": [
+     "f⁻¹(23) = 6 means f(6) = 23",
+     "2a + b = 11 and 6a + b = 23",
+     "Subtract: 4a = 12",
+     "!a = 3 and b = 5"
+    ],
+    "note": "An inverse fact is a forwards fact in disguise. Two facts give simultaneous equations.",
+    "ql": [
+     {
+      "text": "f(x) = ax + b"
+     },
+     {
+      "text": "f(2) = 11 and f⁻¹(23) = 6"
+     },
+     {
+      "text": "Work out the values of a and b."
+     }
+    ],
+    "al": [
+     {
+      "text": "f⁻¹(23) = 6 means f(6) = 23",
+      "final": false
+     },
+     {
+      "text": "2a + b = 11 and 6a + b = 23",
+      "final": false
+     },
+     {
+      "text": "Subtract: 4a = 12",
+      "final": false
+     },
+     {
+      "text": "a = 3 and b = 5",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 22,
+  "sittings": 15,
+  "p1": false
+ },
+ "21": {
+  "name": "Trigonometry: SOH CAH TOA",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Finding a side",
+    "ws": "Q1–6, 12",
+    "fig": "h21_sin",
+    "q": [
+     "Work out the length x.",
+     "Give your answer to 1 decimal place."
+    ],
+    "a": [
+     "Opposite and hypotenuse: SOH",
+     "x = 12 × sin 35°",
+     "!x = 6.9 cm"
+    ],
+    "note": "Label the sides O, A and H from the angle, choose the ratio, then rearrange.",
+    "ql": [
+     {
+      "text": "Work out the length x."
+     },
+     {
+      "text": "Give your answer to 1 decimal place."
+     }
+    ],
+    "al": [
+     {
+      "text": "Opposite and hypotenuse: SOH",
+      "final": false
+     },
+     {
+      "text": "x = 12 × sin 35°",
+      "final": false
+     },
+     {
+      "text": "x = 6.9 cm",
+      "final": true
+     }
+    ],
+    "figwh": [
+     733,
+     510
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Finding an angle",
+    "ws": "Q7–11",
+    "fig": "h21_tan",
+    "q": [
+     "Work out the size of angle θ.",
+     "Give your answer to 1 decimal place."
+    ],
+    "a": [
+     "Opposite and adjacent: TOA",
+     "tan θ = 7 ÷ 10 = 0.7",
+     "θ = tan⁻¹(0.7)",
+     "!θ = 35.0°"
+    ],
+    "note": "For an angle, use the inverse button (shift, then tan). Check the calculator is in degrees.",
+    "ql": [
+     {
+      "text": "Work out the size of angle θ."
+     },
+     {
+      "text": "Give your answer to 1 decimal place."
+     }
+    ],
+    "al": [
+     {
+      "text": "Opposite and adjacent: TOA",
+      "final": false
+     },
+     {
+      "text": "tan θ = 7 ÷ 10 = 0.7",
+      "final": false
+     },
+     {
+      "text": "θ = tan⁻¹(0.7)",
+      "final": false
+     },
+     {
+      "text": "θ = 35.0°",
+      "final": true
+     }
+    ],
+    "figwh": [
+     733,
+     510
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Angle of elevation",
+    "ws": "Q13–14, 16, 19",
+    "fig": "h21_tree",
+    "q": [
+     "From a point 40 m from the foot of a tree, the angle of elevation of the top is 28°.",
+     "Work out the height of the tree, h.",
+     "Give your answer to 1 decimal place."
+    ],
+    "a": [
+     "Opposite and adjacent: TOA",
+     "h = 40 × tan 28°",
+     "!h = 21.3 m"
+    ],
+    "note": "The angle of elevation is measured up from the horizontal. Draw the right-angled triangle.",
+    "ql": [
+     {
+      "text": "From a point 40 m from the foot of a tree, the angle of elevation of the top is 28°."
+     },
+     {
+      "text": "Work out the height of the tree, h."
+     },
+     {
+      "text": "Give your answer to 1 decimal place."
+     }
+    ],
+    "al": [
+     {
+      "text": "Opposite and adjacent: TOA",
+      "final": false
+     },
+     {
+      "text": "h = 40 × tan 28°",
+      "final": false
+     },
+     {
+      "text": "h = 21.3 m",
+      "final": true
+     }
+    ],
+    "figwh": [
+     794,
+     512
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "When x is on the bottom",
+    "ws": "Q1–6, 17",
+    "fig": "h21_cos",
+    "q": [
+     "Work out the length x.",
+     "Give your answer to 1 decimal place."
+    ],
+    "a": [
+     "Adjacent and hypotenuse: CAH",
+     "cos 50° = 9 ÷ x",
+     "x = 9 ÷ cos 50°",
+     "!x = 14.0 cm"
+    ],
+    "note": "If x is the hypotenuse it ends up dividing. Sense check: the hypotenuse is the longest side.",
+    "ql": [
+     {
+      "text": "Work out the length x."
+     },
+     {
+      "text": "Give your answer to 1 decimal place."
+     }
+    ],
+    "al": [
+     {
+      "text": "Adjacent and hypotenuse: CAH",
+      "final": false
+     },
+     {
+      "text": "cos 50° = 9 ÷ x",
+      "final": false
+     },
+     {
+      "text": "x = 9 ÷ cos 50°",
+      "final": false
+     },
+     {
+      "text": "x = 14.0 cm",
+      "final": true
+     }
+    ],
+    "figwh": [
+     581,
+     574
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Two triangles",
+    "ws": "Q27–30",
+    "fig": "h21_two",
+    "q": [
+     "Work out the size of angle θ.",
+     "Give your answer to 1 decimal place."
+    ],
+    "a": [
+     "Triangle ABD: BD = 14 × sin 40° = 8.999…",
+     "Triangle BCD: tan θ = BD ÷ 6",
+     "θ = tan⁻¹(8.999… ÷ 6)",
+     "!θ = 56.3°"
+    ],
+    "note": "Find the shared side (BD) first. Keep its unrounded value in the calculator.",
+    "ql": [
+     {
+      "text": "Work out the size of angle θ."
+     },
+     {
+      "text": "Give your answer to 1 decimal place."
+     }
+    ],
+    "al": [
+     {
+      "text": "Triangle ABD: BD = 14 × sin 40° = 8.999…",
+      "final": false
+     },
+     {
+      "text": "Triangle BCD: tan θ = BD ÷ 6",
+      "final": false
+     },
+     {
+      "text": "θ = tan⁻¹(8.999… ÷ 6)",
+      "final": false
+     },
+     {
+      "text": "θ = 56.3°",
+      "final": true
+     }
+    ],
+    "figwh": [
+     826,
+     520
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Trigonometry in 3D",
+    "ws": "Q21–26",
+    "fig": "h21_cuboid",
+    "q": [
+     "The diagram shows a cuboid.",
+     "Work out the angle between AG and the base ABCD.",
+     "Give your answer to 1 decimal place."
+    ],
+    "a": [
+     "AC = √(8² + 6²) = 10 cm",
+     "Triangle ACG: tan(GAC) = 5 ÷ 10",
+     "!Angle GAC = 26.6°"
+    ],
+    "note": "The angle with the base is between the line and its shadow on the base (AC). Pythagoras first.",
+    "ql": [
+     {
+      "text": "The diagram shows a cuboid."
+     },
+     {
+      "text": "Work out the angle between AG and the base ABCD."
+     },
+     {
+      "text": "Give your answer to 1 decimal place."
+     }
+    ],
+    "al": [
+     {
+      "text": "AC = √(8² + 6²) = 10 cm",
+      "final": false
+     },
+     {
+      "text": "Triangle ACG: tan(GAC) = 5 ÷ 10",
+      "final": false
+     },
+     {
+      "text": "Angle GAC = 26.6°",
+      "final": true
+     }
+    ],
+    "figwh": [
+     797,
+     506
+    ]
+   }
+  ],
+  "papers": 21,
+  "sittings": 14,
+  "p1": false
+ },
+ "22": {
+  "name": "Volume & surface area",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Volume of a prism",
+    "ws": "Q1–4, 11",
+    "fig": "h22_prism",
+    "q": [
+     "The diagram shows a triangular prism.",
+     "Work out its volume."
+    ],
+    "a": [
+     "Cross-section: ½ × 6 × 4 = 12 cm²",
+     "!Volume = 12 × 10 = 120 cm³"
+    ],
+    "note": "Volume of any prism = area of cross-section × length.",
+    "ql": [
+     {
+      "text": "The diagram shows a triangular prism."
+     },
+     {
+      "text": "Work out its volume."
+     }
+    ],
+    "al": [
+     {
+      "text": "Cross-section: ½ × 6 × 4 = 12 cm²",
+      "final": false
+     },
+     {
+      "text": "Volume = 12 × 10 = 120 cm³",
+      "final": true
+     }
+    ],
+    "figwh": [
+     795,
+     501
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Volume of a cylinder",
+    "ws": "Q5, 8, 12",
+    "q": [
+     "A cylinder has radius 4 cm and height 9 cm.",
+     "Work out its volume.",
+     "(a) in terms of π  (b) to 1 decimal place"
+    ],
+    "a": [
+     "V = πr²h = π × 4² × 9",
+     "!(a) 144π cm³",
+     "!(b) 452.4 cm³"
+    ],
+    "note": "Square the radius only. 'In terms of π' means leave π as a symbol.",
+    "ql": [
+     {
+      "text": "A cylinder has radius 4 cm and height 9 cm."
+     },
+     {
+      "text": "Work out its volume."
+     },
+     {
+      "text": "(a) in terms of π  (b) to 1 decimal place"
+     }
+    ],
+    "al": [
+     {
+      "text": "V = πr²h = π × 4² × 9",
+      "final": false
+     },
+     {
+      "text": "(a) 144π cm³",
+      "final": true
+     },
+     {
+      "text": "(b) 452.4 cm³",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Cones: volume and surface",
+    "ws": "Q13, 16–17, 22",
+    "fig": "h22_cone",
+    "q": [
+     "Cone volume = $\\dfrac{1}{3}\\pi r^{2}h$",
+     "Curved surface area = πrl",
+     "Work out (a) the volume  (b) the curved surface area.",
+     "Give your answers to 1 decimal place."
+    ],
+    "a": [
+     "(a) $\\dfrac{1}{3} \\times \\pi \\times 6^{2} \\times 8 = 96\\pi$",
+     "!301.6 cm³",
+     "(b) π × 6 × 10 = 60π",
+     "!188.5 cm²"
+    ],
+    "note": "h is the vertical height, l is the slant height. Don't mix them up: if one is missing, use Pythagoras.",
+    "ql": [
+     {
+      "text": "Cone volume = $\\dfrac{1}{3}\\pi r^{2}h$",
+      "img": "math/e64349d526.png",
+      "w": 742,
+      "h": 175
+     },
+     {
+      "text": "Curved surface area = πrl"
+     },
+     {
+      "text": "Work out (a) the volume  (b) the curved surface area."
+     },
+     {
+      "text": "Give your answers to 1 decimal place."
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) $\\dfrac{1}{3} \\times \\pi \\times 6^{2} \\times 8 = 96\\pi$",
+      "final": false,
+      "img": "math/01185c0ead.png",
+      "w": 739,
+      "h": 175
+     },
+     {
+      "text": "301.6 cm³",
+      "final": true
+     },
+     {
+      "text": "(b) π × 6 × 10 = 60π",
+      "final": false
+     },
+     {
+      "text": "188.5 cm²",
+      "final": true
+     }
+    ],
+    "figwh": [
+     578,
+     563
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Spheres and hemispheres",
+    "ws": "Q14–15, 19, 21",
+    "q": [
+     "Surface area of a sphere = 4πr²",
+     "A solid hemisphere has radius 5 cm.",
+     "Work out its total surface area, to 1 decimal place."
+    ],
+    "a": [
+     "Curved part: ½ × 4π × 5² = 50π",
+     "Flat circle: π × 5² = 25π",
+     "Total = 75π",
+     "!235.6 cm²"
+    ],
+    "note": "A solid hemisphere has a flat circular face too. Half the sphere's surface plus one circle.",
+    "ql": [
+     {
+      "text": "Surface area of a sphere = 4πr²"
+     },
+     {
+      "text": "A solid hemisphere has radius 5 cm."
+     },
+     {
+      "text": "Work out its total surface area, to 1 decimal place."
+     }
+    ],
+    "al": [
+     {
+      "text": "Curved part: ½ × 4π × 5² = 50π",
+      "final": false
+     },
+     {
+      "text": "Flat circle: π × 5² = 25π",
+      "final": false
+     },
+     {
+      "text": "Total = 75π",
+      "final": false
+     },
+     {
+      "text": "235.6 cm²",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Compound solids",
+    "ws": "Q25–26, 31",
+    "fig": "h22_comp",
+    "q": [
+     "Volume of a sphere = $\\dfrac{4}{3}\\pi r^{3}$",
+     "The solid is a cylinder with a hemisphere on top.",
+     "Work out its volume. Give your answer to 1 decimal place."
+    ],
+    "a": [
+     "Cylinder: π × 3² × 10 = 90π",
+     "Hemisphere: $\\dfrac{1}{2} \\times \\dfrac{4}{3} \\times \\pi \\times 3^{3} = 18\\pi$",
+     "Total = 108π",
+     "!339.3 cm³"
+    ],
+    "note": "Split into shapes you know. Keep answers in terms of π until the end.",
+    "ql": [
+     {
+      "text": "Volume of a sphere = $\\dfrac{4}{3}\\pi r^{3}$",
+      "img": "math/e118861daf.png",
+      "w": 914,
+      "h": 175
+     },
+     {
+      "text": "The solid is a cylinder with a hemisphere on top."
+     },
+     {
+      "text": "Work out its volume. Give your answer to 1 decimal place."
+     }
+    ],
+    "al": [
+     {
+      "text": "Cylinder: π × 3² × 10 = 90π",
+      "final": false
+     },
+     {
+      "text": "Hemisphere: $\\dfrac{1}{2} \\times \\dfrac{4}{3} \\times \\pi \\times 3^{3} = 18\\pi$",
+      "final": false,
+      "img": "math/d6140637df.png",
+      "w": 1093,
+      "h": 175
+     },
+     {
+      "text": "Total = 108π",
+      "final": false
+     },
+     {
+      "text": "339.3 cm³",
+      "final": true
+     }
+    ],
+    "figwh": [
+     547,
+     628
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Melt and recast",
+    "ws": "Q27–29",
+    "q": [
+     "A solid metal sphere has radius 6 cm.",
+     "It is melted down and recast as a cylinder of radius 4 cm.",
+     "Work out the height of the cylinder."
+    ],
+    "a": [
+     "Sphere: $\\dfrac{4}{3} \\times \\pi \\times 6^{3} = 288\\pi$",
+     "Cylinder: π × 4² × h = 16πh",
+     "16πh = 288π",
+     "!h = 18 cm"
+    ],
+    "note": "The volume stays the same. Set the two volume expressions equal: the π's cancel.",
+    "ql": [
+     {
+      "text": "A solid metal sphere has radius 6 cm."
+     },
+     {
+      "text": "It is melted down and recast as a cylinder of radius 4 cm."
+     },
+     {
+      "text": "Work out the height of the cylinder."
+     }
+    ],
+    "al": [
+     {
+      "text": "Sphere: $\\dfrac{4}{3} \\times \\pi \\times 6^{3} = 288\\pi$",
+      "final": false,
+      "img": "math/a721c61e62.png",
+      "w": 841,
+      "h": 175
+     },
+     {
+      "text": "Cylinder: π × 4² × h = 16πh",
+      "final": false
+     },
+     {
+      "text": "16πh = 288π",
+      "final": false
+     },
+     {
+      "text": "h = 18 cm",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 21,
+  "sittings": 14,
+  "p1": false
+ },
+ "23": {
+  "name": "Direct & inverse proportion",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Direct proportion",
+    "ws": "Q1–2, 4, 7, 9",
+    "q": [
+     "7 notebooks cost £9.45.",
+     "Work out the cost of 12 notebooks."
+    ],
+    "a": [
+     "1 notebook: 9.45 ÷ 7 = £1.35",
+     "!12 notebooks: 12 × 1.35 = £16.20"
+    ],
+    "note": "Find the cost of one (the unitary method), then multiply.",
+    "ql": [
+     {
+      "text": "7 notebooks cost £9.45."
+     },
+     {
+      "text": "Work out the cost of 12 notebooks."
+     }
+    ],
+    "al": [
+     {
+      "text": "1 notebook: 9.45 ÷ 7 = £1.35",
+      "final": false
+     },
+     {
+      "text": "12 notebooks: 12 × 1.35 = £16.20",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Inverse proportion",
+    "ws": "Q3, 5, 8, 10, 12",
+    "q": [
+     "5 workers take 12 days to build a wall.",
+     "How long would 6 workers take, working at the same rate?"
+    ],
+    "a": [
+     "Total work: 5 × 12 = 60 worker-days",
+     "!60 ÷ 6 = 10 days"
+    ],
+    "note": "More workers means less time. Multiply to find the total, then divide.",
+    "ql": [
+     {
+      "text": "5 workers take 12 days to build a wall."
+     },
+     {
+      "text": "How long would 6 workers take, working at the same rate?"
+     }
+    ],
+    "al": [
+     {
+      "text": "Total work: 5 × 12 = 60 worker-days",
+      "final": false
+     },
+     {
+      "text": "60 ÷ 6 = 10 days",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Proportion with squares",
+    "ws": "Q13, 16, 21, 24",
+    "q": [
+     "$y \\propto x^{2}$",
+     "y = 48 when x = 4",
+     "Work out y when x = 7."
+    ],
+    "a": [
+     "y = kx²",
+     "48 = k × 16, so k = 3",
+     "y = 3x²",
+     "!y = 3 × 49 = 147"
+    ],
+    "note": "Write the equation with k, find k, rewrite the equation, then use it.",
+    "ql": [
+     {
+      "text": "$y \\propto x^{2}$",
+      "img": "math/5dc5374a25.png",
+      "w": 212,
+      "h": 98
+     },
+     {
+      "text": "y = 48 when x = 4"
+     },
+     {
+      "text": "Work out y when x = 7."
+     }
+    ],
+    "al": [
+     {
+      "text": "y = kx²",
+      "final": false
+     },
+     {
+      "text": "48 = k × 16, so k = 3",
+      "final": false
+     },
+     {
+      "text": "y = 3x²",
+      "final": false
+     },
+     {
+      "text": "y = 3 × 49 = 147",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Inverse square proportion",
+    "ws": "Q15, 17–18",
+    "q": [
+     "F is inversely proportional to the square of d.",
+     "F = 18 when d = 2",
+     "Work out the positive value of d when F = 2."
+    ],
+    "a": [
+     "$F = \\dfrac{k}{d^{2}}$, so $18 = \\dfrac{k}{4}$",
+     "k = 72",
+     "$2 = \\dfrac{72}{d^{2}}$, so $d^{2} = 36$",
+     "!d = 6"
+    ],
+    "note": "Inversely proportional means k goes on top and the variable goes underneath.",
+    "ql": [
+     {
+      "text": "F is inversely proportional to the square of d."
+     },
+     {
+      "text": "F = 18 when d = 2"
+     },
+     {
+      "text": "Work out the positive value of d when F = 2."
+     }
+    ],
+    "al": [
+     {
+      "text": "$F = \\dfrac{k}{d^{2}}$, so $18 = \\dfrac{k}{4}$",
+      "final": false,
+      "img": "math/450a83d511.png",
+      "w": 549,
+      "h": 185
+     },
+     {
+      "text": "k = 72",
+      "final": false
+     },
+     {
+      "text": "$2 = \\dfrac{72}{d^{2}}$, so $d^{2} = 36$",
+      "final": false,
+      "img": "math/f257744180.png",
+      "w": 585,
+      "h": 181
+     },
+     {
+      "text": "d = 6",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Percentage change",
+    "ws": "Q22–23, 29–30, 36",
+    "q": [
+     "$y \\propto x^{3}$",
+     "x increases by 50%.",
+     "Work out the percentage increase in y."
+    ],
+    "a": [
+     "x is multiplied by 1.5",
+     "y is multiplied by 1.5³ = 3.375",
+     "!y increases by 237.5%"
+    ],
+    "note": "Use a multiplier. 3.375 means 337.5% of the original, which is an increase of 237.5%.",
+    "ql": [
+     {
+      "text": "$y \\propto x^{3}$",
+      "img": "math/8bdbe0ad84.png",
+      "w": 212,
+      "h": 98
+     },
+     {
+      "text": "x increases by 50%."
+     },
+     {
+      "text": "Work out the percentage increase in y."
+     }
+    ],
+    "al": [
+     {
+      "text": "x is multiplied by 1.5",
+      "final": false
+     },
+     {
+      "text": "y is multiplied by 1.5³ = 3.375",
+      "final": false
+     },
+     {
+      "text": "y increases by 237.5%",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Proportion with roots",
+    "ws": "Q19, 27, 35",
+    "q": [
+     "y is directly proportional to the square root of x.",
+     "y = 12 when x = 16",
+     "Work out x when y = 21."
+    ],
+    "a": [
+     "y = k√x, so 12 = k × 4",
+     "k = 3",
+     "21 = 3√x, so √x = 7",
+     "!x = 49"
+    ],
+    "note": "Same method as before. To undo a square root at the end, square both sides.",
+    "ql": [
+     {
+      "text": "y is directly proportional to the square root of x."
+     },
+     {
+      "text": "y = 12 when x = 16"
+     },
+     {
+      "text": "Work out x when y = 21."
+     }
+    ],
+    "al": [
+     {
+      "text": "y = k√x, so 12 = k × 4",
+      "final": false
+     },
+     {
+      "text": "k = 3",
+      "final": false
+     },
+     {
+      "text": "21 = 3√x, so √x = 7",
+      "final": false
+     },
+     {
+      "text": "x = 49",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 21,
+  "sittings": 14,
+  "p1": false
+ },
+ "24": {
+  "name": "Algebraic proof",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Show it is even",
+    "ws": "Q5–7, 11",
+    "q": [
+     "n is an integer.",
+     "Show that 4(n + 3) + 2(n − 1) is always even."
+    ],
+    "a": [
+     "4n + 12 + 2n − 2",
+     "= 6n + 10",
+     "= 2(3n + 5)",
+     "!2 × an integer, so it is always even"
+    ],
+    "note": "To show 'even', factorise out a 2. Always finish with a sentence.",
+    "ql": [
+     {
+      "text": "n is an integer."
+     },
+     {
+      "text": "Show that 4(n + 3) + 2(n − 1) is always even."
+     }
+    ],
+    "al": [
+     {
+      "text": "4n + 12 + 2n − 2",
+      "final": false
+     },
+     {
+      "text": "= 6n + 10",
+      "final": false
+     },
+     {
+      "text": "= 2(3n + 5)",
+      "final": false
+     },
+     {
+      "text": "2 × an integer, so it is always even",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Consecutive integers",
+    "ws": "Q3, 9",
+    "q": [
+     "Show that the sum of any three consecutive integers is a multiple of 3."
+    ],
+    "a": [
+     "Let the integers be n, n + 1 and n + 2",
+     "n + n + 1 + n + 2 = 3n + 3",
+     "= 3(n + 1)",
+     "!3 × an integer, so a multiple of 3"
+    ],
+    "note": "Consecutive integers: n, n + 1, n + 2. Using numbers only checks examples; it isn't a proof.",
+    "ql": [
+     {
+      "text": "Show that the sum of any three consecutive integers is a multiple of 3."
+     }
+    ],
+    "al": [
+     {
+      "text": "Let the integers be n, n + 1 and n + 2",
+      "final": false
+     },
+     {
+      "text": "n + n + 1 + n + 2 = 3n + 3",
+      "final": false
+     },
+     {
+      "text": "= 3(n + 1)",
+      "final": false
+     },
+     {
+      "text": "3 × an integer, so a multiple of 3",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Even numbers",
+    "ws": "Q13–14, 22",
+    "q": [
+     "Prove that the sum of three consecutive even numbers is a multiple of 6."
+    ],
+    "a": [
+     "Let them be 2n, 2n + 2 and 2n + 4",
+     "2n + 2n + 2 + 2n + 4 = 6n + 6",
+     "= 6(n + 1)",
+     "!6 × an integer, so a multiple of 6"
+    ],
+    "note": "Even: 2n. Odd: 2n + 1. Next even number: add 2.",
+    "ql": [
+     {
+      "text": "Prove that the sum of three consecutive even numbers is a multiple of 6."
+     }
+    ],
+    "al": [
+     {
+      "text": "Let them be 2n, 2n + 2 and 2n + 4",
+      "final": false
+     },
+     {
+      "text": "2n + 2n + 2 + 2n + 4 = 6n + 6",
+      "final": false
+     },
+     {
+      "text": "= 6(n + 1)",
+      "final": false
+     },
+     {
+      "text": "6 × an integer, so a multiple of 6",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Expand, then factorise",
+    "ws": "Q15–16, 19",
+    "q": [
+     "Prove that (n + 6)² − (n + 2)² is a multiple of 8 for all integers n."
+    ],
+    "a": [
+     "n² + 12n + 36 − (n² + 4n + 4)",
+     "= 8n + 32",
+     "= 8(n + 4)",
+     "!8 × an integer, so a multiple of 8"
+    ],
+    "note": "Bracket the second square before subtracting. Then factorise to show the multiple.",
+    "ql": [
+     {
+      "text": "Prove that (n + 6)² − (n + 2)² is a multiple of 8 for all integers n."
+     }
+    ],
+    "al": [
+     {
+      "text": "n² + 12n + 36 − (n² + 4n + 4)",
+      "final": false
+     },
+     {
+      "text": "= 8n + 32",
+      "final": false
+     },
+     {
+      "text": "= 8(n + 4)",
+      "final": false
+     },
+     {
+      "text": "8 × an integer, so a multiple of 8",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Consecutive odd numbers",
+    "ws": "Q25, 31–32",
+    "q": [
+     "Prove that the difference between the squares of two consecutive odd numbers is a multiple of 8."
+    ],
+    "a": [
+     "Let them be 2n − 1 and 2n + 1",
+     "(2n + 1)² − (2n − 1)²",
+     "= 4n² + 4n + 1 − 4n² + 4n − 1 = 8n",
+     "!8 × an integer, so a multiple of 8"
+    ],
+    "note": "Choose expressions that make the algebra easy: 2n − 1 and 2n + 1 are symmetrical.",
+    "ql": [
+     {
+      "text": "Prove that the difference between the squares of two consecutive odd numbers is a multiple of 8."
+     }
+    ],
+    "al": [
+     {
+      "text": "Let them be 2n − 1 and 2n + 1",
+      "final": false
+     },
+     {
+      "text": "(2n + 1)² − (2n − 1)²",
+      "final": false
+     },
+     {
+      "text": "= 4n² + 4n + 1 − 4n² + 4n − 1 = 8n",
+      "final": false
+     },
+     {
+      "text": "8 × an integer, so a multiple of 8",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Always positive",
+    "ws": "Q29, 34",
+    "q": [
+     "Prove that x² + 8x + 20 > 0 for all values of x."
+    ],
+    "a": [
+     "Complete the square:",
+     "x² + 8x + 20 = (x + 4)² + 4",
+     "(x + 4)² ≥ 0 for all x",
+     "!So (x + 4)² + 4 ≥ 4 > 0"
+    ],
+    "note": "A square is never negative. Completing the square shows the smallest possible value.",
+    "ql": [
+     {
+      "text": "Prove that x² + 8x + 20 > 0 for all values of x."
+     }
+    ],
+    "al": [
+     {
+      "text": "Complete the square:",
+      "final": false
+     },
+     {
+      "text": "x² + 8x + 20 = (x + 4)² + 4",
+      "final": false
+     },
+     {
+      "text": "(x + 4)² ≥ 0 for all x",
+      "final": false
+     },
+     {
+      "text": "So (x + 4)² + 4 ≥ 4 > 0",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 21,
+  "sittings": 14,
+  "p1": false
+ },
+ "25": {
+  "name": "Transformations",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Describing a rotation",
+    "ws": "Q1–6, 10–11",
+    "fig": "h25_rot",
+    "q": [
+     "Describe fully the single transformation that maps shape A onto shape B."
+    ],
+    "a": [
+     "!Rotation",
+     "!90° clockwise",
+     "!about (0, 0)"
+    ],
+    "note": "A rotation needs three things: the word rotation, the angle and direction, and the centre. Use tracing paper to find the centre.",
+    "ql": [
+     {
+      "text": "Describe fully the single transformation that maps shape A onto shape B."
+     }
+    ],
+    "al": [
+     {
+      "text": "Rotation",
+      "final": true
+     },
+     {
+      "text": "90° clockwise",
+      "final": true
+     },
+     {
+      "text": "about (0, 0)",
+      "final": true
+     }
+    ],
+    "figwh": [
+     790,
+     802
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Describing a reflection",
+    "ws": "Q1–6, 8–9",
+    "fig": "h25_ref",
+    "q": [
+     "Describe fully the single transformation that maps shape A onto shape B."
+    ],
+    "a": [
+     "Matching points are equal distances",
+     "either side of x = −1",
+     "!Reflection in the line x = −1"
+    ],
+    "note": "Find the mirror line halfway between matching points. Vertical lines are x = …, horizontal lines are y = …",
+    "ql": [
+     {
+      "text": "Describe fully the single transformation that maps shape A onto shape B."
+     }
+    ],
+    "al": [
+     {
+      "text": "Matching points are equal distances",
+      "final": false
+     },
+     {
+      "text": "either side of x = −1",
+      "final": false
+     },
+     {
+      "text": "Reflection in the line x = −1",
+      "final": true
+     }
+    ],
+    "figwh": [
+     790,
+     802
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Describing an enlargement",
+    "ws": "Q13–18",
+    "fig": "h25_enl",
+    "q": [
+     "Describe fully the single transformation that maps shape A onto shape B."
+    ],
+    "a": [
+     "B's sides are twice as long",
+     "Ray lines through matching corners",
+     "meet at (−1, 0)",
+     "!Enlargement, scale factor 2,",
+     "!centre (−1, 0)"
+    ],
+    "note": "Scale factor = new length ÷ old length. Ray lines through matching vertices meet at the centre.",
+    "ql": [
+     {
+      "text": "Describe fully the single transformation that maps shape A onto shape B."
+     }
+    ],
+    "al": [
+     {
+      "text": "B's sides are twice as long",
+      "final": false
+     },
+     {
+      "text": "Ray lines through matching corners",
+      "final": false
+     },
+     {
+      "text": "meet at (−1, 0)",
+      "final": false
+     },
+     {
+      "text": "Enlargement, scale factor 2,",
+      "final": true
+     },
+     {
+      "text": "centre (−1, 0)",
+      "final": true
+     }
+    ],
+    "figwh": [
+     790,
+     802
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Combined transformations",
+    "ws": "Q21–24",
+    "q": [
+     "A shape is reflected in the x-axis. The image is then reflected in the y-axis.",
+     "Describe fully the single transformation that has the same effect."
+    ],
+    "a": [
+     "(x, y) → (x, −y) → (−x, −y)",
+     "!Rotation of 180° about (0, 0)"
+    ],
+    "note": "Try it on a simple shape, or follow one point. A 180° rotation needs no direction.",
+    "ql": [
+     {
+      "text": "A shape is reflected in the x-axis. The image is then reflected in the y-axis."
+     },
+     {
+      "text": "Describe fully the single transformation that has the same effect."
+     }
+    ],
+    "al": [
+     {
+      "text": "(x, y) → (x, −y) → (−x, −y)",
+      "final": false
+     },
+     {
+      "text": "Rotation of 180° about (0, 0)",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Fractional scale factors",
+    "ws": "Q18, 25",
+    "fig": "h25_half",
+    "q": [
+     "Describe fully the single transformation that maps shape A onto shape B."
+    ],
+    "a": [
+     "B's sides are half as long",
+     "Ray lines meet at (0, 0)",
+     "!Enlargement, scale factor ½,",
+     "!centre (0, 0)"
+    ],
+    "note": "A fractional scale factor still counts as an enlargement, even though the shape gets smaller.",
+    "ql": [
+     {
+      "text": "Describe fully the single transformation that maps shape A onto shape B."
+     }
+    ],
+    "al": [
+     {
+      "text": "B's sides are half as long",
+      "final": false
+     },
+     {
+      "text": "Ray lines meet at (0, 0)",
+      "final": false
+     },
+     {
+      "text": "Enlargement, scale factor ½,",
+      "final": true
+     },
+     {
+      "text": "centre (0, 0)",
+      "final": true
+     }
+    ],
+    "figwh": [
+     790,
+     802
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Negative scale factors",
+    "ws": "Q25–27, 32–33",
+    "fig": "h25_neg",
+    "q": [
+     "Describe fully the single transformation that maps shape A onto shape B."
+    ],
+    "a": [
+     "B is twice as big and upside down",
+     "on the opposite side of the centre",
+     "!Enlargement, scale factor −2,",
+     "!centre (0, 0)"
+    ],
+    "note": "A negative scale factor puts the image on the other side of the centre, rotated 180°.",
+    "ql": [
+     {
+      "text": "Describe fully the single transformation that maps shape A onto shape B."
+     }
+    ],
+    "al": [
+     {
+      "text": "B is twice as big and upside down",
+      "final": false
+     },
+     {
+      "text": "on the opposite side of the centre",
+      "final": false
+     },
+     {
+      "text": "Enlargement, scale factor −2,",
+      "final": true
+     },
+     {
+      "text": "centre (0, 0)",
+      "final": true
+     }
+    ],
+    "figwh": [
+     790,
+     802
+    ]
+   }
+  ],
+  "papers": 21,
+  "sittings": 13,
+  "p1": false
+ },
+ "26": {
+  "name": "Compound interest, growth & decay",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Compound interest",
+    "ws": "Q1–8, 10",
+    "q": [
+     "£400 is invested at 5% compound interest per year.",
+     "Work out its value after 2 years."
+    ],
+    "a": [
+     "Multiplier: 1.05",
+     "400 × 1.05²",
+     "!= £441"
+    ],
+    "note": "Compound interest earns interest on the interest. Amount × multiplier to the power of the number of years.",
+    "ql": [
+     {
+      "text": "£400 is invested at 5% compound interest per year."
+     },
+     {
+      "text": "Work out its value after 2 years."
+     }
+    ],
+    "al": [
+     {
+      "text": "Multiplier: 1.05",
+      "final": false
+     },
+     {
+      "text": "400 × 1.05²",
+      "final": false
+     },
+     {
+      "text": "= £441",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Depreciation",
+    "ws": "Q4, 6, 9, 12",
+    "q": [
+     "A car costs £12 000. It loses 15% of its value each year.",
+     "Work out its value after 3 years."
+    ],
+    "a": [
+     "Multiplier: 1 − 0.15 = 0.85",
+     "12 000 × 0.85³",
+     "!= £7369.50"
+    ],
+    "note": "Decay uses a multiplier less than 1. Money: always give 2 decimal places.",
+    "ql": [
+     {
+      "text": "A car costs £12 000. It loses 15% of its value each year."
+     },
+     {
+      "text": "Work out its value after 3 years."
+     }
+    ],
+    "al": [
+     {
+      "text": "Multiplier: 1 − 0.15 = 0.85",
+      "final": false
+     },
+     {
+      "text": "12 000 × 0.85³",
+      "final": false
+     },
+     {
+      "text": "= £7369.50",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Finding the interest",
+    "ws": "Q13–16, 21",
+    "q": [
+     "£3200 is invested for 6 years at 2.4% compound interest.",
+     "How much interest does it earn?"
+    ],
+    "a": [
+     "3200 × 1.024⁶ = 3689.35…",
+     "!Interest = 3689.35 − 3200 = £489.35"
+    ],
+    "note": "Read the question: the value and the interest are different answers. Subtract the original amount.",
+    "ql": [
+     {
+      "text": "£3200 is invested for 6 years at 2.4% compound interest."
+     },
+     {
+      "text": "How much interest does it earn?"
+     }
+    ],
+    "al": [
+     {
+      "text": "3200 × 1.024⁶ = 3689.35…",
+      "final": false
+     },
+     {
+      "text": "Interest = 3689.35 − 3200 = £489.35",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Compound versus simple",
+    "ws": "Q17, 31",
+    "q": [
+     "£5000 is invested for 4 years.",
+     "Bank A pays 3% compound interest. Bank B pays 3.2% simple interest.",
+     "Which bank pays more interest, and by how much?"
+    ],
+    "a": [
+     "A: 5000 × 1.03⁴ − 5000 = £627.54",
+     "B: 5000 × 0.032 × 4 = £640",
+     "!Bank B, by £12.46"
+    ],
+    "note": "Simple interest is the same every year. Compound isn't always better: it depends on the rates and the time.",
+    "ql": [
+     {
+      "text": "£5000 is invested for 4 years."
+     },
+     {
+      "text": "Bank A pays 3% compound interest. Bank B pays 3.2% simple interest."
+     },
+     {
+      "text": "Which bank pays more interest, and by how much?"
+     }
+    ],
+    "al": [
+     {
+      "text": "A: 5000 × 1.03⁴ − 5000 = £627.54",
+      "final": false
+     },
+     {
+      "text": "B: 5000 × 0.032 × 4 = £640",
+      "final": false
+     },
+     {
+      "text": "Bank B, by £12.46",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "How many years?",
+    "ws": "Q25–26",
+    "q": [
+     "£8000 is invested at 3.5% compound interest per year.",
+     "After how many years will it first be worth more than £10 000?"
+    ],
+    "a": [
+     "6 years: 8000 × 1.035⁶ = £9834.04",
+     "7 years: 8000 × 1.035⁷ = £10 178.23",
+     "!7 years"
+    ],
+    "note": "Trial and improvement, or keep pressing × 1.035 on the calculator. Show the values either side.",
+    "ql": [
+     {
+      "text": "£8000 is invested at 3.5% compound interest per year."
+     },
+     {
+      "text": "After how many years will it first be worth more than £10 000?"
+     }
+    ],
+    "al": [
+     {
+      "text": "6 years: 8000 × 1.035⁶ = £9834.04",
+      "final": false
+     },
+     {
+      "text": "7 years: 8000 × 1.035⁷ = £10 178.23",
+      "final": false
+     },
+     {
+      "text": "7 years",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Working backwards",
+    "ws": "Q27–29, 36",
+    "q": [
+     "An amount is invested at 4% compound interest.",
+     "After 3 years it is worth £6749.18.",
+     "Work out the amount invested."
+    ],
+    "a": [
+     "Original × 1.04³ = 6749.18",
+     "Original = 6749.18 ÷ 1.04³",
+     "!= £6000"
+    ],
+    "note": "Undo the multiplier by dividing. Never subtract 12%: percentages of different amounts don't cancel.",
+    "ql": [
+     {
+      "text": "An amount is invested at 4% compound interest."
+     },
+     {
+      "text": "After 3 years it is worth £6749.18."
+     },
+     {
+      "text": "Work out the amount invested."
+     }
+    ],
+    "al": [
+     {
+      "text": "Original × 1.04³ = 6749.18",
+      "final": false
+     },
+     {
+      "text": "Original = 6749.18 ÷ 1.04³",
+      "final": false
+     },
+     {
+      "text": "= £6000",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 20,
+  "sittings": 15,
+  "p1": false
+ },
+ "27": {
+  "name": "Speed, density & pressure",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Speed with time in hours and minutes",
+    "ws": "Q1–6",
+    "q": [
+     "A car travels 180 km in 2 hours 15 minutes.",
+     "Work out its average speed."
+    ],
+    "a": [
+     "2 hours 15 minutes = 2.25 hours",
+     "!180 ÷ 2.25 = 80 km/h"
+    ],
+    "note": "15 minutes is 0.25 of an hour, not 0.15. Speed = distance ÷ time.",
+    "ql": [
+     {
+      "text": "A car travels 180 km in 2 hours 15 minutes."
+     },
+     {
+      "text": "Work out its average speed."
+     }
+    ],
+    "al": [
+     {
+      "text": "2 hours 15 minutes = 2.25 hours",
+      "final": false
+     },
+     {
+      "text": "180 ÷ 2.25 = 80 km/h",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Density and pressure",
+    "ws": "Q7–12",
+    "q": [
+     "(a) A block has mass 540 g and density 2.7 g/cm³. Work out its volume.",
+     "(b) A force of 150 N acts on an area of 0.6 m². Work out the pressure."
+    ],
+    "a": [
+     "(a) Volume = mass ÷ density",
+     "!540 ÷ 2.7 = 200 cm³",
+     "(b) Pressure = force ÷ area",
+     "!150 ÷ 0.6 = 250 N/m²"
+    ],
+    "note": "Use the formula triangles. The units tell you the formula: g/cm³ means grams ÷ cm³.",
+    "ql": [
+     {
+      "text": "(a) A block has mass 540 g and density 2.7 g/cm³. Work out its volume."
+     },
+     {
+      "text": "(b) A force of 150 N acts on an area of 0.6 m². Work out the pressure."
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) Volume = mass ÷ density",
+      "final": false
+     },
+     {
+      "text": "540 ÷ 2.7 = 200 cm³",
+      "final": true
+     },
+     {
+      "text": "(b) Pressure = force ÷ area",
+      "final": false
+     },
+     {
+      "text": "150 ÷ 0.6 = 250 N/m²",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Converting speed units",
+    "ws": "Q13–18",
+    "q": [
+     "A runner runs 400 m in 64 seconds.",
+     "Work out her average speed in km/h."
+    ],
+    "a": [
+     "400 ÷ 64 = 6.25 m/s",
+     "6.25 × 3600 = 22 500 m per hour",
+     "!= 22.5 km/h"
+    ],
+    "note": "Work in m/s first, then convert: × 3600 gives metres per hour, ÷ 1000 gives km.",
+    "ql": [
+     {
+      "text": "A runner runs 400 m in 64 seconds."
+     },
+     {
+      "text": "Work out her average speed in km/h."
+     }
+    ],
+    "al": [
+     {
+      "text": "400 ÷ 64 = 6.25 m/s",
+      "final": false
+     },
+     {
+      "text": "6.25 × 3600 = 22 500 m per hour",
+      "final": false
+     },
+     {
+      "text": "= 22.5 km/h",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Density with volume",
+    "ws": "Q20–22",
+    "q": [
+     "A metal cuboid is 5 cm by 4 cm by 3 cm.",
+     "The metal has density 8.5 g/cm³.",
+     "Work out the mass of the cuboid in kg."
+    ],
+    "a": [
+     "Volume = 5 × 4 × 3 = 60 cm³",
+     "Mass = 60 × 8.5 = 510 g",
+     "!= 0.51 kg"
+    ],
+    "note": "Find the volume first. Check the units asked for at the end.",
+    "ql": [
+     {
+      "text": "A metal cuboid is 5 cm by 4 cm by 3 cm."
+     },
+     {
+      "text": "The metal has density 8.5 g/cm³."
+     },
+     {
+      "text": "Work out the mass of the cuboid in kg."
+     }
+    ],
+    "al": [
+     {
+      "text": "Volume = 5 × 4 × 3 = 60 cm³",
+      "final": false
+     },
+     {
+      "text": "Mass = 60 × 8.5 = 510 g",
+      "final": false
+     },
+     {
+      "text": "= 0.51 kg",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Average speed for a journey",
+    "ws": "Q25–29",
+    "q": [
+     "Sam drives 60 km at 40 km/h, then 90 km at 60 km/h.",
+     "Work out his average speed for the whole journey."
+    ],
+    "a": [
+     "Time: 60 ÷ 40 = 1.5 h and 90 ÷ 60 = 1.5 h",
+     "Total: 150 km in 3 hours",
+     "!Average speed = 50 km/h"
+    ],
+    "note": "Average speed = total distance ÷ total time. Never average the two speeds.",
+    "ql": [
+     {
+      "text": "Sam drives 60 km at 40 km/h, then 90 km at 60 km/h."
+     },
+     {
+      "text": "Work out his average speed for the whole journey."
+     }
+    ],
+    "al": [
+     {
+      "text": "Time: 60 ÷ 40 = 1.5 h and 90 ÷ 60 = 1.5 h",
+      "final": false
+     },
+     {
+      "text": "Total: 150 km in 3 hours",
+      "final": false
+     },
+     {
+      "text": "Average speed = 50 km/h",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Mixing densities",
+    "ws": "Q22, 33",
+    "q": [
+     "200 cm³ of liquid A (density 1.4 g/cm³) is mixed with 300 cm³ of liquid B (density 0.9 g/cm³).",
+     "Work out the density of the mixture."
+    ],
+    "a": [
+     "Mass A = 200 × 1.4 = 280 g",
+     "Mass B = 300 × 0.9 = 270 g",
+     "Total: 550 g in 500 cm³",
+     "!Density = 1.1 g/cm³"
+    ],
+    "note": "Work out each mass, add the masses and add the volumes, then divide.",
+    "ql": [
+     {
+      "text": "200 cm³ of liquid A (density 1.4 g/cm³) is mixed with 300 cm³ of liquid B (density 0.9 g/cm³)."
+     },
+     {
+      "text": "Work out the density of the mixture."
+     }
+    ],
+    "al": [
+     {
+      "text": "Mass A = 200 × 1.4 = 280 g",
+      "final": false
+     },
+     {
+      "text": "Mass B = 300 × 0.9 = 270 g",
+      "final": false
+     },
+     {
+      "text": "Total: 550 g in 500 cm³",
+      "final": false
+     },
+     {
+      "text": "Density = 1.1 g/cm³",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 20,
+  "sittings": 14,
+  "p1": false
+ },
+ "28": {
+  "name": "Factorising & solving quadratics",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Factorising x² + bx + c",
+    "ws": "Factorising Q3–10",
+    "q": [
+     "Factorise",
+     "(a) x² + 9x + 20",
+     "(b) x² − 3x − 28"
+    ],
+    "a": [
+     "(a) Multiply to 20, add to 9: 4 and 5",
+     "!(x + 4)(x + 5)",
+     "(b) Multiply to −28, add to −3: −7 and 4",
+     "!(x − 7)(x + 4)"
+    ],
+    "note": "Find two numbers that multiply to c and add to b. Check by expanding.",
+    "ql": [
+     {
+      "text": "Factorise"
+     },
+     {
+      "text": "(a) x² + 9x + 20"
+     },
+     {
+      "text": "(b) x² − 3x − 28"
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) Multiply to 20, add to 9: 4 and 5",
+      "final": false
+     },
+     {
+      "text": "(x + 4)(x + 5)",
+      "final": true
+     },
+     {
+      "text": "(b) Multiply to −28, add to −3: −7 and 4",
+      "final": false
+     },
+     {
+      "text": "(x − 7)(x + 4)",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Solving by factorising",
+    "ws": "Solving Q1–12",
+    "q": [
+     "Solve x² − 5x − 24 = 0"
+    ],
+    "a": [
+     "(x − 8)(x + 3) = 0",
+     "x − 8 = 0 or x + 3 = 0",
+     "!x = 8 or x = −3"
+    ],
+    "note": "Factorise, then set each bracket equal to 0. The signs swap: (x + 3) gives x = −3.",
+    "ql": [
+     {
+      "text": "Solve x² − 5x − 24 = 0"
+     }
+    ],
+    "al": [
+     {
+      "text": "(x − 8)(x + 3) = 0",
+      "final": false
+     },
+     {
+      "text": "x − 8 = 0 or x + 3 = 0",
+      "final": false
+     },
+     {
+      "text": "x = 8 or x = −3",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Difference of two squares, common factors",
+    "ws": "Factorising Q13–24",
+    "q": [
+     "Factorise fully",
+     "(a) 25x² − 36",
+     "(b) 3x² − 12x − 36"
+    ],
+    "a": [
+     "!(a) (5x − 6)(5x + 6)",
+     "(b) 3(x² − 4x − 12)",
+     "!3(x − 6)(x + 2)"
+    ],
+    "note": "a² − b² = (a − b)(a + b). 'Fully' means take out any common factor first.",
+    "ql": [
+     {
+      "text": "Factorise fully"
+     },
+     {
+      "text": "(a) 25x² − 36"
+     },
+     {
+      "text": "(b) 3x² − 12x − 36"
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) (5x − 6)(5x + 6)",
+      "final": true
+     },
+     {
+      "text": "(b) 3(x² − 4x − 12)",
+      "final": false
+     },
+     {
+      "text": "3(x − 6)(x + 2)",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "The quadratic formula",
+    "ws": "Solving Q17–21",
+    "q": [
+     "Solve 2x² + 5x − 4 = 0",
+     "Give your answers to 2 decimal places."
+    ],
+    "a": [
+     "a = 2, b = 5, c = −4",
+     "$x = \\dfrac{-5 \\pm \\sqrt{25 + 32}}{4} = \\dfrac{-5 \\pm \\sqrt{57}}{4}$",
+     "!x = 0.64 or x = −3.14"
+    ],
+    "note": "Write down a, b and c with their signs. b² − 4ac: −4 × 2 × −4 = +32.",
+    "ql": [
+     {
+      "text": "Solve 2x² + 5x − 4 = 0"
+     },
+     {
+      "text": "Give your answers to 2 decimal places."
+     }
+    ],
+    "al": [
+     {
+      "text": "a = 2, b = 5, c = −4",
+      "final": false
+     },
+     {
+      "text": "$x = \\dfrac{-5 \\pm \\sqrt{25 + 32}}{4} = \\dfrac{-5 \\pm \\sqrt{57}}{4}$",
+      "final": false,
+      "img": "math/722adde94c.png",
+      "w": 1005,
+      "h": 205
+     },
+     {
+      "text": "x = 0.64 or x = −3.14",
+      "final": true
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Factorising ax² + bx + c",
+    "ws": "Factorising Q25–32, Solving Q13–16",
+    "q": [
+     "(a) Factorise 3x² + 7x − 6",
+     "(b) Hence solve 3x² + 7x − 6 = 0"
+    ],
+    "a": [
+     "(a) ac = −18: 9 and −2 add to 7",
+     "3x² + 9x − 2x − 6 = 3x(x + 3) − 2(x + 3)",
+     "!(3x − 2)(x + 3)",
+     "!(b) $x = \\dfrac{2}{3}$ or x = −3"
+    ],
+    "note": "Multiply a × c, find the pair that adds to b, split the middle term, then factorise in pairs.",
+    "ql": [
+     {
+      "text": "(a) Factorise 3x² + 7x − 6"
+     },
+     {
+      "text": "(b) Hence solve 3x² + 7x − 6 = 0"
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) ac = −18: 9 and −2 add to 7",
+      "final": false
+     },
+     {
+      "text": "3x² + 9x − 2x − 6 = 3x(x + 3) − 2(x + 3)",
+      "final": false
+     },
+     {
+      "text": "(3x − 2)(x + 3)",
+      "final": true
+     },
+     {
+      "text": "(b) $x = \\dfrac{2}{3}$ or x = −3",
+      "final": true,
+      "img": "math/ddef896276.png",
+      "w": 598,
+      "h": 175
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Form and solve a quadratic",
+    "ws": "Solving Q25–27, 33",
+    "q": [
+     "A rectangle is (x + 4) cm long and (x − 1) cm wide.",
+     "Its area is 36 cm².",
+     "Work out the value of x."
+    ],
+    "a": [
+     "(x + 4)(x − 1) = 36",
+     "x² + 3x − 4 = 36, so x² + 3x − 40 = 0",
+     "(x + 8)(x − 5) = 0",
+     "!x = 5 (a length can't be negative)"
+    ],
+    "note": "Rearrange to = 0 before factorising. Reject answers that don't make sense, and check: 9 × 4 = 36.",
+    "ql": [
+     {
+      "text": "A rectangle is (x + 4) cm long and (x − 1) cm wide."
+     },
+     {
+      "text": "Its area is 36 cm²."
+     },
+     {
+      "text": "Work out the value of x."
+     }
+    ],
+    "al": [
+     {
+      "text": "(x + 4)(x − 1) = 36",
+      "final": false
+     },
+     {
+      "text": "x² + 3x − 4 = 36, so x² + 3x − 40 = 0",
+      "final": false
+     },
+     {
+      "text": "(x + 8)(x − 5) = 0",
+      "final": false
+     },
+     {
+      "text": "x = 5 (a length can't be negative)",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 20,
+  "sittings": 13,
+  "p1": false
+ },
+ "29": {
+  "name": "Surds",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Simplifying surds",
+    "ws": "Q1–4, 10",
+    "q": [
+     "No calculator. Simplify",
+     "(a) $\\sqrt{50}$",
+     "(b) $\\sqrt{108}$",
+     "(c) $\\sqrt{3} \\times \\sqrt{15}$"
+    ],
+    "a": [
+     "!(a) $\\sqrt{25 \\times 2} = 5\\sqrt{2}$",
+     "!(b) $\\sqrt{36 \\times 3} = 6\\sqrt{3}$",
+     "!(c) $\\sqrt{45} = 3\\sqrt{5}$"
+    ],
+    "note": "Look for the biggest square factor: 4, 9, 16, 25, 36, 49, …",
+    "ql": [
+     {
+      "text": "No calculator. Simplify"
+     },
+     {
+      "text": "(a) $\\sqrt{50}$",
+      "img": "math/15971575b3.png",
+      "w": 294,
+      "h": 118
+     },
+     {
+      "text": "(b) $\\sqrt{108}$",
+      "img": "math/3eda78ae5e.png",
+      "w": 343,
+      "h": 120
+     },
+     {
+      "text": "(c) $\\sqrt{3} \\times \\sqrt{15}$",
+      "img": "math/90da5921e2.png",
+      "w": 487,
+      "h": 118
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) $\\sqrt{25 \\times 2} = 5\\sqrt{2}$",
+      "final": true,
+      "img": "math/74008cd6af.png",
+      "w": 647,
+      "h": 118
+     },
+     {
+      "text": "(b) $\\sqrt{36 \\times 3} = 6\\sqrt{3}$",
+      "final": true,
+      "img": "math/dda0954819.png",
+      "w": 653,
+      "h": 120
+     },
+     {
+      "text": "(c) $\\sqrt{45} = 3\\sqrt{5}$",
+      "final": true,
+      "img": "math/f61aff1075.png",
+      "w": 530,
+      "h": 117
+     }
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Multiplying and dividing surds",
+    "ws": "Q5–9, 11–12",
+    "q": [
+     "No calculator. Simplify",
+     "(a) $2\\sqrt{5} \\times 3\\sqrt{2}$",
+     "(b) $\\sqrt{75} \\div \\sqrt{3}$"
+    ],
+    "a": [
+     "!(a) $6\\sqrt{10}$",
+     "!(b) $\\sqrt{25} = 5$"
+    ],
+    "note": "Multiply the numbers outside together and the numbers inside together.",
+    "ql": [
+     {
+      "text": "No calculator. Simplify"
+     },
+     {
+      "text": "(a) $2\\sqrt{5} \\times 3\\sqrt{2}$",
+      "img": "math/b11c99a253.png",
+      "w": 534,
+      "h": 118
+     },
+     {
+      "text": "(b) $\\sqrt{75} \\div \\sqrt{3}$",
+      "img": "math/8b952ee882.png",
+      "w": 496,
+      "h": 118
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) $6\\sqrt{10}$",
+      "final": true,
+      "img": "math/b24dbcf849.png",
+      "w": 339,
+      "h": 118
+     },
+     {
+      "text": "(b) $\\sqrt{25} = 5$",
+      "final": true,
+      "img": "math/e6b355a172.png",
+      "w": 411,
+      "h": 118
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Adding and subtracting surds",
+    "ws": "Q13–15, 22",
+    "q": [
+     "No calculator. Simplify",
+     "(a) $\\sqrt{98} + \\sqrt{32}$",
+     "(b) $3\\sqrt{20} - \\sqrt{45}$"
+    ],
+    "a": [
+     "!(a) $7\\sqrt{2} + 4\\sqrt{2} = 11\\sqrt{2}$",
+     "!(b) $6\\sqrt{5} - 3\\sqrt{5} = 3\\sqrt{5}$"
+    ],
+    "note": "Simplify each surd first. You can only add like surds, just like collecting like terms.",
+    "ql": [
+     {
+      "text": "No calculator. Simplify"
+     },
+     {
+      "text": "(a) $\\sqrt{98} + \\sqrt{32}$",
+      "img": "math/f1cae14d02.png",
+      "w": 537,
+      "h": 120
+     },
+     {
+      "text": "(b) $3\\sqrt{20} - \\sqrt{45}$",
+      "img": "math/d39d45e644.png",
+      "w": 580,
+      "h": 118
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) $7\\sqrt{2} + 4\\sqrt{2} = 11\\sqrt{2}$",
+      "final": true,
+      "img": "math/0ecac5659e.png",
+      "w": 819,
+      "h": 118
+     },
+     {
+      "text": "(b) $6\\sqrt{5} - 3\\sqrt{5} = 3\\sqrt{5}$",
+      "final": true,
+      "img": "math/6ab81a33ed.png",
+      "w": 780,
+      "h": 117
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Expanding brackets with surds",
+    "ws": "Q16–20, 23–24",
+    "q": [
+     "No calculator. Expand and simplify",
+     "$(3 + \\sqrt{2})(5 - \\sqrt{2})$"
+    ],
+    "a": [
+     "$15 - 3\\sqrt{2} + 5\\sqrt{2} - 2$",
+     "!$13 + 2\\sqrt{2}$"
+    ],
+    "note": "Four multiplications, as with algebra. √2 × √2 = 2, a whole number.",
+    "ql": [
+     {
+      "text": "No calculator. Expand and simplify"
+     },
+     {
+      "text": "$(3 + \\sqrt{2})(5 - \\sqrt{2})$",
+      "img": "math/4f807a60e0.png",
+      "w": 593,
+      "h": 118
+     }
+    ],
+    "al": [
+     {
+      "text": "$15 - 3\\sqrt{2} + 5\\sqrt{2} - 2$",
+      "final": false,
+      "img": "math/1acbb51909.png",
+      "w": 687,
+      "h": 118
+     },
+     {
+      "text": "$13 + 2\\sqrt{2}$",
+      "final": true,
+      "img": "math/593c48add6.png",
+      "w": 337,
+      "h": 118
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Rationalising the denominator",
+    "ws": "Q25–32",
+    "q": [
+     "Rationalise the denominator and simplify",
+     "(a) $\\dfrac{10}{\\sqrt{5}}$",
+     "(b) $\\dfrac{6}{3 - \\sqrt{3}}$"
+    ],
+    "a": [
+     "!(a) $\\dfrac{10\\sqrt{5}}{5} = 2\\sqrt{5}$",
+     "(b) $\\dfrac{6(3 + \\sqrt{3})}{9 - 3}$",
+     "!$= 3 + \\sqrt{3}$"
+    ],
+    "note": "Single surd: multiply top and bottom by it. Bracket: multiply by the bracket with the sign changed.",
+    "ql": [
+     {
+      "text": "Rationalise the denominator and simplify"
+     },
+     {
+      "text": "(a) $\\dfrac{10}{\\sqrt{5}}$",
+      "img": "math/1e7bd76581.png",
+      "w": 262,
+      "h": 199
+     },
+     {
+      "text": "(b) $\\dfrac{6}{3 - \\sqrt{3}}$",
+      "img": "math/118e249354.png",
+      "w": 376,
+      "h": 202
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) $\\dfrac{10\\sqrt{5}}{5} = 2\\sqrt{5}$",
+      "final": true,
+      "img": "math/ebe41a4e5b.png",
+      "w": 589,
+      "h": 206
+     },
+     {
+      "text": "(b) $\\dfrac{6(3 + \\sqrt{3})}{9 - 3}$",
+      "final": false,
+      "img": "math/bb4088876f.png",
+      "w": 469,
+      "h": 207
+     },
+     {
+      "text": "$= 3 + \\sqrt{3}$",
+      "final": true,
+      "img": "math/b7afc32399.png",
+      "w": 321,
+      "h": 118
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Surds in problems",
+    "ws": "Q33–35",
+    "q": [
+     "A square has an area of 98 cm².",
+     "Work out the length of its diagonal.",
+     "No calculator: show your working."
+    ],
+    "a": [
+     "Side = $\\sqrt{98} = 7\\sqrt{2}$ cm",
+     "Diagonal² = 98 + 98 = 196",
+     "!Diagonal = 14 cm"
+    ],
+    "note": "Keep surds exact. The answer can come out as a whole number.",
+    "ql": [
+     {
+      "text": "A square has an area of 98 cm²."
+     },
+     {
+      "text": "Work out the length of its diagonal."
+     },
+     {
+      "text": "No calculator: show your working."
+     }
+    ],
+    "al": [
+     {
+      "text": "Side = $\\sqrt{98} = 7\\sqrt{2}$ cm",
+      "final": false,
+      "img": "math/6854eb0447.png",
+      "w": 770,
+      "h": 120
+     },
+     {
+      "text": "Diagonal² = 98 + 98 = 196",
+      "final": false
+     },
+     {
+      "text": "Diagonal = 14 cm",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 18,
+  "sittings": 15,
+  "p1": true
+ },
+ "30": {
+  "name": "Standard form",
+  "ex": [
+   {
+    "level": "Good",
+    "skill": "Converting to and from standard form",
+    "ws": "Q1–12",
+    "q": [
+     "(a) Write 0.000 63 in standard form.",
+     "(b) Write $7.05 \\times 10^{5}$ as an ordinary number.",
+     "(c) Write $42 \\times 10^{3}$ in standard form."
+    ],
+    "a": [
+     "!(a) $6.3 \\times 10^{-4}$",
+     "!(b) 705 000",
+     "!(c) $4.2 \\times 10^{4}$"
+    ],
+    "note": "The first number must be at least 1 and less than 10. Small numbers have negative powers.",
+    "ql": [
+     {
+      "text": "(a) Write 0.000 63 in standard form."
+     },
+     {
+      "text": "(b) Write $7.05 \\times 10^{5}$ as an ordinary number.",
+      "img": "math/7c6310d827.png",
+      "w": 1476,
+      "h": 98
+     },
+     {
+      "text": "(c) Write $42 \\times 10^{3}$ in standard form.",
+      "img": "math/fa7428d0e4.png",
+      "w": 1203,
+      "h": 98
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) $6.3 \\times 10^{-4}$",
+      "final": true,
+      "img": "math/d994b3ff39.png",
+      "w": 444,
+      "h": 98
+     },
+     {
+      "text": "(b) 705 000",
+      "final": true
+     },
+     {
+      "text": "(c) $4.2 \\times 10^{4}$",
+      "final": true,
+      "img": "math/b3992ba1a2.png",
+      "w": 408,
+      "h": 98
+     }
+    ]
+   },
+   {
+    "level": "Good",
+    "skill": "Ordering numbers",
+    "ws": "Q13–14",
+    "q": [
+     "Write these numbers in order, smallest first.",
+     "$4.2 \\times 10^{-3}$   $3.9 \\times 10^{-2}$   $5 \\times 10^{-3}$   $4.05 \\times 10^{-3}$"
+    ],
+    "a": [
+     "Compare powers first, then numbers",
+     "!$4.05 \\times 10^{-3}$, $4.2 \\times 10^{-3}$,",
+     "!$5 \\times 10^{-3}$, $3.9 \\times 10^{-2}$"
+    ],
+    "note": "10⁻² is bigger than 10⁻³. With the same power, compare the front numbers.",
+    "ql": [
+     {
+      "text": "Write these numbers in order, smallest first."
+     },
+     {
+      "text": "$4.2 \\times 10^{-3}$   $3.9 \\times 10^{-2}$   $5 \\times 10^{-3}$   $4.05 \\times 10^{-3}$",
+      "img": "math/37d5d5725c.png",
+      "w": 1438,
+      "h": 98
+     }
+    ],
+    "al": [
+     {
+      "text": "Compare powers first, then numbers",
+      "final": false
+     },
+     {
+      "text": "$4.05 \\times 10^{-3}$, $4.2 \\times 10^{-3}$,",
+      "final": true,
+      "img": "math/160d41abc7.png",
+      "w": 755,
+      "h": 98
+     },
+     {
+      "text": "$5 \\times 10^{-3}$, $3.9 \\times 10^{-2}$",
+      "final": true,
+      "img": "math/20771a01dd.png",
+      "w": 628,
+      "h": 98
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Multiplying and dividing",
+    "ws": "Q15–20",
+    "q": [
+     "No calculator. Give each answer in standard form.",
+     "(a) $(4 \\times 10^{5}) \\times (6 \\times 10^{3})$",
+     "(b) $(9 \\times 10^{4}) \\div (3 \\times 10^{-2})$"
+    ],
+    "a": [
+     "(a) $24 \\times 10^{8}$",
+     "!$= 2.4 \\times 10^{9}$",
+     "!(b) $3 \\times 10^{6}$"
+    ],
+    "note": "Multiply the numbers, add the powers. Then fix it if the front number isn't between 1 and 10.",
+    "ql": [
+     {
+      "text": "No calculator. Give each answer in standard form."
+     },
+     {
+      "text": "(a) $(4 \\times 10^{5}) \\times (6 \\times 10^{3})$",
+      "img": "math/c9e03a8e4a.png",
+      "w": 744,
+      "h": 98
+     },
+     {
+      "text": "(b) $(9 \\times 10^{4}) \\div (3 \\times 10^{-2})$",
+      "img": "math/be0c0352ef.png",
+      "w": 777,
+      "h": 98
+     }
+    ],
+    "al": [
+     {
+      "text": "(a) $24 \\times 10^{8}$",
+      "final": false,
+      "img": "math/1b1992684a.png",
+      "w": 391,
+      "h": 100
+     },
+     {
+      "text": "$= 2.4 \\times 10^{9}$",
+      "final": true,
+      "img": "math/d8ff892aed.png",
+      "w": 370,
+      "h": 98
+     },
+     {
+      "text": "(b) $3 \\times 10^{6}$",
+      "final": true,
+      "img": "math/8f15d16f31.png",
+      "w": 355,
+      "h": 100
+     }
+    ]
+   },
+   {
+    "level": "Great",
+    "skill": "Adding in standard form",
+    "ws": "Q21–22, 35",
+    "q": [
+     "No calculator. Give your answer in standard form.",
+     "$5.2 \\times 10^{4} + 3 \\times 10^{3}$"
+    ],
+    "a": [
+     "52 000 + 3000 = 55 000",
+     "!$5.5 \\times 10^{4}$"
+    ],
+    "note": "You can't add the powers. Convert to ordinary numbers (or the same power) first.",
+    "ql": [
+     {
+      "text": "No calculator. Give your answer in standard form."
+     },
+     {
+      "text": "$5.2 \\times 10^{4} + 3 \\times 10^{3}$",
+      "img": "math/b78d079bf2.png",
+      "w": 597,
+      "h": 98
+     }
+    ],
+    "al": [
+     {
+      "text": "52 000 + 3000 = 55 000",
+      "final": false
+     },
+     {
+      "text": "$5.5 \\times 10^{4}$",
+      "final": true,
+      "img": "math/3f52f17644.png",
+      "w": 303,
+      "h": 98
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Standard form problems",
+    "ws": "Q27–29, 34",
+    "q": [
+     "A grain of rice has a mass of $2.5 \\times 10^{-2}$ g.",
+     "How many grains of rice are in a 5 kg bag?",
+     "Give your answer in standard form."
+    ],
+    "a": [
+     "5 kg = 5000 g",
+     "$5000 \\div (2.5 \\times 10^{-2}) = 200\\,000$",
+     "!$2 \\times 10^{5}$ grains"
+    ],
+    "note": "Convert the units first, then divide. Check: a small mass means lots of grains.",
+    "ql": [
+     {
+      "text": "A grain of rice has a mass of $2.5 \\times 10^{-2}$ g.",
+      "img": "math/76fd70acb6.png",
+      "w": 1372,
+      "h": 98
+     },
+     {
+      "text": "How many grains of rice are in a 5 kg bag?"
+     },
+     {
+      "text": "Give your answer in standard form."
+     }
+    ],
+    "al": [
+     {
+      "text": "5 kg = 5000 g",
+      "final": false
+     },
+     {
+      "text": "$5000 \\div (2.5 \\times 10^{-2}) = 200\\,000$",
+      "final": false,
+      "img": "math/ddc9a4a847.png",
+      "w": 951,
+      "h": 98
+     },
+     {
+      "text": "$2 \\times 10^{5}$ grains",
+      "final": true,
+      "img": "math/c77cd18ef5.png",
+      "w": 467,
+      "h": 98
+     }
+    ]
+   },
+   {
+    "level": "Killer",
+    "skill": "Unknown powers",
+    "ws": "Q32–33",
+    "q": [
+     "$(6 \\times 10^{n}) \\div (1.5 \\times 10^{4}) = 4 \\times 10^{7}$",
+     "Work out the value of n."
+    ],
+    "a": [
+     "$6 \\div 1.5 = 4$, so $10^{n - 4} = 10^{7}$",
+     "n − 4 = 7",
+     "!n = 11"
+    ],
+    "note": "Deal with the numbers and the powers of 10 separately.",
+    "ql": [
+     {
+      "text": "$(6 \\times 10^{n}) \\div (1.5 \\times 10^{4}) = 4 \\times 10^{7}$",
+      "img": "math/d3b56262e3.png",
+      "w": 993,
+      "h": 98
+     },
+     {
+      "text": "Work out the value of n."
+     }
+    ],
+    "al": [
+     {
+      "text": "$6 \\div 1.5 = 4$, so $10^{n - 4} = 10^{7}$",
+      "final": false,
+      "img": "math/ff195f5f93.png",
+      "w": 852,
+      "h": 98
+     },
+     {
+      "text": "n − 4 = 7",
+      "final": false
+     },
+     {
+      "text": "n = 11",
+      "final": true
+     }
+    ]
+   }
+  ],
+  "papers": 18,
+  "sittings": 14,
+  "p1": false
+ }
+}

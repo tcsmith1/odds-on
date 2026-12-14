@@ -1,0 +1,765 @@
+[
+ {
+  "skill": "prob",
+  "name": "Probability",
+  "papers": 45,
+  "sit": 15,
+  "p1": 15
+ },
+ {
+  "skill": "ratio_combine",
+  "name": "Combining & changing ratios",
+  "papers": 37,
+  "sit": 15,
+  "p1": 13
+ },
+ {
+  "skill": "line_mxc",
+  "name": "y = mx + c",
+  "papers": 36,
+  "sit": 15,
+  "p1": 11
+ },
+ {
+  "skill": "pct_change",
+  "name": "% of amounts & % change",
+  "papers": 36,
+  "sit": 15,
+  "p1": 10
+ },
+ {
+  "skill": "expand_double",
+  "name": "Expanding single & double",
+  "papers": 32,
+  "sit": 14,
+  "p1": 9
+ },
+ {
+  "skill": "units",
+  "name": "Unit conversions",
+  "papers": 30,
+  "sit": 15,
+  "p1": 4
+ },
+ {
+  "skill": "solve_lin",
+  "name": "Linear equations",
+  "papers": 30,
+  "sit": 15,
+  "p1": 11
+ },
+ {
+  "skill": "angles",
+  "name": "Angle facts",
+  "papers": 30,
+  "sit": 15,
+  "p1": 9
+ },
+ {
+  "skill": "area_perim",
+  "name": "Area & perimeter",
+  "papers": 29,
+  "sit": 14,
+  "p1": 9
+ },
+ {
+  "skill": "idx_laws",
+  "name": "Index laws",
+  "papers": 28,
+  "sit": 15,
+  "p1": 14
+ },
+ {
+  "skill": "frac_arith",
+  "name": "Fraction arithmetic",
+  "papers": 28,
+  "sit": 15,
+  "p1": 14
+ },
+ {
+  "skill": "ratio_share",
+  "name": "Sharing in a ratio",
+  "papers": 27,
+  "sit": 15,
+  "p1": 10
+ },
+ {
+  "skill": "graph_sketch",
+  "name": "Recognising graph shapes",
+  "papers": 27,
+  "sit": 15,
+  "p1": 9
+ },
+ {
+  "skill": "bounds_ei",
+  "name": "Error intervals",
+  "papers": 25,
+  "sit": 15,
+  "p1": 3
+ },
+ {
+  "skill": "venn",
+  "name": "Venn diagrams",
+  "papers": 24,
+  "sit": 15,
+  "p1": 11
+ },
+ {
+  "skill": "idx_negfrac",
+  "name": "Negative & fractional indices",
+  "papers": 23,
+  "sit": 15,
+  "p1": 13
+ },
+ {
+  "skill": "ineq",
+  "name": "Linear inequalities",
+  "papers": 23,
+  "sit": 15,
+  "p1": 11
+ },
+ {
+  "skill": "pythag",
+  "name": "Pythagoras",
+  "papers": 23,
+  "sit": 15,
+  "p1": 1
+ },
+ {
+  "skill": "circle_th",
+  "name": "Circle theorems",
+  "papers": 22,
+  "sit": 15,
+  "p1": 9
+ },
+ {
+  "skill": "functions",
+  "name": "Functions",
+  "papers": 22,
+  "sit": 15,
+  "p1": 4
+ },
+ {
+  "skill": "vol_prism",
+  "name": "Volume: prisms & cylinders",
+  "papers": 21,
+  "sit": 14,
+  "p1": 6
+ },
+ {
+  "skill": "trig_right",
+  "name": "SOHCAHTOA",
+  "papers": 21,
+  "sit": 14,
+  "p1": 5
+ },
+ {
+  "skill": "prop_eq",
+  "name": "Proportion equations",
+  "papers": 21,
+  "sit": 14,
+  "p1": 4
+ },
+ {
+  "skill": "alg_proof",
+  "name": "Algebraic proof",
+  "papers": 21,
+  "sit": 14,
+  "p1": 4
+ },
+ {
+  "skill": "transform",
+  "name": "Rotate, reflect, translate",
+  "papers": 21,
+  "sit": 13,
+  "p1": 8
+ },
+ {
+  "skill": "compound",
+  "name": "Compound interest & decay",
+  "papers": 20,
+  "sit": 15,
+  "p1": 1
+ },
+ {
+  "skill": "density_pressure",
+  "name": "Density & pressure",
+  "papers": 20,
+  "sit": 14,
+  "p1": 3
+ },
+ {
+  "skill": "speed",
+  "name": "Speed, distance, time",
+  "papers": 20,
+  "sit": 13,
+  "p1": 3
+ },
+ {
+  "skill": "quad_factor",
+  "name": "Quadratics: solve by factorising",
+  "papers": 20,
+  "sit": 13,
+  "p1": 7
+ },
+ {
+  "skill": "rel_freq",
+  "name": "Relative frequency",
+  "papers": 19,
+  "sit": 13,
+  "p1": 2
+ },
+ {
+  "skill": "surd_simp",
+  "name": "Simplifying & expanding surds",
+  "papers": 18,
+  "sit": 15,
+  "p1": 15
+ },
+ {
+  "skill": "stdform",
+  "name": "Standard form",
+  "papers": 18,
+  "sit": 14,
+  "p1": 10
+ },
+ {
+  "skill": "one_of_another",
+  "name": "One amount of another",
+  "papers": 18,
+  "sit": 14,
+  "p1": 6
+ },
+ {
+  "skill": "seq_linear",
+  "name": "Linear sequences",
+  "papers": 18,
+  "sit": 13,
+  "p1": 6
+ },
+ {
+  "skill": "algfrac_add",
+  "name": "Algebraic fractions: add & solve",
+  "papers": 18,
+  "sit": 13,
+  "p1": 7
+ },
+ {
+  "skill": "estim",
+  "name": "Estimation",
+  "papers": 18,
+  "sit": 12,
+  "p1": 10
+ },
+ {
+  "skill": "primes_pfd",
+  "name": "Prime factor decomposition",
+  "papers": 17,
+  "sit": 13,
+  "p1": 4
+ },
+ {
+  "skill": "avg_table",
+  "name": "Averages from tables",
+  "papers": 17,
+  "sit": 13,
+  "p1": 3
+ },
+ {
+  "skill": "graph_trans",
+  "name": "Graph transformations",
+  "papers": 17,
+  "sit": 13,
+  "p1": 7
+ },
+ {
+  "skill": "identities",
+  "name": "Identities & equivalence (\u2261)",
+  "papers": 17,
+  "sit": 13,
+  "p1": 8
+ },
+ {
+  "skill": "bounds_calc",
+  "name": "Calculating with bounds",
+  "papers": 17,
+  "sit": 13,
+  "p1": 2
+ },
+ {
+  "skill": "fdp_convert",
+  "name": "Fractions, decimals & %",
+  "papers": 17,
+  "sit": 11,
+  "p1": 7
+ },
+ {
+  "skill": "vol_cone",
+  "name": "Cones, pyramids & spheres",
+  "papers": 16,
+  "sit": 14,
+  "p1": 4
+ },
+ {
+  "skill": "simul",
+  "name": "Simultaneous equations",
+  "papers": 16,
+  "sit": 14,
+  "p1": 11
+ },
+ {
+  "skill": "avg_list",
+  "name": "Mean, median & range problems",
+  "papers": 16,
+  "sit": 14,
+  "p1": 5
+ },
+ {
+  "skill": "tree",
+  "name": "Tree diagrams",
+  "papers": 16,
+  "sit": 13,
+  "p1": 6
+ },
+ {
+  "skill": "circ_area",
+  "name": "Circumference & area of circles",
+  "papers": 16,
+  "sit": 13,
+  "p1": 10
+ },
+ {
+  "skill": "quad_formula",
+  "name": "Quadratics: the formula",
+  "papers": 16,
+  "sit": 11,
+  "p1": 5
+ },
+ {
+  "skill": "counting",
+  "name": "Counting (product rule)",
+  "papers": 15,
+  "sit": 14,
+  "p1": 2
+ },
+ {
+  "skill": "circle_eq",
+  "name": "Equation of a circle",
+  "papers": 15,
+  "sit": 13,
+  "p1": 5
+ },
+ {
+  "skill": "recur_convert",
+  "name": "Recurring decimals (incl. proof)",
+  "papers": 15,
+  "sit": 13,
+  "p1": 11
+ },
+ {
+  "skill": "complete_sq",
+  "name": "Completing the square",
+  "papers": 15,
+  "sit": 13,
+  "p1": 7
+ },
+ {
+  "skill": "algfrac_simp",
+  "name": "Algebraic fractions: simplify",
+  "papers": 15,
+  "sit": 9,
+  "p1": 6
+ },
+ {
+  "skill": "histograms",
+  "name": "Histograms",
+  "papers": 14,
+  "sit": 14,
+  "p1": 1
+ },
+ {
+  "skill": "cum_freq",
+  "name": "Cumulative frequency",
+  "papers": 14,
+  "sit": 13,
+  "p1": 7
+ },
+ {
+  "skill": "arc_sector",
+  "name": "Arc length & sector area",
+  "papers": 14,
+  "sit": 12,
+  "p1": 8
+ },
+ {
+  "skill": "prop_word",
+  "name": "Proportion word problems",
+  "papers": 14,
+  "sit": 12,
+  "p1": 7
+ },
+ {
+  "skill": "pct_reverse",
+  "name": "Reverse percentages",
+  "papers": 14,
+  "sit": 12,
+  "p1": 1
+ },
+ {
+  "skill": "polygons",
+  "name": "Angles in polygons",
+  "papers": 14,
+  "sit": 11,
+  "p1": 4
+ },
+ {
+  "skill": "rearrange_once",
+  "name": "Rearranging: subject once",
+  "papers": 14,
+  "sit": 11,
+  "p1": 1
+ },
+ {
+  "skill": "rg_dt",
+  "name": "Distance-time & real-life graphs",
+  "papers": 14,
+  "sit": 11,
+  "p1": 3
+ },
+ {
+  "skill": "box_plots",
+  "name": "Box plots",
+  "papers": 13,
+  "sit": 13,
+  "p1": 5
+ },
+ {
+  "skill": "sim_areavol",
+  "name": "Similar: area & volume",
+  "papers": 13,
+  "sit": 12,
+  "p1": 5
+ },
+ {
+  "skill": "vec_column",
+  "name": "Column vectors",
+  "papers": 13,
+  "sit": 12,
+  "p1": 7
+ },
+ {
+  "skill": "shape_props",
+  "name": "Properties of shapes",
+  "papers": 13,
+  "sit": 11,
+  "p1": 5
+ },
+ {
+  "skill": "seq_geo",
+  "name": "Geometric & special sequences",
+  "papers": 13,
+  "sit": 10,
+  "p1": 7
+ },
+ {
+  "skill": "rg_vt",
+  "name": "Velocity-time graphs",
+  "papers": 12,
+  "sit": 12,
+  "p1": 2
+ },
+ {
+  "skill": "exact_trig",
+  "name": "Exact trig values",
+  "papers": 12,
+  "sit": 12,
+  "p1": 12
+ },
+ {
+  "skill": "line_parperp",
+  "name": "Parallel & perpendicular lines",
+  "papers": 12,
+  "sit": 11,
+  "p1": 4
+ },
+ {
+  "skill": "vec_proof",
+  "name": "Vector proofs",
+  "papers": 12,
+  "sit": 11,
+  "p1": 3
+ },
+ {
+  "skill": "congruence",
+  "name": "Congruence",
+  "papers": 12,
+  "sit": 10,
+  "p1": 4
+ },
+ {
+  "skill": "hcf_lcm",
+  "name": "HCF & LCM",
+  "papers": 11,
+  "sit": 11,
+  "p1": 1
+ },
+ {
+  "skill": "trig_graphs",
+  "name": "Trig graphs",
+  "papers": 11,
+  "sit": 10,
+  "p1": 8
+ },
+ {
+  "skill": "sine_rule",
+  "name": "Sine rule",
+  "papers": 11,
+  "sit": 10,
+  "p1": 2
+ },
+ {
+  "skill": "seq_quad",
+  "name": "Quadratic sequences",
+  "papers": 11,
+  "sit": 10,
+  "p1": 2
+ },
+ {
+  "skill": "without_rep",
+  "name": "Without replacement",
+  "papers": 11,
+  "sit": 10,
+  "p1": 3
+ },
+ {
+  "skill": "iteration",
+  "name": "Iteration",
+  "papers": 10,
+  "sit": 10,
+  "p1": 1
+ },
+ {
+  "skill": "graph_plot",
+  "name": "Plotting curves from a table",
+  "papers": 10,
+  "sit": 9,
+  "p1": 3
+ },
+ {
+  "skill": "loci",
+  "name": "Loci & constructions",
+  "papers": 9,
+  "sit": 9,
+  "p1": 3
+ },
+ {
+  "skill": "cosine_rule",
+  "name": "Cosine rule",
+  "papers": 9,
+  "sit": 9,
+  "p1": 1
+ },
+ {
+  "skill": "bearings",
+  "name": "Bearings",
+  "papers": 9,
+  "sit": 9,
+  "p1": 0
+ },
+ {
+  "skill": "bestbuy",
+  "name": "Best buys & money",
+  "papers": 9,
+  "sit": 8,
+  "p1": 1
+ },
+ {
+  "skill": "enlarge",
+  "name": "Enlargement",
+  "papers": 9,
+  "sit": 8,
+  "p1": 4
+ },
+ {
+  "skill": "scale_draw",
+  "name": "Scale drawings & maps",
+  "papers": 9,
+  "sit": 8,
+  "p1": 0
+ },
+ {
+  "skill": "quad_ineq",
+  "name": "Quadratic inequalities",
+  "papers": 9,
+  "sit": 7,
+  "p1": 2
+ },
+ {
+  "skill": "expand_triple",
+  "name": "Expanding triple brackets",
+  "papers": 8,
+  "sit": 8,
+  "p1": 4
+ },
+ {
+  "skill": "pie_charts",
+  "name": "Pie charts",
+  "papers": 8,
+  "sit": 8,
+  "p1": 1
+ },
+ {
+  "skill": "trig_3d",
+  "name": "3D Pythagoras & trig",
+  "papers": 8,
+  "sit": 8,
+  "p1": 0
+ },
+ {
+  "skill": "graph_ineq",
+  "name": "Graphical inequalities",
+  "papers": 8,
+  "sit": 7,
+  "p1": 3
+ },
+ {
+  "skill": "fact_quad_a",
+  "name": "Factorising ax\u00b2 + bx + c",
+  "papers": 8,
+  "sit": 7,
+  "p1": 2
+ },
+ {
+  "skill": "exponential",
+  "name": "Exponential graphs",
+  "papers": 8,
+  "sit": 7,
+  "p1": 1
+ },
+ {
+  "skill": "sim_length",
+  "name": "Similar shapes: lengths",
+  "papers": 8,
+  "sit": 6,
+  "p1": 3
+ },
+ {
+  "skill": "surd_rat",
+  "name": "Rationalising denominators",
+  "papers": 7,
+  "sit": 7,
+  "p1": 7
+ },
+ {
+  "skill": "rearrange_twice",
+  "name": "Rearranging: subject twice",
+  "papers": 7,
+  "sit": 7,
+  "p1": 2
+ },
+ {
+  "skill": "rg_curve",
+  "name": "Gradient & area under a curve",
+  "papers": 7,
+  "sit": 7,
+  "p1": 0
+ },
+ {
+  "skill": "line_ratio",
+  "name": "Dividing a line",
+  "papers": 7,
+  "sit": 6,
+  "p1": 3
+ },
+ {
+  "skill": "fact_dots",
+  "name": "Difference of two squares",
+  "papers": 7,
+  "sit": 6,
+  "p1": 3
+ },
+ {
+  "skill": "area_sinc",
+  "name": "Area = \u00bdab sin C",
+  "papers": 6,
+  "sit": 6,
+  "p1": 1
+ },
+ {
+  "skill": "plans",
+  "name": "Plans & elevations",
+  "papers": 6,
+  "sit": 6,
+  "p1": 0
+ },
+ {
+  "skill": "line_plot",
+  "name": "Plotting straight lines",
+  "papers": 5,
+  "sit": 5,
+  "p1": 2
+ },
+ {
+  "skill": "time_series",
+  "name": "Time series",
+  "papers": 5,
+  "sit": 5,
+  "p1": 1
+ },
+ {
+  "skill": "simul_quad",
+  "name": "Non-linear simultaneous",
+  "papers": 5,
+  "sit": 5,
+  "p1": 1
+ },
+ {
+  "skill": "sampling",
+  "name": "Sampling",
+  "papers": 5,
+  "sit": 5,
+  "p1": 1
+ },
+ {
+  "skill": "circle_vocab",
+  "name": "Parts of a circle",
+  "papers": 5,
+  "sit": 5,
+  "p1": 0
+ },
+ {
+  "skill": "fact_common",
+  "name": "Factorising: common factor",
+  "papers": 5,
+  "sit": 5,
+  "p1": 0
+ },
+ {
+  "skill": "fact_quad1",
+  "name": "Factorising x\u00b2 + bx + c",
+  "papers": 5,
+  "sit": 4,
+  "p1": 3
+ },
+ {
+  "skill": "scatter",
+  "name": "Scatter graphs",
+  "papers": 4,
+  "sit": 4,
+  "p1": 2
+ },
+ {
+  "skill": "freq_tree",
+  "name": "Frequency trees",
+  "papers": 2,
+  "sit": 2,
+  "p1": 1
+ },
+ {
+  "skill": "bar_charts",
+  "name": "Bar charts",
+  "papers": 1,
+  "sit": 1,
+  "p1": 0
+ }
+]

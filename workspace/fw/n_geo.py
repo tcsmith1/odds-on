@@ -1,0 +1,61 @@
+from fh import *
+from fgen import B
+import s_geo as og
+from geo import fig
+from decimal import Decimal as D
+import math
+S={}
+# ---------- Area
+L1={(0,0),(0,1),(0,2),(1,0),(1,1),(1,2)}; L2={(0,0),(1,0),(2,0),(2,1),(2,2)}; L3={(0,1),(1,0),(1,1),(1,2),(2,1)}; L4={(0,0),(0,1),(0,2),(0,3),(1,0),(1,1),(1,2),(1,3)}
+L5={(0,0),(0,1),(0,2),(0,3),(0,4),(1,2),(2,2)}; L6={(0,1),(0,2),(1,0),(1,1),(1,2),(1,3),(2,1),(2,2)}
+G=[cq("Count the squares.",gridset(4,5,c)) for c in (L1,L2,L3,L4,L5,L6)]+[cq("Find the area.",rect(w,h,f"{w} cm",f"{h} cm")) for w,h in [(6,4),(8,3),(5,5),(10,7),(9,4),(12,2)]]+[
+   "A rectangle is 9 m by 2 m.","A rectangle is 12 cm by 5 cm.","A square has sides of 6 cm.","A rectangle is 20 cm by 3 cm.","A square has sides of 10 m.","A rectangle is 4 cm by 2.5 cm.","A rectangle is 15 cm by 4 cm.","A square has sides of 9 cm.",
+   "A rectangle is 8 m by 6 m.","A rectangle is 11 cm by 7 cm.","A rectangle has area 24 cm² and length 6 cm. Find its width.","A rectangle has area 30 cm² and width 5 cm. Find its length.","A square has area 49 cm². Find its side.","Which is bigger: a 7 by 7 square or a 10 by 5 rectangle?","A triangle has base 6 cm and height 4 cm. Find its area.","A triangle has base 10 cm and height 3 cm. Find its area."]
+GA=["6 cm²","5 cm²","5 cm²","8 cm²","7 cm²","8 cm²","24 cm²","24 cm²","25 cm²","70 cm²","36 cm²","24 cm²","18 m²","60 cm²","36 cm²","60 cm²","100 m²","10 cm²","60 cm²","81 cm²","48 m²","77 cm²","4 cm","6 cm","7 cm","The rectangle (50 cm² against 49 cm²)","12 cm²","15 cm²"]
+R=[cq("Find the area.",og.tri_h(8,5,0.5)),cq("Find the area.",og.tri_h(12,7,0.5)),cq("Find the area.",og.para(9,4)),cq("Find the area.",og.trap(5,9,4)),cq("Find the area.",og.Lsh),cq("Find the area.",og.Tsh),
+   "A triangle has base 14 cm and height 9 cm. Find its area.","A parallelogram has base 7.5 cm and height 6 cm.","A trapezium has parallel sides 6 cm and 10 cm, 5 cm apart.","A rectangle has area 48 cm² and width 6 cm. Find its perimeter.","A square has perimeter 20 cm. Find its area.","A rectangle is 2.5 m by 4 m.",
+   "A triangle has area 42 cm² and base 12 cm. Find its height.","A parallelogram has area 72 cm² and height 8 cm. Find its base.","A trapezium has parallel sides 7 cm and 11 cm, and area 45 cm². Find its height.","A rectangle is 1.2 m by 80 cm. Find its area in m².","Find the area of a triangle with base 15 cm and height 0.8 m, in cm².","A rectangle is 12 cm by x cm. Its area is 84 cm². Find x."]
+RA=["20 cm²","42 cm²","36 cm²","28 cm²","64 cm²","60 cm²","63 cm²","45 cm²","40 cm²","28 cm","25 cm²","10 m²","7 cm","9 cm","5 cm","0.96 m²","600 cm²","x = 7"]
+K=["A lawn is 12 m by 8 m. A path 1 m wide goes all round the outside. Find the area of the path.","A wall is 4.5 m by 2.4 m with a 1.2 m by 1.5 m window. It needs two coats. 1 litre covers 5 m², and 2.5 litre tins cost £12. Find the cost.",
+   "A square has the same area as a 16 cm by 4 cm rectangle. Find the perimeter of the square.","A shape is a 12 cm by 6 cm rectangle with a triangle of height 4 cm on its 12 cm top edge. Find its area.","A floor is 5 m by 4 m. Square tiles have side 50 cm. Tiles come in boxes of 12. How many boxes are needed?",
+   "A lawn is 15 m by 8 m. A box of seed covers 25 m² and costs £7.50. Find the cost of the seed.","A rectangle is (x + 4) cm by 5 cm. Its area is 45 cm². Find its perimeter.","A triangle and a square have equal areas. The square has side 6 cm. The triangle has base 9 cm. Find its height.",
+   "A rectangle 10 cm by 6 cm has a 4 cm by 3 cm rectangle cut out of it. What fraction of the original area is left?","Which has the bigger area: a triangle with base 12 cm and height 9 cm, or a parallelogram with base 8 cm and height 6.5 cm? By how much?"]
+assert (14*10-12*8)==44 and (D("4.5")*D("2.4")-D("1.2")*D("1.5"))*2==18 and math.ceil(D(18)/5/D("2.5"))==2 and 64**0.5*4==32 and 80//12+1==7 and -(-120//25)*D("7.5")==D("37.5") and 2*(9+5)==28 and 36*2/9==8 and D(48)/60==D("0.8") and 54-52==2
+KA=["44 m²","£24 (18 m² needs 3.6 litres: 2 tins)","32 cm (side 8 cm)","96 cm²","7 boxes (80 tiles)","£37.50 (5 boxes)","28 cm (x = 5)","8 cm",Fr(4,5),"The triangle, by 2 cm² (54 against 52)"]
+# ---------- Perimeter
+gs=lambda c: cq("Each square is 1 cm.",gridset(4,5,c))
+G=[gs(c) for c in ({(1,1),(1,2),(1,3),(2,1),(2,2),(2,3)},{(0,0),(1,0),(2,0),(2,1),(2,2)},{(0,1),(1,0),(1,1),(1,2),(2,1)},{(0,0),(0,1),(0,2),(0,3),(1,0),(1,1),(1,2),(1,3)})]+[cq("Find the perimeter.",rect(w,h,f"{w} cm",f"{h} cm")) for w,h in [(6,4),(8,3),(5,5),(10,2)]]+[
+   "A square has sides of 5 cm.","A rectangle is 10 cm by 2 cm.","A square has sides of 12 cm.","A regular hexagon has sides of 4 cm.","An equilateral triangle has sides of 9 cm.","A rectangle is 4.5 cm by 3 cm.","A pentagon has sides 3, 4, 5, 6 and 7 cm.","A rectangle is 15 m by 10 m.",
+   "A square has sides of 2.5 cm.","A triangle has sides 8, 8 and 5 cm.","A kite has sides 6, 6, 4 and 4 cm.","A rectangle is 7 m by 9 m.","A regular octagon has sides of 3 cm.","A rectangle is 11 cm by 6 cm.","A square has perimeter 20 cm. Find its side.","A regular pentagon has sides of 8 cm."]
+GA=["10 cm","12 cm","12 cm","12 cm","20 cm","22 cm","20 cm","24 cm","20 cm","24 cm","48 cm","24 cm","27 cm","15 cm","25 cm","50 m","10 cm","21 cm","20 cm","32 m","24 cm","34 cm","5 cm","40 cm"]
+R=[cq("Find the perimeter.",og.P1),cq("Find the perimeter.",og.P2),"A square has perimeter 36 cm. Find a side.","A rectangle has perimeter 30 cm and length 9 cm. Find its width.","A regular octagon has perimeter 56 cm. Find a side.","An equilateral triangle has perimeter 39 cm. Find a side.",
+   "A rectangle is 2 m by 85 cm. Find its perimeter in cm.","A regular pentagon and a square both have sides of 6 cm. Which has the bigger perimeter, and by how much?","A rectangle is 3.2 cm by 1.8 cm.","Six squares of side 2 cm are joined in a row. Find the perimeter.",
+   "A rectangle has area 40 cm² and length 8 cm. Find its perimeter.","An isosceles triangle has two sides of 7.5 cm and perimeter 22 cm. Find the third side.","Two 5 cm by 3 cm rectangles are joined along a 3 cm side. Find the perimeter of the new shape.","A square has area 64 cm². Find its perimeter.",
+   "A rectangle’s length is 4 cm more than its width. Its perimeter is 28 cm. Find the width.","A regular hexagon has the same perimeter as a 9 cm square. Find the hexagon’s side."]
+RA=["36 cm","46 cm","9 cm","6 cm","7 cm","13 cm","570 cm","The pentagon, by 6 cm","10 cm","28 cm","26 cm","7 cm","26 cm","32 cm","5 cm","6 cm"]
+K=["A garden is 12 m by 7 m. Fencing costs £15 per metre. A 1 m gap is left for a gate. Find the cost of the fence.","A square and an equilateral triangle have the same perimeter. The triangle has sides of 12 cm. Find the area of the square.",
+   "A rectangle’s length is twice its width. Its perimeter is 42 cm. Find its area.","A rectangle is x + 3 by 2x. Its perimeter is 36 cm. Find its area.","A rectangle has perimeter 30 cm and area 56 cm². Find its length and width.",
+   "Jo says a shape with a bigger area always has a bigger perimeter. Give an example to show she is wrong.","A 10 cm square is cut in half to make two rectangles. They are put end to end to make one long rectangle. Find its perimeter.",
+   "Fencing comes in 2.5 m panels at £24 each. A rectangular pen is 10 m by 7.5 m. Find the cost of fencing all round it.","The sides of a triangle are x, 2x and 2x + 3. The perimeter is 38 cm. Is the triangle isosceles? Explain.","A shape is made of 5 squares in an L. Its perimeter is 48 cm. Find the side of each square."]
+assert (2*(12+7)-1)*15==555 and 81==9*9 and 14*7==98 and 2*(8+10)==36 and 7*8==56 and 7+8==15 and 2*(20+5)==50 and 2*(10+7.5)/2.5*24==336 and (38-3)/5==7 and 48/12==4
+KA=["£555 (37 m)","81 cm² (side 9 cm)","98 cm² (14 by 7)","80 cm² (x = 5: 8 by 10)","8 cm by 7 cm","e.g. 6 by 1 (area 6, perimeter 14) and 3 by 3 (area 9, perimeter 12)","50 cm (20 cm by 5 cm)","£336 (14 panels)","Yes: x = 7, sides 7, 14, 17? no — 14 and 17 differ"]
+KA[8]="No: x = 7, so the sides are 7, 14 and 17 cm, all different"; KA.append("4 cm (12 sides of the squares)")
+S["f-perim"]=dict(title="Perimeter",fs=13.5,pages=[[B("Good",G,GA,"Add up all the sides. Q1–4: count the edges.","U993",cols=4)],[B("Great",R,RA,"Missing sides, working backwards, and joined shapes.","U993 U351",cols=3,grow=1.1),B("Killer",K,KA,"Exam-style problems.","U351",cols=2,grow=1.15)]])
+# ---------- Angles
+G=[cq("Find x.",og.line2(130)),cq("Find x.",og.line2(65)),cq("Find x.",og.point3(120,150)),cq("Find x.",og.point3(90,110)),cq("Find x.",og.tri3(60,70)),cq("Find x.",og.tri3(45,80)),cq("Find x.",og.right2(35)),cq("Find x.",og.right2(62)),
+   "Two angles on a straight line. One is 75°. Find the other.","Two angles in a triangle are 90° and 40°. Find the third.","Angles at a point: 100°, 140° and x. Find x.","Type of angle: 125°?","Type of angle: 40°?","Type of angle: 200°?",
+   "A triangle has angles 45°, 45° and x. Find x.","Angles on a straight line: 50°, 60° and x. Find x.","Each angle in an equilateral triangle?","Angles in a quadrilateral add up to?","A quadrilateral has angles 90°, 90°, 100° and x. Find x.","Angles around a point add up to?",
+   "A right angle is split into 2 parts. One is 27°. Find the other.","Angles at a point: 85°, 95°, 110° and x. Find x.","Triangle: 38° and 67°. Find the third angle.","Quadrilateral: 72°, 108°, 95° and x. Find x."]
+GA=["50°","115°","90°","160°","50°","55°","55°","28°","105°","50°","120°","Obtuse","Acute","Reflex","90°","70°","60°","360°","80°","360°","63°","70°","75°","85°"]
+PARF=og.PARF
+R=["Find angle p. Give a reason.","Find angle q. Give a reason.","Find angle r. Give a reason.",cq("Find x and y.",og.cross(70)),"An isosceles triangle has a top angle of 40°. Find each base angle.","An isosceles triangle has base angles of 65°. Find the top angle.",
+   "Two angles of a triangle are 50° and 60°. Find the exterior angle at the third corner.","Quadrilateral: 85°, 95° and 110°. Find the fourth angle.","Can a triangle have angles 50°, 60° and 80°? Explain.","Two angles on a straight line are 2x and 3x. Find x.",
+   "An isosceles triangle has one angle of 100°. Find the other two.","Angles at a point are x, x, 2x and 160°. Find x.","Find the sum of the interior angles of a pentagon.","Find each exterior angle of a regular hexagon.","Find each interior angle of a regular octagon.","A regular polygon has exterior angles of 40°. How many sides?"]
+RA=["p = 115° (co-interior angles add to 180°)","q = 65° (corresponding angles)","r = 115° (angles on a straight line with q)","x = 70°, y = 110°","70° each","50°","110°","70°","No: they add to 190°","36°","40° and 40°","50°","540°","60°","135°","9"]
+K=["ABC is isosceles with AB = AC. Angle BAC = 36°. BC is extended to D. Find angle ACD. Give reasons.","The angles of a quadrilateral are x, 2x, 3x and 4x. Find the largest angle.","A line crosses two parallel lines. Two alternate angles are 3x + 10 and 2x + 40. Find x.",
+   "The angles in a triangle are in the ratio 1 : 2 : 6. Find the largest angle.","Explain why a triangle cannot have two obtuse angles.","The interior angle of a regular polygon is 150°. How many sides does it have?",
+   "A pentagon has angles 100°, 110°, 95°, 120° and x. Find x.","Ali says x = 70° “because base angles are equal”. In triangle ABC, AB = BC and angle A = 70°. Find angle B, giving reasons.",
+   "Show that the angles of a quadrilateral with angles 2x, 3x + 10, x + 50 and 4x add to 360° when x = 30.","Two angles of an isosceles triangle are 50° and x. Find all the possible values of x."]
+KA=["108° (base angles are 72°; angles on a straight line)","144° (x = 36)","x = 30","120°","Two obtuse angles add to more than 180°, but a triangle’s angles total 180°","12 sides (exterior angle 30°)","115°","40° (angle C = 70°, isosceles)","60 + 100 + 80 + 120 = 360","x = 50° or 80°"]
+S["f-angles"]=dict(title="Angles",fs=13.5,pages=[[B("Good",G,GA,"Straight lines, points, triangles, quadrilaterals and types of angle.","U390 U628",cols=4)],
+  [B("Great",R,RA,"Q25–27 use the diagram. Isosceles triangles, parallel lines and polygons. Give reasons.","U655 U826 U427",cols=3,pre=PARF,prew=250,split=3,cols2=3,grow=1.05),B("Killer",K,KA,"Exam-style: several rules, algebra and reasons.","U826 U427",cols=2,grow=1.15)]])

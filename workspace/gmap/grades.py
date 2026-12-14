@@ -1,0 +1,35 @@
+# (Good, Great, Killer) grade per worksheet section, with optional per-section notes
+H={
+"h-relfreq":(3,4,5,{}),"h-ratiocombine":(4,6,6,{}),"h-lines":(4,5,6,{}),"percentages":(2,4,5,{}),"pctchange":(3,4,5,{}),
+"h-expand":(4,5,6,{"Killer":"Triple brackets"}),"h-units":(2,4,5,{}),"equations":(2,4,5,{}),"h-angles":(3,4,5,{}),"area":(2,4,5,{}),
+"indices":(3,4,5,{}),"fractions":(3,4,5,{}),"h-ratioshare":(3,4,6,{"Killer":"Ratios that change: forming an equation"}),
+"h-graphs":(6,6,7,{"Good":"Exponential shapes (y = 2ˣ, (½)ˣ) push this to 6; quadratic, cubic, reciprocal alone are grade 5"}),
+"h-bounds":(4,6,7,{"Good":"Error intervals (truncation is grade 5)","Great":"Bounds of calculations"}),
+"h-venn":(4,5,7,{"Killer":"Conditional probability"}),"h-negidx":(5,6,7,{}),"h-inequalities":(3,4,5,{}),
+"h-pythag":(4,5,7,{"Killer":"3D Pythagoras"}),"h-circles":(6,7,8,{}),"h-functions":(4,7,8,{"Great":"Composite and inverse functions"}),
+"h-trig":(5,6,7,{"Killer":"3D trigonometry"}),"h-volume":(4,6,7,{"Great":"Cones, spheres, pyramids"}),
+"h-proportion":(4,7,8,{"Great":"Algebraic proportion (y ∝ x² etc.)"}),"h-algproof":(5,7,8,{}),"h-transform":(3,5,7,{"Killer":"Negative scale factors"}),
+"h-compound":(4,5,6,{}),"h-measures":(4,5,6,{}),"h-solvequad":(5,6,7,{"Great":"a > 1 and the quadratic formula"}),
+"h-factorise":(5,5,7,{"Great":"x² − 49 type is grade 5; Q16, Q20, Q22 are grade 6","Killer":"Factorising ax² + bx + c"}),
+"h-surds":(6,7,8,{}),"h-stdform":(4,5,6,{}),"h-sequences":(4,5,7,{"Killer":"Quadratic nth term"}),"h-algfrac":(6,7,8,{}),
+"h-estim":(3,4,5,{}),"h-identities":(5,6,7,{}),"h-primes":(3,4,5,{}),"h-averages":(3,4,5,{}),"h-graphtrans":(7,8,9,{}),
+"h-fdp":(2,6,7,{"Great":"Recurring decimals to fractions"}),"h-simul":(5,6,8,{"Killer":"Linear and quadratic pairs"}),"h-trees":(5,6,8,{"Killer":"Algebraic tree diagrams"}),
+"h-circlearea":(4,6,7,{"Great":"Arcs and sectors"}),"h-counting":(5,6,7,{}),"h-perp":(6,7,8,{}),"h-cts":(7,7,8,{}),"h-histograms":(6,7,8,{}),
+"h-cumfreq":(5,6,7,{}),"reverse":(4,5,5,{}),"polygons":(4,5,6,{}),"rearrange":(4,5,7,{"Killer":"Subject appears twice"}),
+"h-reallife":(3,6,7,{"Great":"Acceleration and area under a velocity-time graph","Killer":"Tangents and area estimates"}),
+"h-vectors":(4,7,8,{"Great":"Vector paths in shapes"}),"h-similar":(5,7,8,{"Great":"Area and volume scale factors"}),
+"h-shapes":(2,3,5,{}),"h-exacttrig":(5,6,7,{}),"h-congruence":(5,7,8,{"Great":"Congruence proofs"}),"h-sinerule":(7,7,8,{}),"h-cosrule":(7,7,8,{}),"h-area":(7,7,8,{})}
+# Foundation: grades in section order of the main sheet (some sheets have two pages of sections)
+F={
+"f-money":((1,2,3,3),{}),"f-decimals":((1,3,4),{}),"f-written":((1,2,3),{}),"f-notation":((1,2,3),{}),"f-powers":((1,2,3),{}),
+"f-solve":((2,3,4),{}),"f-prob":((1,3,4),{}),"f-time":((1,2,2,3),{}),"f-subst":((2,3,4),{}),"f-units":((1,3,3),{1:"Area units are grade 5"}),
+"f-pctamt":((2,3,4),{}),"f-fracamt":((1,2,3),{}),"f-ratiosimp":((2,3,4),{}),"f-negatives":((1,1,2,3),{}),"f-place":((1,2,3),{}),
+"f-forming":((2,3,4),{}),"f-area":((1,3,4),{1:"Trapezium is grade 4"}),"f-angles":((2,4,5),{}),"f-fdp":((1,2,3),{}),
+"f-rounding":((1,3,5),{1:"Error intervals Q45–49 are grade 4",2:"Error intervals"}),"f-proportion":((2,3,4,4),{}),"f-averages":((2,3,4),{}),
+"f-ratioshare":((3,4,5),{}),"f-factors":((1,4,4),{}),"f-fracsimp":((1,2,3),{}),"f-perim":((1,2,3),{}),"f-coords":((1,3,4),{}),
+"f-pctchange":((2,4,5),{2:"Compound interest and reverse percentages"}),"f-indices":((3,4,5),{}),"f-sequences":((2,4,4),{1:"Linear nth term"}),
+"f-fracarith":((2,3,4),{}),"f-scale":((2,4,5),{}),"f-bidmas":((1,2,3),{}),"f-lines":((3,5,5),{}),"f-counting":((2,4,5),{}),
+"f-expand":((3,4,4,5,5,5),{3:"Double brackets",4:"Factorising quadratics (a = 1) and solving"}),"f-algreason":((2,4,5),{}),
+"f-speed":((4,5,5),{}),"f-realgraph":((3,4,5),{}),"f-charts":((1,3,2,3,4),{}),"f-shapes":((1,2,3),{}),"f-relfreq":((4,4,5),{}),
+"f-volume":((2,5,5),{1:"Prisms and cylinders"}),"f-stdform":((4,5,5),{}),"f-rearr":((3,4,5),{}),"f-venn":((3,5,5),{1:"Set notation"}),
+"f-freqtree":((3,4,5),{}),"f-trig":((5,5,5),{}),"f-functions":((1,3,4),{}),"f-ineq":((3,4,5),{})}

@@ -1,0 +1,30 @@
+1|1|inequality from number line
+2|1|ratio from percentage increase
+3|1|nth term of sequence
+4|1|equation of line parallel
+5|2|expanding and simplifying brackets
+6|2|sum of power and square
+7|1|median class interval
+8|4|angles in parallelogram and triangle
+9|4|rearranging formula and units
+10|2|perpendicular bisector locus
+11|7|frequency tree and percentages
+12|4|speed, distance and time
+13|3|box plot construction
+14|4|probability from Venn diagram
+15|1|highest common factor
+16|1|function substitution
+17|3|ratio and proportion
+18|4|expanding and simplifying expressions
+19|2|circle theorems with tangent
+20|1|percentage comparison of values
+21|3|prime factors in index form
+22|3|right-angled triangle length
+23|2|inequality region graph criticism
+24|3|combining ratios
+25|3|rate of change from graph
+26|2|difference of squares proof
+27|6|volume of square pyramid
+28|5|exponential model from two points
+29|2|integer solutions of quadratic
+30|2|composite functions

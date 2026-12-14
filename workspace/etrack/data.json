@@ -1,0 +1,4669 @@
+{
+ "H": {
+  "sheets": [
+   {
+    "slug": "h-relfreq",
+    "no": 1,
+    "title": "Probability essentials",
+    "part": "Top 30",
+    "p1": true,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "h-ratiocombine",
+    "no": 2,
+    "title": "Combining & changing ratios",
+    "part": "Top 30",
+    "p1": true,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "h-lines",
+    "no": 3,
+    "title": "Straight-line graphs: y = mx + c",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "percentages",
+    "no": 4,
+    "title": "Percentages of amounts",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "pctchange",
+    "no": 4,
+    "title": "Expressing as a percentage & percentage change",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "h-expand",
+    "no": 5,
+    "title": "Expanding brackets",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "h-units",
+    "no": 6,
+    "title": "Units & conversions",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "equations",
+    "no": 7,
+    "title": "Solving linear equations",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "h-angles",
+    "no": 8,
+    "title": "Angle facts with reasons",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "area",
+    "no": 9,
+    "title": "Area & perimeter",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "indices",
+    "no": 10,
+    "title": "Laws of indices",
+    "part": "Top 30",
+    "p1": true,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "fractions",
+    "no": 11,
+    "title": "Fraction arithmetic",
+    "part": "Top 30",
+    "p1": true,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "h-ratioshare",
+    "no": 12,
+    "title": "Sharing in a ratio",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "h-graphs",
+    "no": 13,
+    "title": "Recognising graph shapes",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "h-bounds",
+    "no": 14,
+    "title": "Bounds & error intervals",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 2,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "h-venn",
+    "no": 15,
+    "title": "Venn diagrams & set notation",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "h-negidx",
+    "no": 16,
+    "title": "Negative, zero & fractional indices",
+    "part": "Top 30",
+    "p1": true,
+    "med": {
+     "Good": 1,
+     "Great": 1,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "h-inequalities",
+    "no": 17,
+    "title": "Linear inequalities",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "h-pythag",
+    "no": 18,
+    "title": "Pythagoras' theorem",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "h-circles",
+    "no": 19,
+    "title": "Circle theorems",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 2,
+     "Great": 2,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "h-functions",
+    "no": 20,
+    "title": "Functions",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 1,
+     "Great": 2,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "h-trig",
+    "no": 21,
+    "title": "Trigonometry: SOH CAH TOA",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "h-volume",
+    "no": 22,
+    "title": "Volume & surface area",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "h-proportion",
+    "no": 23,
+    "title": "Direct & inverse proportion",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 2,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "h-algproof",
+    "no": 24,
+    "title": "Algebraic proof",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 3,
+     "Great": 3,
+     "Killer": 3
+    }
+   },
+   {
+    "slug": "h-transform",
+    "no": 25,
+    "title": "Transformations",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "h-compound",
+    "no": 26,
+    "title": "Compound interest, growth & decay",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "h-measures",
+    "no": 27,
+    "title": "Speed, density & pressure",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "h-solvequad",
+    "no": 28,
+    "title": "Solving quadratic equations",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 2,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "h-factorise",
+    "no": 28,
+    "title": "Factorising quadratics",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "h-surds",
+    "no": 29,
+    "title": "Surds",
+    "part": "Top 30",
+    "p1": true,
+    "med": {
+     "Good": 2,
+     "Great": 2,
+     "Killer": 3
+    }
+   },
+   {
+    "slug": "h-stdform",
+    "no": 30,
+    "title": "Standard form",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "h-sequences",
+    "no": 31,
+    "title": "Sequences",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "h-algfrac",
+    "no": 32,
+    "title": "Algebraic fractions",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 2,
+     "Great": 3,
+     "Killer": 3
+    }
+   },
+   {
+    "slug": "h-estim",
+    "no": 33,
+    "title": "Estimation",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "h-identities",
+    "no": 34,
+    "title": "Identities & equivalence",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 1,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "h-primes",
+    "no": 35,
+    "title": "Primes, prime factors, HCF & LCM",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "h-averages",
+    "no": 36,
+    "title": "Averages: lists, tables & grouped data",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "h-graphtrans",
+    "no": 37,
+    "title": "Graph transformations",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 3,
+     "Great": 3,
+     "Killer": 3
+    }
+   },
+   {
+    "slug": "h-fdp",
+    "no": 38,
+    "title": "FDP & recurring decimals",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 2,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "h-simul",
+    "no": 39,
+    "title": "Simultaneous equations",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 3
+    }
+   },
+   {
+    "slug": "h-trees",
+    "no": 40,
+    "title": "Tree diagrams",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 1,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "h-circlearea",
+    "no": 41,
+    "title": "Circles, arcs & sectors",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "h-counting",
+    "no": 42,
+    "title": "Counting outcomes (the product rule)",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 1,
+     "Great": 1,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "h-perp",
+    "no": 43,
+    "title": "Parallel & perpendicular lines",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 2,
+     "Great": 2,
+     "Killer": 3
+    }
+   },
+   {
+    "slug": "h-cts",
+    "no": 44,
+    "title": "Completing the square",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 2,
+     "Great": 2,
+     "Killer": 3
+    }
+   },
+   {
+    "slug": "h-histograms",
+    "no": 45,
+    "title": "Histograms",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 2,
+     "Great": 2,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "h-cumfreq",
+    "no": 46,
+    "title": "Cumulative frequency & box plots",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 1,
+     "Great": 1,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "reverse",
+    "no": 47,
+    "title": "Reverse percentages",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "polygons",
+    "no": 48,
+    "title": "Angles in polygons",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "rearrange",
+    "no": 49,
+    "title": "Rearranging formulae",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "h-reallife",
+    "no": 50,
+    "title": "Real-life & motion graphs",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 3,
+     "Killer": 3
+    }
+   },
+   {
+    "slug": "h-vectors",
+    "no": 51,
+    "title": "Vectors",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 2,
+     "Killer": 3
+    }
+   },
+   {
+    "slug": "h-similar",
+    "no": 52,
+    "title": "Similar shapes: length, area & volume",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 2,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "h-shapes",
+    "no": 53,
+    "title": "Properties of shapes",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "h-exacttrig",
+    "no": 54,
+    "title": "Exact trig values",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "h-congruence",
+    "no": 55,
+    "title": "Congruent triangles",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 2,
+     "Great": 2,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "h-sinerule",
+    "no": 56,
+    "title": "The sine rule",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 2,
+     "Great": 2,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "h-cosrule",
+    "no": 57,
+    "title": "The cosine rule",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 2,
+     "Great": 2,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "h-area",
+    "no": 58,
+    "title": "Area of a triangle: \u00bdab sin C",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 2,
+     "Great": 2,
+     "Killer": 2
+    }
+   }
+  ],
+  "best": [
+   [
+    "H1",
+    "Trig graphs"
+   ],
+   [
+    "H1",
+    "Exponential graphs"
+   ],
+   [
+    "H1",
+    "Graphical inequalities"
+   ],
+   [
+    "H1",
+    "Quadratic inequalities"
+   ],
+   [
+    "H2",
+    "Loci & constructions"
+   ],
+   [
+    "H2",
+    "Bearings"
+   ],
+   [
+    "H2",
+    "Scale drawings & maps"
+   ],
+   [
+    "H2",
+    "Plans & elevations"
+   ],
+   [
+    "H3",
+    "Iteration"
+   ],
+   [
+    "H3",
+    "Best buys & money"
+   ],
+   [
+    "H3",
+    "Point dividing a line in a ratio"
+   ],
+   [
+    "H3",
+    "Parts of a circle"
+   ],
+   [
+    "H4",
+    "Pie charts"
+   ],
+   [
+    "H4",
+    "Scatter graphs"
+   ],
+   [
+    "H4",
+    "Time series"
+   ],
+   [
+    "H4",
+    "Sampling"
+   ]
+  ]
+ },
+ "F": {
+  "sheets": [
+   {
+    "slug": "f-money",
+    "no": 1,
+    "title": "Money & best buys",
+    "part": "Top 30",
+    "p1": true,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "f-decimals",
+    "no": 2,
+    "title": "Calculating with decimals",
+    "part": "Top 30",
+    "p1": true,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "f-written",
+    "no": 3,
+    "title": "Written methods",
+    "part": "Top 30",
+    "p1": true,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "f-notation",
+    "no": 4,
+    "title": "Algebraic notation & simplifying",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "f-powers",
+    "no": 5,
+    "title": "Squares, cubes & roots",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "f-solve",
+    "no": 6,
+    "title": "Solving equations",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "f-prob",
+    "no": 7,
+    "title": "Probability",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 1,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "f-time",
+    "no": 8,
+    "title": "Time & timetables",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "f-subst",
+    "no": 9,
+    "title": "Substitution",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "f-units",
+    "no": 10,
+    "title": "Metric units",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "f-pctamt",
+    "no": 11,
+    "title": "Percentages of amounts",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "f-fracamt",
+    "no": 12,
+    "title": "Fractions of amounts",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "f-ratiosimp",
+    "no": 13,
+    "title": "Writing & simplifying ratios",
+    "part": "Top 30",
+    "p1": true,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "f-negatives",
+    "no": 14,
+    "title": "Negative numbers",
+    "part": "Top 30",
+    "p1": true,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "f-place",
+    "no": 15,
+    "title": "Place value & ordering",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "f-forming",
+    "no": 16,
+    "title": "Forming expressions & equations",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 1,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "f-area",
+    "no": 17,
+    "title": "Area",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "f-angles",
+    "no": 18,
+    "title": "Angles",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 1,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "f-fdp",
+    "no": 19,
+    "title": "Fractions, decimals & percentages",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "f-rounding",
+    "no": 20,
+    "title": "Rounding, estimating & error intervals",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "f-proportion",
+    "no": 21,
+    "title": "Proportion, recipes & exchange rates",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "f-averages",
+    "no": 22,
+    "title": "Averages & range",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 1,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "f-ratioshare",
+    "no": 23,
+    "title": "Sharing in a ratio",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "f-factors",
+    "no": 24,
+    "title": "Factors, multiples & primes",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 1,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "f-fracsimp",
+    "no": 25,
+    "title": "Equivalent & simplifying fractions",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "f-perim",
+    "no": 26,
+    "title": "Perimeter",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "f-coords",
+    "no": 27,
+    "title": "Coordinates & midpoints",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 2,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "f-pctchange",
+    "no": 28,
+    "title": "Percentage change",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 1,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "f-indices",
+    "no": 29,
+    "title": "Index laws",
+    "part": "Top 30",
+    "p1": true,
+    "med": {
+     "Good": 1,
+     "Great": 1,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "f-sequences",
+    "no": 30,
+    "title": "Sequences",
+    "part": "Top 30",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 1,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "f-fracarith",
+    "no": 30,
+    "title": "Fraction operations",
+    "part": "Top 30",
+    "p1": true,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "f-scale",
+    "no": 31,
+    "title": "Scale drawings & maps",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "f-bidmas",
+    "no": 32,
+    "title": "Order of operations",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "f-lines",
+    "no": 33,
+    "title": "Straight-line graphs",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 2,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "f-counting",
+    "no": 34,
+    "title": "Listing outcomes",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 2,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "f-expand",
+    "no": 35,
+    "title": "Expanding & factorising",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 1,
+     "Great": 1,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "f-algreason",
+    "no": 36,
+    "title": "Algebraic reasoning: show that",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 1,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "f-speed",
+    "no": 37,
+    "title": "Speed, density & pressure",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 2,
+     "Great": 2,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "f-realgraph",
+    "no": 38,
+    "title": "Real-life graphs",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 1,
+     "Great": 1,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "f-charts",
+    "no": 39,
+    "title": "Charts, tables & pie charts",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "f-shapes",
+    "no": 40,
+    "title": "2D shapes, circles & symmetry",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "f-relfreq",
+    "no": 41,
+    "title": "Relative frequency",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 1,
+     "Great": 1,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "f-volume",
+    "no": 42,
+    "title": "Volume",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 1,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "f-stdform",
+    "no": 43,
+    "title": "Standard form",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 2,
+     "Great": 2,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "f-rearr",
+    "no": 44,
+    "title": "Rearranging formulae",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 1,
+     "Great": 2,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "f-venn",
+    "no": 45,
+    "title": "Venn diagrams",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 1,
+     "Great": 2,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "f-freqtree",
+    "no": 46,
+    "title": "Frequency trees",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 1
+    }
+   },
+   {
+    "slug": "f-trig",
+    "no": 47,
+    "title": "Trigonometry: SOH CAH TOA",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 2,
+     "Great": 2,
+     "Killer": 2
+    }
+   },
+   {
+    "slug": "f-functions",
+    "no": 48,
+    "title": "Function machines",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 0,
+     "Great": 0,
+     "Killer": 0
+    }
+   },
+   {
+    "slug": "f-ineq",
+    "no": 49,
+    "title": "Inequalities",
+    "part": "Part 2",
+    "p1": false,
+    "med": {
+     "Good": 1,
+     "Great": 1,
+     "Killer": 1
+    }
+   }
+  ],
+  "best": [
+   [
+    "F1",
+    "Pythagoras' theorem"
+   ],
+   [
+    "F1",
+    "Area of circles & sectors"
+   ],
+   [
+    "F1",
+    "Circumference & arc length"
+   ],
+   [
+    "F1",
+    "Surface area"
+   ],
+   [
+    "F2",
+    "Bearings"
+   ],
+   [
+    "F2",
+    "Constructions & loci"
+   ],
+   [
+    "F2",
+    "Plans & elevations"
+   ],
+   [
+    "F2",
+    "3D shapes & nets"
+   ],
+   [
+    "F3",
+    "Reflections & rotations"
+   ],
+   [
+    "F3",
+    "Translations & enlargements"
+   ],
+   [
+    "F3",
+    "Similar shapes"
+   ],
+   [
+    "F3",
+    "Congruence"
+   ],
+   [
+    "F4",
+    "Quadratic graphs"
+   ],
+   [
+    "F4",
+    "Cubic & reciprocal graphs"
+   ],
+   [
+    "F4",
+    "Inverse proportion"
+   ],
+   [
+    "F4",
+    "Simultaneous equations"
+   ],
+   [
+    "F5",
+    "Probability tree diagrams"
+   ],
+   [
+    "F5",
+    "Scatter graphs"
+   ],
+   [
+    "F5",
+    "Time series"
+   ],
+   [
+    "F5",
+    "Sampling & types of data"
+   ],
+   [
+    "F6",
+    "Reading scales & measuring"
+   ],
+   [
+    "F6",
+    "Angles in polygons & angle words"
+   ],
+   [
+    "F6",
+    "Column vectors"
+   ],
+   [
+    "F6",
+    "Exact trig values"
+   ],
+   [
+    "F7",
+    "Expressions, equations & identities"
+   ],
+   [
+    "F7",
+    "Special sequences"
+   ],
+   [
+    "F7",
+    "Grouped data & freq. polygons"
+   ],
+   [
+    "F7",
+    "Area & volume units"
+   ]
+  ]
+ },
+ "tests": {
+  "H": [
+   {
+    "label": "Gold 1",
+    "rows": [
+     {
+      "topic": "h-relfreq",
+      "no": 1,
+      "title": "Probability essentials",
+      "cells": {
+       "Good": {
+        "q": 1,
+        "m": 2
+       },
+       "Great": {
+        "q": 11,
+        "m": 4
+       },
+       "Killer": {
+        "q": 21,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-ratiocombine",
+      "no": 2,
+      "title": "Combining & changing ratios",
+      "cells": {
+       "Good": {
+        "q": 2,
+        "m": 2
+       },
+       "Great": {
+        "q": 12,
+        "m": 4
+       },
+       "Killer": {
+        "grey": "Platinum: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-lines",
+      "no": 3,
+      "title": "Straight-line graphs: y = mx + c",
+      "cells": {
+       "Good": {
+        "q": 3,
+        "m": 2
+       },
+       "Great": {
+        "q": 13,
+        "m": 4
+       },
+       "Killer": {
+        "grey": "Platinum: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "percentages",
+      "no": 4,
+      "title": "Percentages of amounts",
+      "cells": {
+       "Good": {
+        "q": 4,
+        "m": 2
+       },
+       "Great": {
+        "q": 14,
+        "m": 3
+       },
+       "Killer": {
+        "q": 22,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "pctchange",
+      "no": 4,
+      "title": "Expressing as a percentage & percentage change",
+      "cells": {
+       "Good": {
+        "q": 5,
+        "m": 2
+       },
+       "Great": {
+        "q": 15,
+        "m": 3
+       },
+       "Killer": {
+        "q": 23,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "h-expand",
+      "no": 5,
+      "title": "Expanding brackets",
+      "cells": {
+       "Good": {
+        "q": 6,
+        "m": 2
+       },
+       "Great": {
+        "q": 16,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Platinum: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-units",
+      "no": 6,
+      "title": "Units & conversions",
+      "cells": {
+       "Good": {
+        "q": 7,
+        "m": 2
+       },
+       "Great": {
+        "q": 17,
+        "m": 3
+       },
+       "Killer": {
+        "q": 24,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "equations",
+      "no": 7,
+      "title": "Solving linear equations",
+      "cells": {
+       "Good": {
+        "q": 8,
+        "m": 2
+       },
+       "Great": {
+        "q": 18,
+        "m": 3
+       },
+       "Killer": {
+        "q": 25,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-angles",
+      "no": 8,
+      "title": "Angle facts with reasons",
+      "cells": {
+       "Good": {
+        "q": 9,
+        "m": 2
+       },
+       "Great": {
+        "q": 19,
+        "m": 3
+       },
+       "Killer": {
+        "q": 26,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "area",
+      "no": 9,
+      "title": "Area & perimeter",
+      "cells": {
+       "Good": {
+        "q": 10,
+        "m": 2
+       },
+       "Great": {
+        "q": 20,
+        "m": 3
+       },
+       "Killer": {
+        "q": 27,
+        "m": 4
+       }
+      }
+     }
+    ],
+    "total": 80
+   },
+   {
+    "label": "Gold 2",
+    "rows": [
+     {
+      "topic": "indices",
+      "no": 10,
+      "title": "Laws of indices",
+      "cells": {
+       "Good": {
+        "q": 1,
+        "m": 3
+       },
+       "Great": {
+        "q": 12,
+        "m": 3
+       },
+       "Killer": {
+        "q": 21,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "fractions",
+      "no": 11,
+      "title": "Fraction arithmetic",
+      "cells": {
+       "Good": {
+        "q": 2,
+        "m": 3
+       },
+       "Great": {
+        "q": 13,
+        "m": 5
+       },
+       "Killer": {
+        "q": 22,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-ratioshare",
+      "no": 12,
+      "title": "Sharing in a ratio",
+      "cells": {
+       "Good": {
+        "q": 3,
+        "m": 2
+       },
+       "Great": {
+        "q": 14,
+        "m": 3
+       },
+       "Killer": {
+        "q": 23,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-graphs",
+      "no": 13,
+      "title": "Recognising graph shapes",
+      "cells": {
+       "Good": {
+        "q": 4,
+        "m": 3
+       },
+       "Great": {
+        "q": 15,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Diamond: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-bounds",
+      "no": 14,
+      "title": "Bounds & error intervals",
+      "cells": {
+       "Good": {
+        "q": 5,
+        "m": 3
+       },
+       "Great": {
+        "grey": "Diamond: not needed yet"
+       },
+       "Killer": {
+        "grey": "Diamond: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-venn",
+      "no": 15,
+      "title": "Venn diagrams & set notation",
+      "cells": {
+       "Good": {
+        "q": 6,
+        "m": 3
+       },
+       "Great": {
+        "q": 16,
+        "m": 4
+       },
+       "Killer": {
+        "grey": "Diamond: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-inequalities",
+      "no": 17,
+      "title": "Linear inequalities",
+      "cells": {
+       "Good": {
+        "q": 7,
+        "m": 3
+       },
+       "Great": {
+        "q": 17,
+        "m": 3
+       },
+       "Killer": {
+        "q": 24,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-pythag",
+      "no": 18,
+      "title": "Pythagoras' theorem",
+      "cells": {
+       "Good": {
+        "q": 8,
+        "m": 4
+       },
+       "Great": {
+        "q": 18,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Diamond: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-trig",
+      "no": 21,
+      "title": "Trigonometry: SOH CAH TOA",
+      "cells": {
+       "Good": {
+        "q": 9,
+        "m": 3
+       },
+       "Great": {
+        "q": 19,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Diamond: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-volume",
+      "no": 22,
+      "title": "Volume & surface area",
+      "cells": {
+       "Good": {
+        "q": 10,
+        "m": 3
+       },
+       "Great": {
+        "q": 20,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Platinum: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-proportion",
+      "no": 23,
+      "title": "Direct & inverse proportion",
+      "cells": {
+       "Good": {
+        "q": 11,
+        "m": 4
+       },
+       "Great": {
+        "grey": "Diamond: not needed yet"
+       },
+       "Killer": {
+        "grey": "Diamond: not needed yet"
+       }
+      }
+     }
+    ],
+    "total": 80
+   },
+   {
+    "label": "Gold 3",
+    "rows": [
+     {
+      "topic": "h-transform",
+      "no": 25,
+      "title": "Transformations",
+      "cells": {
+       "Good": {
+        "q": 1,
+        "m": 3
+       },
+       "Great": {
+        "q": 12,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Platinum: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-compound",
+      "no": 26,
+      "title": "Compound interest, growth & decay",
+      "cells": {
+       "Good": {
+        "q": 2,
+        "m": 3
+       },
+       "Great": {
+        "q": 13,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Platinum: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-measures",
+      "no": 27,
+      "title": "Speed, density & pressure",
+      "cells": {
+       "Good": {
+        "q": 3,
+        "m": 3
+       },
+       "Great": {
+        "q": 14,
+        "m": 3
+       },
+       "Killer": {
+        "q": 21,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-factorise",
+      "no": 28,
+      "title": "Factorising quadratics",
+      "cells": {
+       "Good": {
+        "q": 4,
+        "m": 4
+       },
+       "Great": {
+        "q": 15,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Diamond: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-solvequad",
+      "no": 28,
+      "title": "Solving quadratic equations",
+      "cells": {
+       "Good": {
+        "q": 5,
+        "m": 3
+       },
+       "Great": {
+        "grey": "Diamond: not needed yet"
+       },
+       "Killer": {
+        "grey": "Diamond: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-stdform",
+      "no": 30,
+      "title": "Standard form",
+      "cells": {
+       "Good": {
+        "q": 6,
+        "m": 3
+       },
+       "Great": {
+        "q": 16,
+        "m": 3
+       },
+       "Killer": {
+        "q": 22,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-sequences",
+      "no": 31,
+      "title": "Sequences",
+      "cells": {
+       "Good": {
+        "q": 7,
+        "m": 3
+       },
+       "Great": {
+        "q": 17,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Diamond: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-estim",
+      "no": 33,
+      "title": "Estimation",
+      "cells": {
+       "Good": {
+        "q": 8,
+        "m": 2
+       },
+       "Great": {
+        "q": 18,
+        "m": 3
+       },
+       "Killer": {
+        "q": 23,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-identities",
+      "no": 34,
+      "title": "Identities & equivalence",
+      "cells": {
+       "Good": {
+        "q": 9,
+        "m": 3
+       },
+       "Great": {
+        "grey": "Platinum: not needed yet"
+       },
+       "Killer": {
+        "grey": "Diamond: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-primes",
+      "no": 35,
+      "title": "Primes, prime factors, HCF & LCM",
+      "cells": {
+       "Good": {
+        "q": 10,
+        "m": 3
+       },
+       "Great": {
+        "q": 19,
+        "m": 3
+       },
+       "Killer": {
+        "q": 24,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-averages",
+      "no": 36,
+      "title": "Averages: lists, tables & grouped data",
+      "cells": {
+       "Good": {
+        "q": 11,
+        "m": 3
+       },
+       "Great": {
+        "q": 20,
+        "m": 3
+       },
+       "Killer": {
+        "q": 25,
+        "m": 4
+       }
+      }
+     }
+    ],
+    "total": 80
+   },
+   {
+    "label": "Gold 4",
+    "rows": [
+     {
+      "topic": "h-fdp",
+      "no": 38,
+      "title": "FDP & recurring decimals",
+      "cells": {
+       "Good": {
+        "q": 1,
+        "m": 3
+       },
+       "Great": {
+        "grey": "Diamond: not needed yet"
+       },
+       "Killer": {
+        "grey": "Diamond: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-simul",
+      "no": 39,
+      "title": "Simultaneous equations",
+      "cells": {
+       "Good": {
+        "q": 2,
+        "m": 2
+       },
+       "Great": {
+        "q": 13,
+        "m": 6
+       },
+       "Killer": {
+        "grey": "Elite: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-trees",
+      "no": 40,
+      "title": "Tree diagrams",
+      "cells": {
+       "Good": {
+        "q": 3,
+        "m": 3
+       },
+       "Great": {
+        "grey": "Platinum: not needed yet"
+       },
+       "Killer": {
+        "grey": "Diamond: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-circlearea",
+      "no": 41,
+      "title": "Circles, arcs & sectors",
+      "cells": {
+       "Good": {
+        "q": 4,
+        "m": 2
+       },
+       "Great": {
+        "q": 14,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Platinum: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "reverse",
+      "no": 47,
+      "title": "Reverse percentages",
+      "cells": {
+       "Good": {
+        "q": 5,
+        "m": 3
+       },
+       "Great": {
+        "q": 15,
+        "m": 3
+       },
+       "Killer": {
+        "q": 20,
+        "m": 6
+       }
+      }
+     },
+     {
+      "topic": "polygons",
+      "no": 48,
+      "title": "Angles in polygons",
+      "cells": {
+       "Good": {
+        "q": 6,
+        "m": 3
+       },
+       "Great": {
+        "q": 16,
+        "m": 3
+       },
+       "Killer": {
+        "q": 21,
+        "m": 7
+       }
+      }
+     },
+     {
+      "topic": "rearrange",
+      "no": 49,
+      "title": "Rearranging formulae",
+      "cells": {
+       "Good": {
+        "q": 7,
+        "m": 3
+       },
+       "Great": {
+        "q": 17,
+        "m": 4
+       },
+       "Killer": {
+        "grey": "Diamond: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-reallife",
+      "no": 50,
+      "title": "Real-life & motion graphs",
+      "cells": {
+       "Good": {
+        "q": 8,
+        "m": 4
+       },
+       "Great": {
+        "grey": "Elite: not needed yet"
+       },
+       "Killer": {
+        "grey": "Elite: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-vectors",
+      "no": 51,
+      "title": "Vectors",
+      "cells": {
+       "Good": {
+        "q": 9,
+        "m": 4
+       },
+       "Great": {
+        "grey": "Diamond: not needed yet"
+       },
+       "Killer": {
+        "grey": "Elite: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-similar",
+      "no": 52,
+      "title": "Similar shapes: length, area & volume",
+      "cells": {
+       "Good": {
+        "q": 10,
+        "m": 3
+       },
+       "Great": {
+        "grey": "Diamond: not needed yet"
+       },
+       "Killer": {
+        "grey": "Diamond: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-shapes",
+      "no": 53,
+      "title": "Properties of shapes",
+      "cells": {
+       "Good": {
+        "q": 11,
+        "m": 3
+       },
+       "Great": {
+        "q": 18,
+        "m": 4
+       },
+       "Killer": {
+        "q": 22,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-exacttrig",
+      "no": 54,
+      "title": "Exact trig values",
+      "cells": {
+       "Good": {
+        "q": 12,
+        "m": 3
+       },
+       "Great": {
+        "q": 19,
+        "m": 4
+       },
+       "Killer": {
+        "grey": "Diamond: not needed yet"
+       }
+      }
+     }
+    ],
+    "total": 80
+   },
+   {
+    "label": "Platinum",
+    "rows": [
+     {
+      "topic": "h-negidx",
+      "no": 16,
+      "title": "Negative, zero & fractional indices",
+      "cells": {
+       "Good": {
+        "q": 1,
+        "m": 3
+       },
+       "Great": {
+        "q": 5,
+        "m": 4
+       },
+       "Killer": {
+        "q": 14,
+        "m": 5
+       }
+      }
+     },
+     {
+      "topic": "h-functions",
+      "no": 20,
+      "title": "Functions",
+      "cells": {
+       "Good": {
+        "q": 2,
+        "m": 4
+       },
+       "Great": {
+        "grey": "Diamond: not needed yet"
+       },
+       "Killer": {
+        "grey": "Diamond: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-counting",
+      "no": 42,
+      "title": "Counting outcomes (the product rule)",
+      "cells": {
+       "Good": {
+        "q": 3,
+        "m": 3
+       },
+       "Great": {
+        "q": 8,
+        "m": 4
+       },
+       "Killer": {
+        "q": 19,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "h-cumfreq",
+      "no": 46,
+      "title": "Cumulative frequency & box plots",
+      "cells": {
+       "Good": {
+        "q": 4,
+        "m": 3
+       },
+       "Great": {
+        "q": 9,
+        "m": 3
+       },
+       "Killer": {
+        "q": 20,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-identities",
+      "no": 34,
+      "title": "Identities & equivalence",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "q": 6,
+        "m": 4
+       },
+       "Killer": {
+        "grey": "Diamond: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-trees",
+      "no": 40,
+      "title": "Tree diagrams",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "q": 7,
+        "m": 5
+       },
+       "Killer": {
+        "grey": "Diamond: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-ratiocombine",
+      "no": 2,
+      "title": "Combining & changing ratios",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Killer": {
+        "q": 10,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-lines",
+      "no": 3,
+      "title": "Straight-line graphs: y = mx + c",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Killer": {
+        "q": 11,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "pctchange",
+      "no": 4,
+      "title": "Expressing as a percentage & percentage change",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Killer": {
+        "q": 12,
+        "m": 7
+       }
+      }
+     },
+     {
+      "topic": "h-expand",
+      "no": 5,
+      "title": "Expanding brackets",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Killer": {
+        "q": 13,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-volume",
+      "no": 22,
+      "title": "Volume & surface area",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Killer": {
+        "q": 15,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-transform",
+      "no": 25,
+      "title": "Transformations",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Killer": {
+        "q": 16,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-compound",
+      "no": 26,
+      "title": "Compound interest, growth & decay",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Killer": {
+        "q": 17,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-circlearea",
+      "no": 41,
+      "title": "Circles, arcs & sectors",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Killer": {
+        "q": 18,
+        "m": 4
+       }
+      }
+     }
+    ],
+    "total": 80
+   },
+   {
+    "label": "Diamond 1",
+    "rows": [
+     {
+      "topic": "h-circles",
+      "no": 19,
+      "title": "Circle theorems",
+      "cells": {
+       "Good": {
+        "q": 1,
+        "m": 2
+       },
+       "Great": {
+        "q": 11,
+        "m": 3
+       },
+       "Killer": {
+        "q": 20,
+        "m": 5
+       }
+      }
+     },
+     {
+      "topic": "h-surds",
+      "no": 29,
+      "title": "Surds",
+      "cells": {
+       "Good": {
+        "q": 2,
+        "m": 2
+       },
+       "Great": {
+        "q": 12,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Elite: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-algfrac",
+      "no": 32,
+      "title": "Algebraic fractions",
+      "cells": {
+       "Good": {
+        "q": 3,
+        "m": 2
+       },
+       "Great": {
+        "grey": "Elite: not needed yet"
+       },
+       "Killer": {
+        "grey": "Elite: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-perp",
+      "no": 43,
+      "title": "Parallel & perpendicular lines",
+      "cells": {
+       "Good": {
+        "q": 4,
+        "m": 3
+       },
+       "Great": {
+        "q": 13,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Elite: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-cts",
+      "no": 44,
+      "title": "Completing the square",
+      "cells": {
+       "Good": {
+        "q": 5,
+        "m": 3
+       },
+       "Great": {
+        "q": 14,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Elite: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-histograms",
+      "no": 45,
+      "title": "Histograms",
+      "cells": {
+       "Good": {
+        "q": 6,
+        "m": 2
+       },
+       "Great": {
+        "q": 15,
+        "m": 3
+       },
+       "Killer": {
+        "q": 21,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-congruence",
+      "no": 55,
+      "title": "Congruent triangles",
+      "cells": {
+       "Good": {
+        "q": 7,
+        "m": 3
+       },
+       "Great": {
+        "q": 16,
+        "m": 4
+       },
+       "Killer": {
+        "q": 22,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-sinerule",
+      "no": 56,
+      "title": "The sine rule",
+      "cells": {
+       "Good": {
+        "q": 8,
+        "m": 3
+       },
+       "Great": {
+        "q": 17,
+        "m": 3
+       },
+       "Killer": {
+        "q": 23,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-cosrule",
+      "no": 57,
+      "title": "The cosine rule",
+      "cells": {
+       "Good": {
+        "q": 9,
+        "m": 3
+       },
+       "Great": {
+        "q": 18,
+        "m": 4
+       },
+       "Killer": {
+        "q": 24,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "h-area",
+      "no": 58,
+      "title": "Area of a triangle: \u00bdab sin C",
+      "cells": {
+       "Good": {
+        "q": 10,
+        "m": 3
+       },
+       "Great": {
+        "q": 19,
+        "m": 4
+       },
+       "Killer": {
+        "q": 25,
+        "m": 4
+       }
+      }
+     }
+    ],
+    "total": 80
+   },
+   {
+    "label": "Diamond 2",
+    "rows": [
+     {
+      "topic": "h-bounds",
+      "no": 14,
+      "title": "Bounds & error intervals",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "q": 1,
+        "m": 3
+       },
+       "Killer": {
+        "q": 9,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-functions",
+      "no": 20,
+      "title": "Functions",
+      "cells": {
+       "Good": {
+        "grey": "Platinum: in earlier tests"
+       },
+       "Great": {
+        "q": 2,
+        "m": 2
+       },
+       "Killer": {
+        "q": 12,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-proportion",
+      "no": 23,
+      "title": "Direct & inverse proportion",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "q": 3,
+        "m": 3
+       },
+       "Killer": {
+        "q": 14,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-solvequad",
+      "no": 28,
+      "title": "Solving quadratic equations",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "q": 4,
+        "m": 3
+       },
+       "Killer": {
+        "q": 16,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-fdp",
+      "no": 38,
+      "title": "FDP & recurring decimals",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "q": 5,
+        "m": 2
+       },
+       "Killer": {
+        "q": 19,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "h-vectors",
+      "no": 51,
+      "title": "Vectors",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "q": 6,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Elite: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "h-similar",
+      "no": 52,
+      "title": "Similar shapes: length, area & volume",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "q": 7,
+        "m": 4
+       },
+       "Killer": {
+        "q": 22,
+        "m": 5
+       }
+      }
+     },
+     {
+      "topic": "h-graphs",
+      "no": 13,
+      "title": "Recognising graph shapes",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Killer": {
+        "q": 8,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "h-venn",
+      "no": 15,
+      "title": "Venn diagrams & set notation",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Killer": {
+        "q": 10,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-pythag",
+      "no": 18,
+      "title": "Pythagoras' theorem",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Killer": {
+        "q": 11,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "h-trig",
+      "no": 21,
+      "title": "Trigonometry: SOH CAH TOA",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Killer": {
+        "q": 13,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-factorise",
+      "no": 28,
+      "title": "Factorising quadratics",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Killer": {
+        "q": 15,
+        "m": 5
+       }
+      }
+     },
+     {
+      "topic": "h-sequences",
+      "no": 31,
+      "title": "Sequences",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Killer": {
+        "q": 17,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "h-identities",
+      "no": 34,
+      "title": "Identities & equivalence",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "grey": "Platinum: in earlier tests"
+       },
+       "Killer": {
+        "q": 18,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "h-trees",
+      "no": 40,
+      "title": "Tree diagrams",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "grey": "Platinum: in earlier tests"
+       },
+       "Killer": {
+        "q": 20,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "rearrange",
+      "no": 49,
+      "title": "Rearranging formulae",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Killer": {
+        "q": 21,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-exacttrig",
+      "no": 54,
+      "title": "Exact trig values",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Killer": {
+        "q": 23,
+        "m": 4
+       }
+      }
+     }
+    ],
+    "total": 80
+   },
+   {
+    "label": "Elite",
+    "rows": [
+     {
+      "topic": "h-algproof",
+      "no": 24,
+      "title": "Algebraic proof",
+      "cells": {
+       "Good": {
+        "q": 1,
+        "m": 7
+       },
+       "Great": {
+        "q": 3,
+        "m": 6
+       },
+       "Killer": {
+        "q": 7,
+        "m": 7
+       }
+      }
+     },
+     {
+      "topic": "h-graphtrans",
+      "no": 37,
+      "title": "Graph transformations",
+      "cells": {
+       "Good": {
+        "q": 2,
+        "m": 4
+       },
+       "Great": {
+        "q": 5,
+        "m": 5
+       },
+       "Killer": {
+        "q": 10,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-algfrac",
+      "no": 32,
+      "title": "Algebraic fractions",
+      "cells": {
+       "Good": {
+        "grey": "Diamond: in earlier tests"
+       },
+       "Great": {
+        "q": 4,
+        "m": 5
+       },
+       "Killer": {
+        "q": 9,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-reallife",
+      "no": 50,
+      "title": "Real-life & motion graphs",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "q": 6,
+        "m": 6
+       },
+       "Killer": {
+        "q": 14,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-surds",
+      "no": 29,
+      "title": "Surds",
+      "cells": {
+       "Good": {
+        "grey": "Diamond: in earlier tests"
+       },
+       "Great": {
+        "grey": "Diamond: in earlier tests"
+       },
+       "Killer": {
+        "q": 8,
+        "m": 6
+       }
+      }
+     },
+     {
+      "topic": "h-simul",
+      "no": 39,
+      "title": "Simultaneous equations",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Killer": {
+        "q": 11,
+        "m": 7
+       }
+      }
+     },
+     {
+      "topic": "h-perp",
+      "no": 43,
+      "title": "Parallel & perpendicular lines",
+      "cells": {
+       "Good": {
+        "grey": "Diamond: in earlier tests"
+       },
+       "Great": {
+        "grey": "Diamond: in earlier tests"
+       },
+       "Killer": {
+        "q": 12,
+        "m": 7
+       }
+      }
+     },
+     {
+      "topic": "h-cts",
+      "no": 44,
+      "title": "Completing the square",
+      "cells": {
+       "Good": {
+        "grey": "Diamond: in earlier tests"
+       },
+       "Great": {
+        "grey": "Diamond: in earlier tests"
+       },
+       "Killer": {
+        "q": 13,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "h-vectors",
+      "no": 51,
+      "title": "Vectors",
+      "cells": {
+       "Good": {
+        "grey": "Gold: in earlier tests"
+       },
+       "Great": {
+        "grey": "Diamond: in earlier tests"
+       },
+       "Killer": {
+        "q": 15,
+        "m": 4
+       }
+      }
+     }
+    ],
+    "total": 80
+   }
+  ],
+  "F": [
+   {
+    "label": "Bronze 1",
+    "rows": [
+     {
+      "topic": "f-money",
+      "no": 1,
+      "title": "Money & best buys",
+      "cells": {
+       "Good": {
+        "q": 1,
+        "m": 3
+       },
+       "Great": {
+        "q": 10,
+        "m": 3
+       },
+       "Killer": {
+        "q": 18,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-decimals",
+      "no": 2,
+      "title": "Calculating with decimals",
+      "cells": {
+       "Good": {
+        "q": 2,
+        "m": 3
+       },
+       "Great": {
+        "q": 11,
+        "m": 3
+       },
+       "Killer": {
+        "q": 19,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-written",
+      "no": 3,
+      "title": "Written methods",
+      "cells": {
+       "Good": {
+        "q": 3,
+        "m": 3
+       },
+       "Great": {
+        "q": 12,
+        "m": 5
+       },
+       "Killer": {
+        "q": 20,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-notation",
+      "no": 4,
+      "title": "Algebraic notation & simplifying",
+      "cells": {
+       "Good": {
+        "q": 4,
+        "m": 3
+       },
+       "Great": {
+        "q": 13,
+        "m": 3
+       },
+       "Killer": {
+        "q": 21,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-powers",
+      "no": 5,
+      "title": "Squares, cubes & roots",
+      "cells": {
+       "Good": {
+        "q": 5,
+        "m": 3
+       },
+       "Great": {
+        "q": 14,
+        "m": 3
+       },
+       "Killer": {
+        "q": 22,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-solve",
+      "no": 6,
+      "title": "Solving equations",
+      "cells": {
+       "Good": {
+        "q": 6,
+        "m": 3
+       },
+       "Great": {
+        "q": 15,
+        "m": 5
+       },
+       "Killer": {
+        "grey": "Silver: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-prob",
+      "no": 7,
+      "title": "Probability",
+      "cells": {
+       "Good": {
+        "q": 7,
+        "m": 4
+       },
+       "Great": {
+        "grey": "Silver: not needed yet"
+       },
+       "Killer": {
+        "grey": "Silver: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-time",
+      "no": 8,
+      "title": "Time & timetables",
+      "cells": {
+       "Good": {
+        "q": 8,
+        "m": 3
+       },
+       "Great": {
+        "q": 16,
+        "m": 3
+       },
+       "Killer": {
+        "q": 23,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-subst",
+      "no": 9,
+      "title": "Substitution",
+      "cells": {
+       "Good": {
+        "q": 9,
+        "m": 3
+       },
+       "Great": {
+        "q": 17,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Silver: not needed yet"
+       }
+      }
+     }
+    ],
+    "total": 80
+   },
+   {
+    "label": "Bronze 2",
+    "rows": [
+     {
+      "topic": "f-units",
+      "no": 10,
+      "title": "Metric units",
+      "cells": {
+       "Good": {
+        "q": 1,
+        "m": 2
+       },
+       "Great": {
+        "q": 15,
+        "m": 3
+       },
+       "Killer": {
+        "q": 26,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-pctamt",
+      "no": 11,
+      "title": "Percentages of amounts",
+      "cells": {
+       "Good": {
+        "q": 2,
+        "m": 2
+       },
+       "Great": {
+        "q": 16,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Silver: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-fracamt",
+      "no": 12,
+      "title": "Fractions of amounts",
+      "cells": {
+       "Good": {
+        "q": 3,
+        "m": 2
+       },
+       "Great": {
+        "q": 17,
+        "m": 3
+       },
+       "Killer": {
+        "q": 27,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-ratiosimp",
+      "no": 13,
+      "title": "Writing & simplifying ratios",
+      "cells": {
+       "Good": {
+        "q": 4,
+        "m": 2
+       },
+       "Great": {
+        "q": 18,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Silver: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-negatives",
+      "no": 14,
+      "title": "Negative numbers",
+      "cells": {
+       "Good": {
+        "q": 5,
+        "m": 2
+       },
+       "Great": {
+        "q": 19,
+        "m": 3
+       },
+       "Killer": {
+        "q": 28,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "f-place",
+      "no": 15,
+      "title": "Place value & ordering",
+      "cells": {
+       "Good": {
+        "q": 6,
+        "m": 2
+       },
+       "Great": {
+        "q": 20,
+        "m": 3
+       },
+       "Killer": {
+        "q": 29,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-forming",
+      "no": 16,
+      "title": "Forming expressions & equations",
+      "cells": {
+       "Good": {
+        "q": 7,
+        "m": 2
+       },
+       "Great": {
+        "grey": "Silver: not needed yet"
+       },
+       "Killer": {
+        "grey": "Silver: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-area",
+      "no": 17,
+      "title": "Area",
+      "cells": {
+       "Good": {
+        "q": 8,
+        "m": 2
+       },
+       "Great": {
+        "q": 21,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Silver: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-angles",
+      "no": 18,
+      "title": "Angles",
+      "cells": {
+       "Good": {
+        "q": 9,
+        "m": 2
+       },
+       "Great": {
+        "grey": "Silver: not needed yet"
+       },
+       "Killer": {
+        "grey": "Silver: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-fdp",
+      "no": 19,
+      "title": "Fractions, decimals & percentages",
+      "cells": {
+       "Good": {
+        "q": 10,
+        "m": 2
+       },
+       "Great": {
+        "q": 22,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Bronze: in earlier tests"
+       }
+      }
+     },
+     {
+      "topic": "f-rounding",
+      "no": 20,
+      "title": "Rounding, estimating & error intervals",
+      "cells": {
+       "Good": {
+        "q": 11,
+        "m": 2
+       },
+       "Great": {
+        "q": 23,
+        "m": 3
+       },
+       "Killer": {
+        "q": 30,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-proportion",
+      "no": 21,
+      "title": "Proportion, recipes & exchange rates",
+      "cells": {
+       "Good": {
+        "q": 12,
+        "m": 2
+       },
+       "Great": {
+        "q": 24,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Silver: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-averages",
+      "no": 22,
+      "title": "Averages & range",
+      "cells": {
+       "Good": {
+        "q": 13,
+        "m": 2
+       },
+       "Great": {
+        "grey": "Silver: not needed yet"
+       },
+       "Killer": {
+        "grey": "Silver: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-ratioshare",
+      "no": 23,
+      "title": "Sharing in a ratio",
+      "cells": {
+       "Good": {
+        "q": 14,
+        "m": 2
+       },
+       "Great": {
+        "q": 25,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Silver: not needed yet"
+       }
+      }
+     }
+    ],
+    "total": 80
+   },
+   {
+    "label": "Bronze 3",
+    "rows": [
+     {
+      "topic": "f-factors",
+      "no": 24,
+      "title": "Factors, multiples & primes",
+      "cells": {
+       "Good": {
+        "q": 1,
+        "m": 3
+       },
+       "Great": {
+        "grey": "Silver: not needed yet"
+       },
+       "Killer": {
+        "grey": "Silver: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-fracsimp",
+      "no": 25,
+      "title": "Equivalent & simplifying fractions",
+      "cells": {
+       "Good": {
+        "q": 2,
+        "m": 2
+       },
+       "Great": {
+        "q": 18,
+        "m": 3
+       },
+       "Killer": {
+        "q": 27,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-perim",
+      "no": 26,
+      "title": "Perimeter",
+      "cells": {
+       "Good": {
+        "q": 3,
+        "m": 2
+       },
+       "Great": {
+        "q": 19,
+        "m": 3
+       },
+       "Killer": {
+        "q": 28,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-coords",
+      "no": 27,
+      "title": "Coordinates & midpoints",
+      "cells": {
+       "Good": {
+        "q": 4,
+        "m": 3
+       },
+       "Great": {
+        "grey": "Gold: not needed yet"
+       },
+       "Killer": {
+        "grey": "Gold: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-pctchange",
+      "no": 28,
+      "title": "Percentage change",
+      "cells": {
+       "Good": {
+        "q": 5,
+        "m": 3
+       },
+       "Great": {
+        "grey": "Silver: not needed yet"
+       },
+       "Killer": {
+        "grey": "Gold: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-fracarith",
+      "no": 30,
+      "title": "Fraction operations",
+      "cells": {
+       "Good": {
+        "q": 6,
+        "m": 2
+       },
+       "Great": {
+        "q": 20,
+        "m": 3
+       },
+       "Killer": {
+        "grey": "Silver: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-sequences",
+      "no": 30,
+      "title": "Sequences",
+      "cells": {
+       "Good": {
+        "q": 7,
+        "m": 3
+       },
+       "Great": {
+        "grey": "Silver: not needed yet"
+       },
+       "Killer": {
+        "grey": "Silver: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-scale",
+      "no": 31,
+      "title": "Scale drawings & maps",
+      "cells": {
+       "Good": {
+        "q": 8,
+        "m": 2
+       },
+       "Great": {
+        "q": 21,
+        "m": 2
+       },
+       "Killer": {
+        "grey": "Silver: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-bidmas",
+      "no": 32,
+      "title": "Order of operations",
+      "cells": {
+       "Good": {
+        "q": 9,
+        "m": 2
+       },
+       "Great": {
+        "q": 22,
+        "m": 2
+       },
+       "Killer": {
+        "q": 29,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "f-lines",
+      "no": 33,
+      "title": "Straight-line graphs",
+      "cells": {
+       "Good": {
+        "q": 10,
+        "m": 3
+       },
+       "Great": {
+        "grey": "Gold: not needed yet"
+       },
+       "Killer": {
+        "grey": "Gold: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-counting",
+      "no": 34,
+      "title": "Listing outcomes",
+      "cells": {
+       "Good": {
+        "q": 11,
+        "m": 3
+       },
+       "Great": {
+        "grey": "Gold: not needed yet"
+       },
+       "Killer": {
+        "grey": "Gold: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-algreason",
+      "no": 36,
+      "title": "Algebraic reasoning: show that",
+      "cells": {
+       "Good": {
+        "q": 12,
+        "m": 2
+       },
+       "Great": {
+        "grey": "Silver: not needed yet"
+       },
+       "Killer": {
+        "grey": "Gold: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-charts",
+      "no": 39,
+      "title": "Charts, tables & pie charts",
+      "cells": {
+       "Good": {
+        "q": 13,
+        "m": 2
+       },
+       "Great": {
+        "q": 23,
+        "m": 2
+       },
+       "Killer": {
+        "q": 30,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "f-shapes",
+      "no": 40,
+      "title": "2D shapes, circles & symmetry",
+      "cells": {
+       "Good": {
+        "q": 14,
+        "m": 2
+       },
+       "Great": {
+        "q": 24,
+        "m": 2
+       },
+       "Killer": {
+        "q": 31,
+        "m": 2
+       }
+      }
+     },
+     {
+      "topic": "f-volume",
+      "no": 42,
+      "title": "Volume",
+      "cells": {
+       "Good": {
+        "q": 15,
+        "m": 3
+       },
+       "Great": {
+        "grey": "Silver: not needed yet"
+       },
+       "Killer": {
+        "grey": "Silver: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-freqtree",
+      "no": 46,
+      "title": "Frequency trees",
+      "cells": {
+       "Good": {
+        "q": 16,
+        "m": 2
+       },
+       "Great": {
+        "q": 25,
+        "m": 2
+       },
+       "Killer": {
+        "grey": "Silver: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-functions",
+      "no": 48,
+      "title": "Function machines",
+      "cells": {
+       "Good": {
+        "q": 17,
+        "m": 2
+       },
+       "Great": {
+        "q": 26,
+        "m": 2
+       },
+       "Killer": {
+        "q": 32,
+        "m": 2
+       }
+      }
+     }
+    ],
+    "total": 80
+   },
+   {
+    "label": "Silver 1",
+    "rows": [
+     {
+      "topic": "f-indices",
+      "no": 29,
+      "title": "Index laws",
+      "cells": {
+       "Good": {
+        "q": 1,
+        "m": 4
+       },
+       "Great": {
+        "q": 9,
+        "m": 4
+       },
+       "Killer": {
+        "q": 18,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "f-expand",
+      "no": 35,
+      "title": "Expanding & factorising (page 1)",
+      "cells": {
+       "Good": {
+        "q": 2,
+        "m": 4
+       },
+       "Great": {
+        "q": 10,
+        "m": 5
+       },
+       "Killer": {
+        "q": 19,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-realgraph",
+      "no": 38,
+      "title": "Real-life graphs",
+      "cells": {
+       "Good": {
+        "q": 3,
+        "m": 3
+       },
+       "Great": {
+        "q": 11,
+        "m": 4
+       },
+       "Killer": {
+        "q": 20,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "f-relfreq",
+      "no": 41,
+      "title": "Relative frequency",
+      "cells": {
+       "Good": {
+        "q": 4,
+        "m": 4
+       },
+       "Great": {
+        "q": 12,
+        "m": 3
+       },
+       "Killer": {
+        "q": 21,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-rearr",
+      "no": 44,
+      "title": "Rearranging formulae",
+      "cells": {
+       "Good": {
+        "q": 5,
+        "m": 4
+       },
+       "Great": {
+        "grey": "Gold: not needed yet"
+       },
+       "Killer": {
+        "grey": "Gold: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-venn",
+      "no": 45,
+      "title": "Venn diagrams",
+      "cells": {
+       "Good": {
+        "q": 6,
+        "m": 3
+       },
+       "Great": {
+        "grey": "Gold: not needed yet"
+       },
+       "Killer": {
+        "grey": "Gold: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-ineq",
+      "no": 49,
+      "title": "Inequalities",
+      "cells": {
+       "Good": {
+        "q": 7,
+        "m": 3
+       },
+       "Great": {
+        "q": 13,
+        "m": 4
+       },
+       "Killer": {
+        "q": 22,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "f-prob",
+      "no": 7,
+      "title": "Probability",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "q": 8,
+        "m": 3
+       },
+       "Killer": {
+        "q": 15,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-solve",
+      "no": 6,
+      "title": "Solving equations",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Killer": {
+        "q": 14,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-subst",
+      "no": 9,
+      "title": "Substitution",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Killer": {
+        "q": 16,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "f-pctamt",
+      "no": 11,
+      "title": "Percentages of amounts",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Killer": {
+        "q": 17,
+        "m": 4
+       }
+      }
+     }
+    ],
+    "total": 80
+   },
+   {
+    "label": "Silver 2",
+    "rows": [
+     {
+      "topic": "f-forming",
+      "no": 16,
+      "title": "Forming expressions & equations",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "q": 1,
+        "m": 5
+       },
+       "Killer": {
+        "q": 10,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "f-angles",
+      "no": 18,
+      "title": "Angles",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "q": 2,
+        "m": 5
+       },
+       "Killer": {
+        "q": 12,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "f-averages",
+      "no": 22,
+      "title": "Averages & range",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "q": 3,
+        "m": 4
+       },
+       "Killer": {
+        "q": 14,
+        "m": 2
+       }
+      }
+     },
+     {
+      "topic": "f-factors",
+      "no": 24,
+      "title": "Factors, multiples & primes",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "q": 4,
+        "m": 4
+       },
+       "Killer": {
+        "q": 16,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-pctchange",
+      "no": 28,
+      "title": "Percentage change",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "q": 5,
+        "m": 5
+       },
+       "Killer": {
+        "grey": "Gold: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-sequences",
+      "no": 30,
+      "title": "Sequences",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "q": 6,
+        "m": 4
+       },
+       "Killer": {
+        "q": 18,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "f-algreason",
+      "no": 36,
+      "title": "Algebraic reasoning: show that",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "q": 7,
+        "m": 4
+       },
+       "Killer": {
+        "grey": "Gold: not needed yet"
+       }
+      }
+     },
+     {
+      "topic": "f-volume",
+      "no": 42,
+      "title": "Volume",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "q": 8,
+        "m": 4
+       },
+       "Killer": {
+        "q": 20,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "f-ratiosimp",
+      "no": 13,
+      "title": "Writing & simplifying ratios",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Killer": {
+        "q": 9,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-area",
+      "no": 17,
+      "title": "Area",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Killer": {
+        "q": 11,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-proportion",
+      "no": 21,
+      "title": "Proportion, recipes & exchange rates",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Killer": {
+        "q": 13,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-ratioshare",
+      "no": 23,
+      "title": "Sharing in a ratio",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Killer": {
+        "q": 15,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "f-fracarith",
+      "no": 30,
+      "title": "Fraction operations",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Killer": {
+        "q": 17,
+        "m": 5
+       }
+      }
+     },
+     {
+      "topic": "f-scale",
+      "no": 31,
+      "title": "Scale drawings & maps",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Killer": {
+        "q": 19,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "f-freqtree",
+      "no": 46,
+      "title": "Frequency trees",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Killer": {
+        "q": 21,
+        "m": 4
+       }
+      }
+     }
+    ],
+    "total": 80
+   },
+   {
+    "label": "Gold",
+    "rows": [
+     {
+      "topic": "f-expand-pg2",
+      "no": 35,
+      "title": "Expanding & factorising (page 2)",
+      "cells": {
+       "Good": {
+        "q": 1,
+        "m": 3
+       },
+       "Great": {
+        "q": 8,
+        "m": 3
+       },
+       "Killer": {
+        "q": 18,
+        "m": 5
+       }
+      }
+     },
+     {
+      "topic": "f-speed",
+      "no": 37,
+      "title": "Speed, density & pressure",
+      "cells": {
+       "Good": {
+        "q": 2,
+        "m": 3
+       },
+       "Great": {
+        "q": 9,
+        "m": 4
+       },
+       "Killer": {
+        "q": 20,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "f-stdform",
+      "no": 43,
+      "title": "Standard form",
+      "cells": {
+       "Good": {
+        "q": 3,
+        "m": 3
+       },
+       "Great": {
+        "q": 10,
+        "m": 4
+       },
+       "Killer": {
+        "q": 21,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "f-trig",
+      "no": 47,
+      "title": "Trigonometry: SOH CAH TOA",
+      "cells": {
+       "Good": {
+        "q": 4,
+        "m": 3
+       },
+       "Great": {
+        "q": 13,
+        "m": 4
+       },
+       "Killer": {
+        "q": 24,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "f-coords",
+      "no": 27,
+      "title": "Coordinates & midpoints",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "q": 5,
+        "m": 3
+       },
+       "Killer": {
+        "q": 14,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-lines",
+      "no": 33,
+      "title": "Straight-line graphs",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "q": 6,
+        "m": 3
+       },
+       "Killer": {
+        "q": 16,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "f-counting",
+      "no": 34,
+      "title": "Listing outcomes",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "q": 7,
+        "m": 3
+       },
+       "Killer": {
+        "q": 17,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "f-rearr",
+      "no": 44,
+      "title": "Rearranging formulae",
+      "cells": {
+       "Good": {
+        "grey": "Silver: in earlier tests"
+       },
+       "Great": {
+        "q": 11,
+        "m": 4
+       },
+       "Killer": {
+        "q": 22,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-venn",
+      "no": 45,
+      "title": "Venn diagrams",
+      "cells": {
+       "Good": {
+        "grey": "Silver: in earlier tests"
+       },
+       "Great": {
+        "q": 12,
+        "m": 2
+       },
+       "Killer": {
+        "q": 23,
+        "m": 3
+       }
+      }
+     },
+     {
+      "topic": "f-pctchange",
+      "no": 28,
+      "title": "Percentage change",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "grey": "Silver: in earlier tests"
+       },
+       "Killer": {
+        "q": 15,
+        "m": 4
+       }
+      }
+     },
+     {
+      "topic": "f-algreason",
+      "no": 36,
+      "title": "Algebraic reasoning: show that",
+      "cells": {
+       "Good": {
+        "grey": "Bronze: in earlier tests"
+       },
+       "Great": {
+        "grey": "Silver: in earlier tests"
+       },
+       "Killer": {
+        "q": 19,
+        "m": 3
+       }
+      }
+     }
+    ],
+    "total": 80
+   }
+  ]
+ }
+}

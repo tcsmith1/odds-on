@@ -1,0 +1,31 @@
+1|1|solving linear equations
+2|1|comparing decimal sizes
+3|1|algebraic expressions with fractions
+4|1|powers of ten
+5|3|bank statement balance calculations
+6|2|number placement arithmetic puzzle
+7|3|negative number differences
+8|4|combinations and probability
+9|2|multiplication and fraction simplification
+10|3|unit price comparison
+11|4|probability and grid positions
+12|2|scale drawings
+13|4|area of triangle and circle
+14|6|rates and time calculations
+15|3|quadratic graphs
+16|3|scale maps and constructions
+17|2|expanding single bracket
+18|5|scatter graphs and correlation
+19|3|perimeter with algebra
+20|2|nth term sequences
+21|1|circle properties vocabulary
+22|1|rounding and bounds
+23|3|sharing in ratio
+24|1|similar rectangles
+25|1|gradient of straight lines
+26|5|Venn diagrams and percentages
+27|3|unit conversion pressure
+28|3|mean and range
+29|2|isometric drawings elevation plan
+30|3|percentages and prime numbers
+31|2|interior angles of polygons

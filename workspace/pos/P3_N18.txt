@@ -1,0 +1,28 @@
+1|1|vector translation direction
+2|1|fraction of kilometres
+3|1|nth term linear sequence
+4|1|lowest common multiple
+5|2|error interval rounding
+6|4|time series graph
+7|3|prime number algebra
+8|3|compound percentage repayment
+9|5|circuit perimeter and laps
+10|2|solving inequality
+11|2|trigonometry angle
+12|1|graph criticism
+13|1|expected frequency probability
+14|3|mean with new value
+15|5|surface area cost comparison
+16|4|combined probability proof
+17|1|powers and indices
+18|3|histogram frequency density
+19|3|bounds with rounding
+20|3|transforming quadratic curve
+21|5|speed distance time
+22|3|iterative formula approximation
+23|5|similar triangles height
+24|4|sphere and cone volume
+25|1|reflection invariant vertices
+26|4|inverse function
+27|8|line intersecting circle
+28|1|quadratic gradient sign

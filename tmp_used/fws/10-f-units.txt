@@ -1,0 +1,117 @@
+ 
+ Metric units 
+ Foundation Top 30 · No. 10
+ Metric units
+  Good
+ 1 cm = 10 mm, 1 m = 100 cm, 1 km = 1000 m, 1 kg = 1000 g, 1 litre = 1000 ml. Convert.
+ Sparx U388
+1.  3 cm → mm
+2.  50 mm → cm
+3.  4 m → cm
+4.  250 cm → m
+5.  2 km → m
+6.  3500 m → km
+7.  5 kg → g
+8.  750 g → kg
+9.  3 litres → ml
+10.  1500 ml → litres
+11.  6.5 cm → mm
+12.  0.8 m → cm
+13.  1.2 kg → g
+14.  40 mm → cm
+15.  7 m → mm
+16.  0.5 litres → ml
+17.  4.2 km → m
+18.  600 cm → m
+19.  9000 g → kg
+20.  2.5 litres → ml
+21.  12 cm → mm
+22.  0.3 km → m
+23.  450 ml → litres
+24.  1.75 m → cm
+ Great
+ Harder conversions, area units and calculations.
+ Sparx U388 U248
+25.  0.35 m → mm
+26.  2.04 km → m
+27.  85 g → kg
+28.  4.5 litres → ml
+29.  1 tonne → kg
+30.  3.2 tonnes → kg
+31.  Order, smallest first: 1.2 m, 125 cm, 1150 mm
+32.  0.5 km + 350 m, in m
+33.  2.5 kg − 800 g, in g
+34.  1.5 litres + 250 ml, in ml
+35.  How many mm² in 1 cm²?
+36.  How many 250 ml cups fill a 2 litre bottle?
+37.  How many cm² in 1 m²?
+38.  3 m² → cm²
+39.  40 000 cm² → m²
+40.  1 litre = 1000 cm³. 4500 cm³ → litres
+41.  Order, largest first: 0.6 kg, 650 g, 0.065 kg
+42.  How many 330 ml cans make 2.31 litres?
+43.  2.4 km − 750 m, in km
+44.  A 1.5 m plank is cut into 6 equal pieces. Length in cm?
+ Killer
+ Exam-style problems.
+ Sparx U388
+45.  A recipe needs 350 g of butter. Butter comes in 250 g blocks at £2.15. How much does the butter cost?
+46.  A 5 m rope is cut into 8 equal pieces. How long is each piece, in cm?
+47.  Jo walks 1.8 km to school and back each day for 5 days. How far is that in km?
+48.  A jug holds 1.2 litres. How many 150 ml glasses can it fill?
+49.  A box holds 24 tins of 410 g each. The box itself weighs 350 g. Find the total mass in kg.
+50.  Which is heavier: 3 bags of 750 g, or 2 bags of 1.2 kg? By how many grams?
+51.  A tank is 50 cm by 40 cm by 30 cm. How many litres does it hold?
+52.  Ben says 1 m² = 100 cm². Explain his mistake.
+53.  A medicine dose is 5 ml, twice a day. A bottle holds 0.2 litres. How many days does it last?
+54.  Tiles are 20 cm by 20 cm. How many are needed to cover a 3 m by 2 m floor?
+  
+ Units & conversions 
+ Foundation Top 30 · No. 10 · page 2: extra practice (Higher pack)
+ Units & conversions
+  Good
+ Convert. Q11–12: use the rate given.
+ Sparx U388 U497
+1.  3.5 km to m
+2.  450 cm to m
+3.  2.3 kg to g
+4.  750 ml to litres
+5.  2.5 hours to minutes
+6.  85 mm to cm
+7.  1 h 45 min in hours
+8.  Which is longer: 1.2 km or 1150 m?
+9.  How many 250 ml glasses can be filled from a 2 litre bottle?
+10.  A film starts at 19:40 and lasts 2 h 35 min. When does it end?
+11.  £1 = €1.16. Change £50 to euros.
+12.  5 miles = 8 km. Change 75 miles to km.
+ Great
+ Area, volume and compound units. Use the conversions given.
+ Sparx U248 U468 U388
+13.  5 m² to cm²
+14.  40 000 cm² to m²
+15.  3 cm² to mm²
+16.  2 m³ to cm³
+17.  4500 cm³ to litres (1 litre = 1000 cm³)
+18.  2.4 hours in hours and minutes
+19.  72 km/h to m/s
+20.  15 m/s to km/h
+21.  1 inch = 2.54 cm. Change 30 cm to inches.
+22.  £1 = $1.27. A book costs $40. Find its price in pounds.
+23.  A density of 8 g/cm³ in kg/m³
+24.  A rate of 1.5 litres per minute in ml per second
+ Killer
+ Problem solving: convert inside the problem. Show your units.
+ Sparx U663 U468 U256
+25.  A tank is 1.2 m by 50 cm by 40 cm. How many litres does it hold?
+26.  A tap drips 15 ml per second. How many litres is that per hour?
+27.  1 inch = 2.54 cm and 1 foot = 12 inches. Who is taller, Amy (2 m) or Raj (6 feet 6 inches)? By how many cm?
+28.  A pool is 25 m by 10 m by 1.5 m. It fills at 50 litres per minute. How many hours does it take?
+29.  5 miles = 8 km. A car uses 1 litre of fuel every 16 km. How many litres does it use for 200 miles?
+30.  A runner covers 100 m in 12.5 seconds. Find the speed in km/h.
+31.  Which is faster: 30 m/s or 100 km/h? Show how you know.
+32.  A watch costs £85 in London and $105 in New York. £1 = $1.27. Where is it cheaper, and by how much in pounds?
+33.  Ben says 1 m² = 100 cm². Explain his mistake and give the correct value.
+34.  A 0.5 m³ tank fills at 5 litres per minute. How long does it take? Give hours and minutes.
+35.  1 litre of paint covers 12 m². A wall is 4.5 m by 280 cm. It needs two coats. How much paint is needed?
+36.  Gold has density 19.3 g/cm³. Find the mass, in kg, of a 2 cm by 3 cm by 10 cm gold bar.
+ Extra practice: this page is from the Higher pack, and everything on it is Foundation content Answers on a separate sheet 

@@ -1,0 +1,26 @@
+1|3|sequences and term-to-term rules
+2|3|money and cost calculations
+3|4|solving equations and simplifying
+4|3|coordinates, midpoints and rhombus
+5|3|range and mean
+6|6|angles on a line and triangles
+7|3|multiplication and division word problem
+8|3|completing pictograms from data
+9|2|combinations and systematic listing
+10|3|fractions, percentages and decimals
+11|3|inequalities and number statements
+12|5|substitution, rearranging and simplifying
+13|2|time calculations with units
+14|4|pie charts and proportion
+15|4|graphs of volume and rate
+16|2|line symmetry and shading
+17|3|map scales and unit conversion
+18|1|inverse proportion
+19|2|Pythagoras' theorem proof
+20|3|relative frequency and probability
+21|2|density, mass and volume
+22|3|trigonometry in right-angled triangles
+23|2|error intervals and rounding
+24|3|percentage increase and reverse
+25|3|algebraic terms and multiplication
+26|5|area of rectangle with ratio

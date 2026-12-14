@@ -1,0 +1,67 @@
+ 
+ Angles (page 1) 
+  Angles
+  Good
+ Straight lines, points, triangles, quadrilaterals and types of angle.
+ Sparx U390 U628
+1.  Find x. 130° x 
+2.  Find x. 65° x 
+3.  Find x. 120° 150° x 
+4.  Find x. 90° 110° x 
+5.  Find x. 60° 70° x 
+6.  Find x. 45° 80° x 
+7.  Find x. 35° x 
+8.  Find x. 62° x 
+9.  Two angles on a straight line. One is 75°. Find the other.
+10.  Two angles in a triangle are 90° and 40°. Find the third.
+11.  Angles at a point: 100°, 140° and x. Find x.
+12.  Type of angle: 125°?
+13.  Type of angle: 40°?
+14.  Type of angle: 200°?
+15.  A triangle has angles 45°, 45° and x. Find x.
+16.  Angles on a straight line: 50°, 60° and x. Find x.
+17.  Each angle in an equilateral triangle?
+18.  Angles in a quadrilateral add up to?
+19.  A quadrilateral has angles 90°, 90°, 100° and x. Find x.
+20.  Angles around a point add up to?
+21.  A right angle is split into 2 parts. One is 27°. Find the other.
+22.  Angles at a point: 85°, 95°, 110° and x. Find x.
+23.  Triangle: 38° and 67°. Find the third angle.
+24.  Quadrilateral: 72°, 108°, 95° and x. Find x.
+  
+ Angles (page 2) 
+  Angles
+  Great
+ Grade 4+ section Q25–27 use the diagram. Isosceles triangles, parallel lines and polygons. Give reasons.
+ Sparx U655 U826 U427
+ 65° p q r 
+25.  Find angle p. Give a reason.
+26.  Find angle q. Give a reason.
+27.  Find angle r. Give a reason.
+28.  Find x and y. y 70° x 
+29.  An isosceles triangle has a top angle of 40°. Find each base angle.
+30.  An isosceles triangle has base angles of 65°. Find the top angle.
+31.  Two angles of a triangle are 50° and 60°. Find the exterior angle at the third corner.
+32.  Quadrilateral: 85°, 95° and 110°. Find the fourth angle.
+33.  Can a triangle have angles 50°, 60° and 80°? Explain.
+34.  Two angles on a straight line are 2x and 3x. Find x.
+35.  An isosceles triangle has one angle of 100°. Find the other two.
+36.  Angles at a point are x, x, 2x and 160°. Find x.
+37.  Find the sum of the interior angles of a pentagon.
+38.  Find each exterior angle of a regular hexagon.
+39.  Find each interior angle of a regular octagon.
+40.  A regular polygon has exterior angles of 40°. How many sides?
+ Killer
+ Grade 4+ section Exam-style: several rules, algebra and reasons.
+ Sparx U826 U427
+41.  ABC is isosceles with AB = AC. Angle BAC = 36°. BC is extended to D. Find angle ACD. Give reasons.
+42.  The angles of a quadrilateral are x, 2x, 3x and 4x. Find the largest angle.
+43.  A line crosses two parallel lines. Two alternate angles are 3x + 10 and 2x + 40. Find x.
+44.  The angles in a triangle are in the ratio 1 : 2 : 6. Find the largest angle.
+45.  Explain why a triangle cannot have two obtuse angles.
+46.  The interior angle of a regular polygon is 150°. How many sides does it have?
+47.  A pentagon has angles 100°, 110°, 95°, 120° and x. Find x.
+48.  Ali says x = 70° “because base angles are equal”. In triangle ABC, AB = BC and angle A = 70°. Find angle B, giving reasons.
+49.  Show that the angles of a quadrilateral with angles 2x, 3x + 10, x + 50 and 4x add to 360° when x = 30.
+50.  Two angles of an isosceles triangle are 50° and x. Find all the possible values of x.
+ 

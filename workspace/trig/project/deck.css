@@ -1,0 +1,33 @@
+body{font-family:'Inter',sans-serif;color:#16181D}
+section.ws{background:#FAFAF7;padding:88px 112px;display:flex;flex-direction:column;gap:36px}
+.top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid #16181D;padding-bottom:14px}
+.top h2{margin:0;font-family:'Space Grotesk',sans-serif;font-size:60px;font-weight:700;color:#16181D}
+.tag{margin:0;font-size:28px;font-weight:600;color:#4A4E57}
+.cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:56px;flex:1}
+.col{display:flex;flex-direction:column;gap:8px}
+.col h3{margin:0;font-family:'Space Grotesk',sans-serif;font-size:52px;font-weight:700}
+.col h3.good{color:#1B7A3A}.col h3.great{color:#A35F00}.col h3.killer{color:#B3261E}
+.instr{margin:0 0 10px 0;font-size:26px;color:#4A4E57}
+.list{display:flex;flex-direction:column;justify-content:space-between;flex:1}
+.q{margin:0;font-size:34px;line-height:1.2;color:#16181D}
+.row{display:flex;align-items:center;gap:10px}
+.frac{display:flex;flex-direction:column;align-items:center}
+.fn{margin:0;font-size:26px;line-height:1.1;padding:0 4px 2px 4px;border-bottom:2px solid #16181D;color:#16181D}
+.fd{margin:0;font-size:26px;line-height:1.1;padding-top:2px;color:#16181D}
+
+.exbody{display:flex;flex-direction:column;gap:30px;flex:1}
+.lvl{margin:0;font-family:'Space Grotesk',sans-serif;font-size:56px;font-weight:700}
+.lvl.good{color:#1B7A3A}.lvl.great{color:#A35F00}.lvl.killer{color:#B3261E}
+.exq{margin:0;font-size:56px;font-weight:600;line-height:1.2;color:#16181D}
+.steps{display:flex;flex-direction:column;gap:26px}
+.st{margin:0;font-size:38px;line-height:1.25;color:#16181D}
+.srow{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.srow .exq{font-size:56px}
+.sfn{margin:0;font-size:32px;line-height:1.1;padding:0 4px 2px 4px;border-bottom:2px solid #16181D;color:#16181D}
+.sfd{margin:0;font-size:32px;line-height:1.1;padding-top:2px;color:#16181D}
+.ans{margin-top:auto;border:4px solid #16181D;border-radius:14px;padding:18px 28px;align-self:flex-start;background:#FFFFFF}
+.ans.good{border-color:#1B7A3A}.ans.great{border-color:#A35F00}.ans.killer{border-color:#B3261E}
+
+.eagrid{display:grid;grid-template-columns:1fr 1fr;gap:40px 64px}
+.ea{display:flex;flex-direction:column;gap:14px}
+.ea .lvl{font-size:40px}

@@ -1,0 +1,28 @@
+1|1|time unit conversion
+2|1|fraction and decimal arithmetic
+3|1|polygon number of sides
+4|1|solving linear equation
+5|3|long multiplication
+6|6|frequency tree and probability
+7|2|estimation by rounding
+8|6|money and best buys
+9|2|decimal division
+10|2|mixed numbers and fractions
+11|4|perimeter of composite shape
+12|5|points formula and substitution
+13|3|inserting operations to balance
+14|5|probability and sample space
+15|3|ratio and proportion
+16|4|linear graphs and coordinates
+17|1|index laws
+18|2|standard form
+19|4|unit conversion and formula
+20|3|circle area in terms of π
+21|5|percentage increase
+22|2|density and speed formulas
+23|2|exterior angles of polygons
+24|1|ratio with fractions
+25|4|mean and range
+26|3|prime factors in index form
+27|1|cosine of special angles
+28|3|simultaneous equations

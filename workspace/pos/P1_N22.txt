@@ -1,0 +1,27 @@
+1|1|negative fraction multiplication
+2|1|fractional indices
+3|1|negative and fractional indices
+4|1|algebraic identity statements
+5|3|ratio sharing
+6|3|frequency table statements
+7|4|column vectors
+8|3|fraction division and subtraction
+9|2|integer solutions of inequality
+10|3|Venn diagram
+11|3|index laws and ratios
+12|1|percentage ratio
+13|1|recurring decimal addition
+14|2|graph ratio criticisms
+15|4|expanding and simplifying expressions
+16|4|quadratic coefficients from points
+17|6|cumulative frequency and estimation
+18|3|ratio with fractions
+19|4|negative and fractional indices
+20|3|quadratic repeated root coefficients
+21|3|recurring decimal to fraction
+22|5|circle tangent coordinates
+23|4|trigonometric exact values
+24|4|transformations and invariant points
+25|3|quadratic inequalities
+26|4|circle theorem proof
+27|4|surds rationalising

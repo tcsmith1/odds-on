@@ -1,0 +1,28 @@
+1|1|angle types
+2|1|solving linear equation
+3|1|negative number addition
+4|1|finding half
+5|3|decimal arithmetic
+6|2|hexagon vertex coordinates
+7|2|money sharing algebra
+8|4|mode and probability from chart
+9|4|factors and LCM
+10|6|coaches and costs
+11|3|dotty grid shapes
+12|3|percentage of amount
+13|1|fraction of average
+14|2|cuboid volume
+15|1|uniform cross section
+16|5|bearings and scale drawing
+17|5|simplifying and sharing ratios
+18|3|comparing grouped data
+19|4|algebraic expressions
+20|3|standard form
+21|6|tree diagram probability
+22|2|percentage increase
+23|3|index laws
+24|2|inverse operations
+25|4|circle and semicircle area
+26|4|reciprocal graph
+27|2|rearranging formula
+28|2|expanding brackets

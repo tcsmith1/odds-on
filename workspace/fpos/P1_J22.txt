@@ -1,0 +1,28 @@
+1|3|integer arithmetic
+2|1|formula from words
+3|3|rounding estimation
+4|3|isosceles triangle perimeter
+5|2|listing possible orders
+6|4|inequalities and order of operations
+7|4|cost calculation
+8|3|mode, median, outliers
+9|4|percentage change
+10|5|side ratios, triangle angles
+11|5|insurance cost calculations
+12|2|fraction calculations
+13|6|sequences
+14|2|vector translation
+15|4|probability with discs
+16|3|linear graph intersection
+17|1|circle parts
+18|2|standard form
+19|4|indices
+20|2|Venn diagram criticism
+21|1|cubic graph sketch
+22|3|pay graph ratio
+23|2|fraction and decimal inequalities
+24|3|ruler and compass loci
+25|4|area scale factor
+26|2|solving equations
+27|1|density and mass
+28|1|ratio expressions

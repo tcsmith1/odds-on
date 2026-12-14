@@ -1,0 +1,66 @@
+ 
+ Perimeter (page 1) 
+  Perimeter
+  Good
+ Add up all the sides. Q1–4: count the edges.
+ Sparx U993
+1.  Each square is 1 cm. 
+2.  Each square is 1 cm. 
+3.  Each square is 1 cm. 
+4.  Each square is 1 cm. 
+5.  Find the perimeter. 6 cm 4 cm 
+6.  Find the perimeter. 8 cm 3 cm 
+7.  Find the perimeter. 5 cm 5 cm 
+8.  Find the perimeter. 10 cm 2 cm 
+9.  A square has sides of 5 cm.
+10.  A rectangle is 10 cm by 2 cm.
+11.  A square has sides of 12 cm.
+12.  A regular hexagon has sides of 4 cm.
+13.  An equilateral triangle has sides of 9 cm.
+14.  A rectangle is 4.5 cm by 3 cm.
+15.  A pentagon has sides 3, 4, 5, 6 and 7 cm.
+16.  A rectangle is 15 m by 10 m.
+17.  A square has sides of 2.5 cm.
+18.  A triangle has sides 8, 8 and 5 cm.
+19.  A kite has sides 6, 6, 4 and 4 cm.
+20.  A rectangle is 7 m by 9 m.
+21.  A regular octagon has sides of 3 cm.
+22.  A rectangle is 11 cm by 6 cm.
+23.  A square has perimeter 20 cm. Find its side.
+24.  A regular pentagon has sides of 8 cm.
+  
+ Perimeter (page 2) 
+  Perimeter
+  Great
+ Missing sides, working backwards, and joined shapes.
+ Sparx U993 U351
+25.  Find the perimeter. 10 cm 4 cm 8 cm 
+26.  Find the perimeter. 12 cm 7 cm 4 cm 4 cm 4 cm 
+27.  A square has perimeter 36 cm. Find a side.
+28.  A rectangle has perimeter 30 cm and length 9 cm. Find its width.
+29.  A regular octagon has perimeter 56 cm. Find a side.
+30.  An equilateral triangle has perimeter 39 cm. Find a side.
+31.  A rectangle is 2 m by 85 cm. Find its perimeter in cm.
+32.  A regular pentagon and a square both have sides of 6 cm. Which has the bigger perimeter, and by how much?
+33.  A rectangle is 3.2 cm by 1.8 cm.
+34.  Six squares of side 2 cm are joined in a row. Find the perimeter.
+35.  A rectangle has area 40 cm² and length 8 cm. Find its perimeter.
+36.  An isosceles triangle has two sides of 7.5 cm and perimeter 22 cm. Find the third side.
+37.  Two 5 cm by 3 cm rectangles are joined along a 3 cm side. Find the perimeter of the new shape.
+38.  A square has area 64 cm². Find its perimeter.
+39.  A rectangle’s length is 4 cm more than its width. Its perimeter is 28 cm. Find the width.
+40.  A regular hexagon has the same perimeter as a 9 cm square. Find the hexagon’s side.
+ Killer
+ Exam-style problems.
+ Sparx U351
+41.  A garden is 12 m by 7 m. Fencing costs £15 per metre. A 1 m gap is left for a gate. Find the cost of the fence.
+42.  A square and an equilateral triangle have the same perimeter. The triangle has sides of 12 cm. Find the area of the square.
+43.  A rectangle’s length is twice its width. Its perimeter is 42 cm. Find its area.
+44.  A rectangle is x + 3 by 2x. Its perimeter is 36 cm. Find its area.
+45.  A rectangle has perimeter 30 cm and area 56 cm². Find its length and width.
+46.  Jo says a shape with a bigger area always has a bigger perimeter. Give an example to show she is wrong.
+47.  A 10 cm square is cut in half to make two rectangles. They are put end to end to make one long rectangle. Find its perimeter.
+48.  Fencing comes in 2.5 m panels at £24 each. A rectangular pen is 10 m by 7.5 m. Find the cost of fencing all round it.
+49.  The sides of a triangle are x, 2x and 2x + 3. The perimeter is 38 cm. Is the triangle isosceles? Explain.
+50.  A shape is made of 5 squares in an L. Its perimeter is 48 cm. Find the side of each square.
+ 

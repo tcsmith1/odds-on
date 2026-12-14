@@ -1,0 +1,28 @@
+1|1|cube numbers
+2|1|probability of either outcome
+3|1|comparing decimals and fractions
+4|1|units of capacity
+5|3|direct proportion cost
+6|3|sandwich combinations and probability
+7|5|coordinates triangle area
+8|3|function machines and algebra
+9|5|integer box allocation problem
+10|2|multiples reasoning
+11|3|spinner probability sections
+12|3|algebraic expressions with brackets
+13|3|surface area of cube
+14|3|simple interest
+15|4|scale drawing map distance
+16|5|fractions of seat occupancy
+17|1|solving equations
+18|1|inequality notation
+19|3|comparing data sets
+20|4|Venn diagram problem
+21|4|speed distance time
+22|4|angles in parallelogram
+23|2|powers and square numbers
+24|1|inverse proportion equation
+25|1|pressure force area
+26|7|frequency tree and percentages
+27|4|rearranging formulae and units
+28|2|expanding brackets

@@ -1,0 +1,29 @@
+1|1|time unit conversion
+2|1|square numbers and halves
+3|1|place value of decimals
+4|1|formula from words
+5|3|simplifying algebraic expressions
+6|3|bar chart construction
+7|3|coins and money equivalence
+8|4|money offers and pricing
+9|3|ages word problem
+10|4|triangle angle properties
+11|1|factors of numbers
+12|1|order of operations
+13|4|calculator and estimation
+14|3|data tables and averages
+15|4|percentages and test scores
+16|3|circumference and perimeter
+17|3|formula substitution and conversion
+18|3|mean and missing value
+19|3|ratio division and simplifying
+20|5|percentage increase and hourly pay
+21|4|relative frequency and probability
+22|3|population density comparison
+23|1|discrete versus continuous data
+24|3|describing transformations
+25|4|volume of prisms
+26|4|percentage change and bounce heights
+27|3|solving linear equations
+28|2|quadratic sequences
+29|2|angle properties

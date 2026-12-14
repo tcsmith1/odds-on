@@ -1,0 +1,27 @@
+1|1|ordering negative temperatures
+2|1|expressions and multiples
+3|1|comparing fractions
+4|1|evaluating indices
+5|5|simplifying algebraic expressions
+6|4|pairs and totals
+7|2|function machine outputs
+8|6|mode, mean, statistics
+9|3|factors and probability
+10|3|shape area missing lengths
+11|3|time and adverts
+12|2|ordering probabilities
+13|2|tangents and circle area
+14|2|solid identification from elevations
+15|3|proving cube numbers
+16|3|similar triangles
+17|2|ratio on lines
+18|5|best value comparison
+19|4|algebra and possible values
+20|3|percentage from two scores
+21|3|ratio and paint mixing
+22|2|properties of shapes
+23|4|error intervals and bounds
+24|7|parallel lines and angles
+25|5|probability with fractions
+26|1|factorising quadratics
+27|2|solving inequalities

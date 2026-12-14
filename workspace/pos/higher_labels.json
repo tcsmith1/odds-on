@@ -1,0 +1,320 @@
+{
+ "indices": {
+  "n": 47,
+  "median": 0.375,
+  "marks": 2.26,
+  "label": "Core"
+ },
+ "h-sequences": {
+  "n": 35,
+  "median": 0.304,
+  "marks": 2.6,
+  "label": "Quick win"
+ },
+ "h-ratioshare": {
+  "n": 30,
+  "median": 0.328,
+  "marks": 3.07,
+  "label": "Quick win"
+ },
+ "h-primes": {
+  "n": 23,
+  "median": 0.19,
+  "marks": 2.61,
+  "label": "Quick win"
+ },
+ "h-averages": {
+  "n": 32,
+  "median": 0.34,
+  "marks": 3.34,
+  "label": "Core"
+ },
+ "fractions": {
+  "n": 19,
+  "median": 0.204,
+  "marks": 2.37,
+  "label": "Quick win"
+ },
+ "h-units": {
+  "n": 17,
+  "median": 0.259,
+  "marks": 2.29,
+  "label": "Quick win"
+ },
+ "h-measures": {
+  "n": 40,
+  "median": 0.418,
+  "marks": 3.38,
+  "label": "Core"
+ },
+ "h-simul": {
+  "n": 10,
+  "median": 0.557,
+  "marks": 3.6,
+  "label": "Core"
+ },
+ "pctchange": {
+  "n": 21,
+  "median": 0.35,
+  "marks": 2.81,
+  "label": "Core"
+ },
+ "h-circlearea": {
+  "n": 22,
+  "median": 0.362,
+  "marks": 3.5,
+  "label": "Core"
+ },
+ "h-stdform": {
+  "n": 18,
+  "median": 0.22,
+  "marks": 2.22,
+  "label": "Quick win"
+ },
+ "h-inequalities": {
+  "n": 24,
+  "median": 0.327,
+  "marks": 2.17,
+  "label": "Quick win"
+ },
+ "h-fdp": {
+  "n": 27,
+  "median": 0.362,
+  "marks": 1.85,
+  "label": "Core"
+ },
+ "h-trees": {
+  "n": 21,
+  "median": 0.625,
+  "marks": 4.19,
+  "label": "Core"
+ },
+ "h-lines": {
+  "n": 41,
+  "median": 0.411,
+  "marks": 2.39,
+  "label": "Core"
+ },
+ "percentages": {
+  "n": 21,
+  "median": 0.328,
+  "marks": 2.9,
+  "label": "Quick win"
+ },
+ "h-cumfreq": {
+  "n": 27,
+  "median": 0.589,
+  "marks": 3.96,
+  "label": "Core"
+ },
+ "h-perp": {
+  "n": 24,
+  "median": 0.743,
+  "marks": 3.42,
+  "label": "Stretch"
+ },
+ "h-reallife": {
+  "n": 32,
+  "median": 0.75,
+  "marks": 3.69,
+  "label": "Stretch"
+ },
+ "h-negidx": {
+  "n": 21,
+  "median": 0.672,
+  "marks": 2.52,
+  "label": "Stretch"
+ },
+ "h-algfrac": {
+  "n": 24,
+  "median": 0.695,
+  "marks": 3.08,
+  "label": "Stretch"
+ },
+ "h-expand": {
+  "n": 24,
+  "median": 0.374,
+  "marks": 2.38,
+  "label": "Core"
+ },
+ "h-volume": {
+  "n": 52,
+  "median": 0.536,
+  "marks": 3.4,
+  "label": "Core"
+ },
+ "h-exacttrig": {
+  "n": 12,
+  "median": 0.944,
+  "marks": 3.17,
+  "label": "Stretch"
+ },
+ "h-ratiocombine": {
+  "n": 35,
+  "median": 0.463,
+  "marks": 2.74,
+  "label": "Core"
+ },
+ "h-relfreq": {
+  "n": 50,
+  "median": 0.423,
+  "marks": 3.26,
+  "label": "Core"
+ },
+ "h-proportion": {
+  "n": 27,
+  "median": 0.638,
+  "marks": 3.41,
+  "label": "Core"
+ },
+ "area": {
+  "n": 25,
+  "median": 0.45,
+  "marks": 4.16,
+  "label": "Core"
+ },
+ "h-sinerule": {
+  "n": 8,
+  "median": 0.708,
+  "marks": 3,
+  "label": "Stretch"
+ },
+ "h-venn": {
+  "n": 24,
+  "median": 0.392,
+  "marks": 2.62,
+  "label": "Core"
+ },
+ "h-solvequad": {
+  "n": 26,
+  "median": 0.625,
+  "marks": 3.12,
+  "label": "Core"
+ },
+ "h-surds": {
+  "n": 15,
+  "median": 0.845,
+  "marks": 3.6,
+  "label": "Stretch"
+ },
+ "h-pythag": {
+  "n": 14,
+  "median": 0.579,
+  "marks": 2.93,
+  "label": "Core"
+ },
+ "h-graphs": {
+  "n": 17,
+  "median": 0.554,
+  "marks": 2,
+  "label": "Core"
+ },
+ "h-angles": {
+  "n": 27,
+  "median": 0.562,
+  "marks": 3.59,
+  "label": "Core"
+ },
+ "equations": {
+  "n": 13,
+  "median": 0.3,
+  "marks": 2.69,
+  "label": "Quick win"
+ },
+ "h-factorise": {
+  "n": 18,
+  "median": 0.741,
+  "marks": 2.39,
+  "label": "Stretch"
+ },
+ "h-circles": {
+  "n": 21,
+  "median": 0.741,
+  "marks": 3.71,
+  "label": "Stretch"
+ },
+ "h-vectors": {
+  "n": 16,
+  "median": 0.741,
+  "marks": 3.12,
+  "label": "Stretch"
+ },
+ "h-cts": {
+  "n": 16,
+  "median": 0.858,
+  "marks": 2.94,
+  "label": "Stretch"
+ },
+ "h-trig": {
+  "n": 16,
+  "median": 0.537,
+  "marks": 3.31,
+  "label": "Core"
+ },
+ "h-histograms": {
+  "n": 14,
+  "median": 0.772,
+  "marks": 4.64,
+  "label": "Stretch"
+ },
+ "h-identities": {
+  "n": 16,
+  "median": 0.406,
+  "marks": 2.56,
+  "label": "Core"
+ },
+ "rearrange": {
+  "n": 14,
+  "median": 0.653,
+  "marks": 2.86,
+  "label": "Core"
+ },
+ "h-functions": {
+  "n": 21,
+  "median": 0.845,
+  "marks": 3.76,
+  "label": "Stretch"
+ },
+ "h-bounds": {
+  "n": 30,
+  "median": 0.353,
+  "marks": 2.9,
+  "label": "Core"
+ },
+ "polygons": {
+  "n": 9,
+  "median": 0.383,
+  "marks": 2.44,
+  "label": "Core"
+ },
+ "h-area": {
+  "n": 5,
+  "median": 0.911,
+  "marks": 5,
+  "label": "Stretch"
+ },
+ "reverse": {
+  "n": 6,
+  "median": 0.264,
+  "marks": 3,
+  "label": "Quick win"
+ },
+ "h-cosrule": {
+  "n": 3,
+  "median": 0.7,
+  "marks": 4.33,
+  "label": "Stretch"
+ },
+ "h-compound": {
+  "n": 18,
+  "median": 0.539,
+  "marks": 3.72,
+  "label": "Core"
+ },
+ "h-bearings": {
+  "n": 9,
+  "median": 0.315,
+  "marks": 3.22,
+  "label": "Quick win"
+ }
+}

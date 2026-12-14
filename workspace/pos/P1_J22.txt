@@ -1,0 +1,28 @@
+1|1|equation of straight line
+2|1|fractions of decimals
+3|1|percentage increase multiplier
+4|1|congruent triangles criteria
+5|2|standard form division
+6|4|index laws and powers
+7|2|Venn diagram criticisms
+8|3|ratio of pay rates
+9|2|fractions and decimals in calculations
+10|3|loci with ruler and compasses
+11|4|area scale factor
+12|5|probability tree diagrams
+13|2|solving linear equation
+14|3|inverse proportion with workers
+15|1|faces of prism
+16|1|cubic graph sketch
+17|3|cumulative frequency interpretation
+18|3|algebraic identity coefficients
+19|3|sequences with indices
+20|4|rearranging formula
+21|4|vectors
+22|5|recurring decimals to fractions
+23|3|inequalities region on grid
+24|6|algebraic fractions simplifying
+25|3|speed-time graph
+26|4|probability with dice game
+27|2|reflecting a graph
+28|4|exact trigonometric values

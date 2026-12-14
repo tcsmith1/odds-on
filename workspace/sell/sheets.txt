@@ -1,0 +1,616 @@
+
+
+===== h-relfreq
+ Probability essentials (page 1) Higher Top 30 · No. 1 · page 1 of 2 Probability essentials ★★★★★ Paper 1 priority On Paper 1 in 15 of 15 sittings. Revise before Paper
+1. Name ____________________ Good Q1–4 use the sample space diagram. Then listing, and probabilities that add to
+1. Sparx U408 U104 U714 U580 Two fair dice: total score + 1 2 3 4 5 6 1 2 3 2 3 3 7 4 5 6 12
+1. Complete the sample space diagram.
+2. Find P(total of 7).
+3. Find P(total of 8).
+4. Find P(the total is a prime number).
+5. A bag has 3 red, 5 blue and 2 green counters. Find P(blue).
+6. P(rain) = 0.65. Find P(no rain).
+7. P(1) = 0.1, P(2) = 0.3, P(3) = 0.25 and P(4) = x. Find x.
+8. A coin is flipped and a spinner (1, 2 or 3) is spun. List all the outcomes.
+9. Use your list from Q8 to find P(head and an odd number).
+10. P(red) = 0.3. A spinner is spun 200 times. Estimate the number of reds.
+11. 28 heads in 50 flips. Find the relative frequency of heads.
+12. Which gives a better estimate of P(head): 10 flips or 1000 flips? Why? Great Relative frequency, expected outcomes and two-way tables. Sparx U166 U246
+13. 80 students choose art or music. 45 are girls; 20 girls choose art; 18 boys choose music. Complete a two-way table.
+14. For Q13, find P(a random student chose music).
+15. For Q13, a boy is chosen at random. Find P(he chose art).
+16. A dice is rolled 10, 100 and 1000 times. The relative frequencies of a 6 are 0.3, 0.2 and 0.17. Which is the best estimate of P(6)? Is the dice likely to be fair?
+17. P(red) = 0.25, P(blue) = 3x, P(green) = x, P(yellow) = 0.15. Find P(blue).
+18. Kim spins a spinner 20 times and gets 9 reds. She says P(red) = 0.45. How could she get a more reliable estimate?
+19. After 50 spins, the relative frequency of red is 0.24. How many reds?
+20. A spinner is red or green. It lands green 420 times; the relative frequency of red is 0.3. How many reds?
+21. 60 cars are red or silver, petrol or electric. 22 are red, 15 silver cars are electric, 30 are petrol. Find P(a red car is electric).
+22. Ann gets 12 heads in 20 flips; Bob gets 104 in 200. Whose estimate of P(head) is more reliable? Give it. No. 1 of the Higher Top 30 · lead skill: probability, 45/45 papers, 15/15 sittings (2017–2025) Continued on page 2 
+
+===== h-relfreq-p2
+ Probability essentials (page 2) Higher Top 30 · No. 1 · page 2 of 2 Probability essentials ★★★★★ Paper 1 priority On Paper 1 in 15 of 15 sittings. Revise before Paper
+1. Name ____________________ Killer AND and OR rules, listing and problem solving. Tree diagrams have their own sheet. Sparx U558 U683 U369
+23. A and B are independent. P(A) = 0.3 and P(B) = 0.5. Find P(A and B).
+24. A fair coin is flipped and a fair dice is rolled. Find P(head and a 6).
+25. Red and blue are mutually exclusive. P(red) = 0.2 and P(blue) = 0.45. Find P(red or blue).
+26. P(pass theory) = 0.8 and P(pass practical) = 0.6, independently. Find P(passes exactly one).
+27. P(red) = 0.4 on a spinner. It is spun twice. Find P(at least one red).
+28. Two groups test the same coin. Group A gets 27 heads in 50 flips; group B gets 495 heads in 1000 flips. What is the best estimate of P(head)? Explain.
+29. Grade 6 A café sells 4 starters, 6 mains and 3 desserts. How many different three-course meals are there?
+30. Box X: green : yellow = 1 :
+3. Box Y: green : yellow = 2 :
+5. One counter from each; two greens wins. There are 21 wins. Estimate the number of goes.
+31. Bag A has 4 red and 6 blue counters. Bag B has red : blue = 1 :
+4. One counter is taken from each; two blues wins. Estimate the wins in 250 games.
+32. A biased dice: P(6) = 2x and every other score has probability x. Find x, then estimate the 6s in 210 rolls.
+33. A game costs 50p; P(win £2) = 0.15. Estimate the stall's profit after 200 games.
+34. 90 gym members are under or over 30, and either swim or run. 52 swim; 23 of the 40 over-30s run. A runner is chosen: find P(under 30). No. 1 of the Higher Top 30 · lead skill: probability, 45/45 papers, 15/15 sittings (2017–2025) Answers on a separate sheet 
+
+===== h-ratiocombine
+ Combining & changing ratios Higher Top 30 · No. 2 Combining & changing ratios ★★★★★ Paper 1 priority On Paper 1 in 13 of 15 sittings. Revise before Paper
+1. Name ____________________ Good Make the shared part the same, then combine. Sparx U921
+1. a : b = 2 : 3 , b : c = 3 :
+5. Find a : b : c
+2. a : b = 1 : 4 , b : c = 4 :
+7. Find a : b : c
+3. a : b = 3 : 2 , b : c = 4 :
+5. Find a : b : c
+4. a : b = 5 : 2 , b : c = 3 :
+1. Find a : b : c
+5. a : b = 2 : 5 , b : c = 10 :
+3. Find a : b : c
+6. a : b = 4 : 3 , b : c = 6 :
+7. Find a : b : c
+7. Use Q3 to find a : c
+8. Use Q4 to find a : c
+9. a : b = 3 : 4 , b : c = 2 :
+5. Find a : c
+10. Cats : dogs = 2 : 3 , dogs : rabbits = 1 :
+4. Find cats : rabbits
+11. a : b = 1 : 2 , b : c = 3 :
+4. Find a : b : c
+12. Red : blue = 3 : 5 , blue : green = 2 :
+3. Find red : green Great Ratios from equations, fractions and decimals. Sparx U676 U921
+13. 9x = 4y. Find x : y
+14. 3a = 5b. Find a : b
+15. 3x = 2y and y : z = 3 :
+4. Find x : z
+16. x = 1.5y and y : z = 2 :
+5. Find x : z
+17. p : q = 2 : 5 and 3r = 4q. Find p : r
+18. P : Q = 9 : 2.5 and Q : R = 4 :
+3. Write P : R in the form n : 1
+19. A : B = 4 : 1.5 and B : C = 3 :
+2. Write C : A in the form 1 : n
+20. x : y = 2 : 3 and y : z = 0.5 :
+1. Find x : z
+21. x is 2 3 of y, and z is 1 4 of y. Find x : y : z
+22. a : b = 3 : 5 , b : c = 2 :
+7. Write a : c in the form 1 : n
+23. P : Q = 4 : 9 , Q : R = 3 : 2 , P + Q + R =
+95. Find P, Q and R.
+24. A club has boys : girls = 3 : 4 and 56 members. 8 more boys join. Find the new ratio. Killer Grade 6 section Ratios that change. Set up an equation. Sparx U865 U676
+25. Red : blue = 5 :
+3. Removing 6 red makes it 1 :
+1. How many counters were there at first?
+26. Boys : girls = 4 :
+5. 3 boys leave and 3 girls join; now it is 1 :
+2. How many were there at first?
+27. A : B = 3 :
+2. A gives £20 to B and they become equal. How much did each have?
+28. 4x = 3y and 2y = 5z. Find x : y : z
+29. a : b = 2 : 3 and a : c = 5 :
+4. Find b : c
+30. x : y = 3 :
+5. Find (x + y) : (y − x)
+31. (2x + 3y) : (x − y) = 9 :
+1. Find x : y
+32. Milk : dark chocolates = 7 :
+3. Jo eats 6 milk ones and it becomes 5 :
+3. How many chocolates were there at first?
+33. a : b = 2 : 3 , b : c = 4 : 5 and c − a =
+21. Find a, b and c.
+34. Boys : girls = 6 :
+5. 3 4 of boys and 2 5 of girls stay for lunch. Find the ratio of boys to girls at lunch.
+35. Two squares have areas in the ratio 9 :
+16. Find the ratio of their perimeters.
+36. Bag A has red : blue = 1 : 3 , bag B has red : blue = 2 :
+3. They hold the same number of counters and are tipped together. Find red : blue . No. 2 of the Higher Top 30 · lead skill: combining & changing ratios, 37/45 papers, 15/15 sittings (2017–2025) Answers on a separate sheet 
+
+===== h-lines
+ Straight-line graphs: y = mx + c Higher Top 30 · No. 3 Straight-line graphs: y = mx + c Name ____________________ Good Q1–6 use the grid. Q7–12: give the gradient and the y-intercept. Sparx U741 U669 U315 [DIAGRAM: Grid with straight lines A and B]
+1. Find the gradient of line A.
+2. Find the equation of line A.
+3. Find the gradient of line B.
+4. Find the equation of line B.
+5. Grade 3 Complete the table for y = x − 2: x: −2, 0, 2, 4 y: __, __, __, __
+6. Grade 3 Plot y = x − 2 on the grid. Where does it meet line B?
+7. y = 3x + 2
+8. y = −2x + 7
+9. y = 5 − x
+10. y = 1 2 x − 4
+11. 2y = 6x + 8
+12. y + 4x = 9
+13. Find the gradient between (1, 3) and (3, 11).
+14. Find the gradient between (−2, 5) and (2, −3).
+15. Write the equation with gradient 5 and y-intercept −1.
+16. Does (2, 9) lie on y = 4x + 1? Great Q17–19: give the gradient and y-intercept. Q20–25: find the equation of the line. Sparx U848 U477
+17. 5x + y = 15
+18. 3x + 2y = 12
+19. 4y − 3x = 8
+20. Gradient 3, through (2, 5)
+21. Gradient −2, through (4, 1)
+22. Through (1, 4) and (3, 10)
+23. Through (−1, 7) and (2, −2)
+24. Through (0, −3) and (6, 0)
+25. Through (2, 3) and (6, 5)
+26. Where does y = 4x − 12 cross the x-axis?
+27. Where does 2x + 5y = 20 cross each axis?
+28. Find the midpoint of (2, 7) and (8, −1). Killer Grade 6 section Problem solving. Q33 needs simultaneous equations. Sparx U848 U315
+29. The line through (k, 10) and (2, 4) has gradient
+3. Find k.
+30. The point (a, 2a) lies on y = 5x −
+12. Find a.
+31. Line L passes through (1, 2) and (5, 14). Does (−2, −7) lie on L? Show how you know.
+32. Find the area of the triangle formed by y = 2x + 6 and the two axes.
+33. Find where y = 3x − 2 and y = −x + 10 meet.
+34. A line with gradient − 3 4 passes through (8, 1). Where does it cross the y-axis?
+35. A(2, 1), B(6, 9) and C(10, k) lie on a straight line. Find k.
+36. y = mx + c passes through (2, 9) and (−1, 0). Find m and c.
+37. Write 3x − 4y + 12 = 0 in the form y = mx + c.
+38. A line with gradient −2.5 crosses the x-axis at (4, 0). Where does it cross the y-axis?
+39. A taxi costs C = 2.5d + 3 pounds for d miles. What do 2.5 and 3 mean?
+40. A line through (−2, 5) crosses the y-axis at (0, 11). Find its gradient. No. 3 of the Higher Top 30 · lead skill: y = mx + c, 36/45 papers, 15/15 sittings (2017–2025) Answers on a separate sheet 
+
+===== percentages
+ Percentages of amounts Higher Top 30 · No. 4 Percentages of amounts Name ____________________ Good No calculator. Work out. Sparx U554
+1. 10% of 340
+2. 25% of 72
+3. 50% of 46
+4. 1% of 900
+5. 15% of 60
+6. 35% of 260
+7. 5% of 120
+8. 75% of 48
+9. Increase 80 by 10%
+10. Decrease 60 by 25%
+11. Increase £150 by 30%
+12. Decrease 240 by 5% Great Calculator: use a multiplier. Sparx U349 U671
+13. Write the multiplier for an increase of 7%
+14. Write the multiplier for a decrease of 15%
+15. Write the multiplier for a decrease of 3%
+16. Find 17% of 64
+17. Find 4.5% of 380
+18. Increase £245 by 18%
+19. Decrease £1350 by 12.5%
+20. Increase 72 kg by 3.5%
+21. A £68 jacket has 35% off. Find the sale price.
+22. Add 20% VAT to £37.50
+23. A salary of £26 400 rises by 2.8%. Find the new salary.
+24. A £185 000 house falls in value by 6%. Find its new value. Killer Problem solving: deals, successive changes and percentages of percentages. Compound interest is on its own sheet. Sparx U349 U533 U671
+25. Shop A: ⅓ off an £84 coat. Shop B: 30% off an £80 coat, plus £3 delivery. Which is cheaper, and by how much?
+26. Grade 6 A shop takes 25% off, then a further 10% off the sale price. Jo says that is 35% off. Use a £120 item to show she is wrong.
+27. A plumber charges £45 an hour, plus 20% VAT. Find the bill for 3.5 hours.
+28. Ella earns £31 000. She pays no tax on the first £12 570, and 20% on the rest. Find her tax.
+29. 35% of the people at a concert are children. 40% of the children are girls. What percentage of the people are girls?
+30. Find 12% of 35% of 2400.
+31. Show that 15% of 80 is the same as 80% of
+15. Explain why this always works.
+32. A 600 g bag of rice has 25% extra free. It costs £1.80. A 1 kg bag costs £2.30. Which is better value?
+33. Car insurance is £640. There is a 15% no-claims discount, then 10% off the new price for buying online. Find the price.
+34. £2000 is invested at 3% simple interest. Find the total interest after 4 years.
+35. A tank holds 800 litres. It is 35% full. 120 litres are added. What percentage full is it now?
+36. Council tax of £1850 rises by 3.5%. How much more is paid each year? No. 4 of the Higher Top 30 · lead skill: % of amounts & % change, 36/45 papers, 15/15 sittings (2017–2025) Answers on a separate sheet 
+
+===== pctchange
+ Expressing as a percentage & percentage change Higher Top 30 · No. 4 Expressing as a percentage & percentage change Name ____________________ Good Write the first amount as a percentage of the second. Sparx U925
+1. 7 out of 10
+2. 13 out of 20
+3. 18 out of 25
+4. 9 out of 50
+5. 30 as a % of 120
+6. 45 as a % of 60
+7. 34 out of 40 in a test
+8. £3 as a % of £12
+9. Write 0.37 as a %
+10. Write 3 20 as a %
+11. What % of 80 is 20?
+12. What % of 200 is 70? Great Percentage change = change ÷ original × 100. Sparx U773 U671
+13. A price rises from £40 to £46. Find the % increase.
+14. A price falls from £80 to £68. Find the % decrease.
+15. Rent rises from £500 to £540. Find the % increase.
+16. A population falls from 2400 to 2100. Find the % decrease.
+17. A sweet rises from 25p to 30p. Find the % increase.
+18. A weight falls from 80 kg to 72 kg. Find the % decrease.
+19. Shares bought for £150 are sold for £195. Find the % profit.
+20. A car bought for £6000 is sold for £4500. Find the % loss.
+21. A salary rises from £24 000 to £25 200. Find the % increase.
+22. Write 45 minutes as a % of 2 hours.
+23. Write 350 g as a % of 2 kg.
+24. A bus fare rises from £1.60 to £2. Find the % increase. Killer Show your working. Sparx U278 U671
+25. Amy scores 42 out of
+60. Ben scores 55 out of
+80. Who has the higher percentage?
+26. Grade 6 A salary of £24 000 rises to £25 200, then rises by 5%. Find the overall % increase.
+27. Grade 6 A price rises by 20%, then falls by 20%. Find the overall % change.
+28. Shop A buys for £12 and sells for £15. Shop B buys for £15 and sells for £18. Which makes the bigger % profit?
+29. 40% of a class of 30 are boys. 75% of the boys and 50% of the girls walk. What % of the class walk?
+30. A price falls from £250 to £180. Lisa says it fell by 28%. Tom says 38.9%. Who is right? Why?
+31. Grade 6 A rectangle's width rises by 10% and its length by 20%. Find the % increase in its area.
+32. Grade 6 A square's sides each increase by 10%. Find the % increase in its area.
+33. Grade 6 A school had 1250 students, then 1100, then 1265. Find the % change over the whole time.
+34. Grade 6 A car's value falls from £12 000 to £9000, then to £7200. Find the % fall in each year.
+35. 12 of 40 boys and 18 of 60 girls play chess. What % of all the students play chess?
+36. 300 ml of a 1.2 litre drink is orange juice. What % is orange juice? No. 4 of the Higher Top 30 · lead skill: % of amounts & % change, 36/45 papers, 15/15 sittings (2017–2025) Answers on a separate sheet 
+
+===== h-expand
+ Expanding brackets Higher Top 30 · No. 5 Expanding brackets Name ____________________ Good Expand, and simplify where you can. Sparx U179 U768
+1. Grade 4 3(x + 4)
+2. Grade 4 5(2x − 3)
+3. Grade 4 x(x + 6)
+4. Grade 4 −2(3x − 5)
+5. Grade 4 4x(2x + 1)
+6. Grade 4 2(x + 3) + 5(x − 1)
+7. Grade 4 3(2x + 1) − 2(x − 4)
+8. (x + 3)(x + 5)
+9. (x + 2)(x − 7)
+10. (x − 4)(x − 6)
+11. (x + 5)²
+12. (x − 3)(x + 3) Great Expand and simplify. Sparx U768
+13. (2x + 3)(x + 4)
+14. (3x − 2)(x + 5)
+15. (2x − 1)(3x − 4)
+16. (4x + 1)²
+17. (3 − x)(5 + 2x)
+18. (2x + 5y)(x − 3y)
+19. (x + 4)² − (x − 2)²
+20. 2(x + 3)(x − 1)
+21. (x² + 2)(x − 3)
+22. (5 − 2x)²
+23. Show that (x + 7)(x − 3) − (x + 2)² is always −25.
+24. A rectangle is (x + 6) cm by (2x − 1) cm. Write an expression for its area. Killer Grade 6 section Triple brackets, identities and proof. Sparx U606 U768
+25. (x + 1)(x + 2)(x + 3)
+26. (x − 2)(x + 4)(x − 5)
+27. (2x + 1)(x − 3)(x + 2)
+28. (x + 3)³
+29. (x − 1)²(x + 4)
+30. (2x − 1)³
+31. Grade 8+ Show that (n + 3)² − (n − 3)² is a multiple of
+12. 32. Grade 8+ Show that (2n + 1)² − (2n − 1)² is a multiple of
+8. 33. (x + a)(x + 5) ≡ x² + bx +
+15. Find a and b.
+34. (ax + 2)(3x − b) ≡ 6x² + 4x −
+2. Find a and b.
+35. A cuboid is (x + 1) by (x + 2) by (x − 3). Find its volume as an expanded expression.
+36. A square of side (3x − 2) has an x by (x + 4) rectangle cut out. Find the area left, expanded. No. 5 of the Higher Top 30 · lead skill: expanding brackets, 32/45 papers, 14/15 sittings (2017–2025) Answers on a separate sheet 
+
+===== h-units
+ Units & conversions Higher Top 30 · No. 6 Units & conversions Name ____________________ Good Convert. Q11–12: use the rate given. Sparx U388 U497
+1. 3.5 km to m
+2. 450 cm to m
+3. 2.3 kg to g
+4. 750 ml to litres
+5. 2.5 hours to minutes
+6. 85 mm to cm
+7. 1 h 45 min in hours
+8. Which is longer: 1.2 km or 1150 m?
+9. How many 250 ml glasses can be filled from a 2 litre bottle?
+10. A film starts at 19:40 and lasts 2 h 35 min. When does it end?
+11. £1 = €1.16. Change £50 to euros.
+12. 5 miles = 8 km. Change 75 miles to km. Great Area, volume and compound units. Use the conversions given. Sparx U248 U468 U388
+13. 5 m² to cm²
+14. 40 000 cm² to m²
+15. 3 cm² to mm²
+16. 2 m³ to cm³
+17. 4500 cm³ to litres (1 litre = 1000 cm³)
+18. 2.4 hours in hours and minutes
+19. 72 km/h to m/s
+20. 15 m/s to km/h
+21. 1 inch = 2.54 cm. Change 30 cm to inches.
+22. £1 = $1.27. A book costs $40. Find its price in pounds.
+23. A density of 8 g/cm³ in kg/m³
+24. A rate of 1.5 litres per minute in ml per second Killer Problem solving: convert inside the problem. Show your units. Sparx U663 U468 U256
+25. A tank is 1.2 m by 50 cm by 40 cm. How many litres does it hold?
+26. A tap drips 15 ml per second. How many litres is that per hour?
+27. 1 inch = 2.54 cm and 1 foot = 12 inches. Who is taller, Amy (2 m) or Raj (6 feet 6 inches)? By how many cm?
+28. A pool is 25 m by 10 m by 1.5 m. It fills at 50 litres per minute. How many hours does it take?
+29. 5 miles = 8 km. A car uses 1 litre of fuel every 16 km. How many litres does it use for 200 miles?
+30. A runner covers 100 m in 12.5 seconds. Find the speed in km/h.
+31. Which is faster: 30 m/s or 100 km/h? Show how you know.
+32. A watch costs £85 in London and $105 in New York. £1 = $1.27. Where is it cheaper, and by how much in pounds?
+33. Ben says 1 m² = 100 cm². Explain his mistake and give the correct value.
+34. A 0.5 m³ tank fills at 5 litres per minute. How long does it take? Give hours and minutes.
+35. 1 litre of paint covers 12 m². A wall is 4.5 m by 280 cm. It needs two coats. How much paint is needed?
+36. Gold has density 19.3 g/cm³. Find the mass, in kg, of a 2 cm by 3 cm by 10 cm gold bar. No. 6 of the Higher Top 30 · lead skill: unit conversions, 30/45 papers, 15/15 sittings (2017–2025) Answers on a separate sheet 
+
+===== equations
+ Solving linear equations Higher Top 30 · No. 7 Solving linear equations Name ____________________ Good Solve. Sparx U325
+1. x + 7 = 15
+2. 4x = 36
+3. x 5 = 6
+4. 3x − 4 = 17
+5. 2x + 9 = 3
+6. x − 12 = 5
+7. 7x = −42
+8. 10 − x = 4
+9. 5x + 2 = 27
+10. x 3 + 1 = 5
+11. 2x − 7 = 0
+12. 6x + 5 = 2 Great Brackets, unknowns on both sides and fractions. Sparx U870
+13. 5x + 3 = 2x + 18
+14. 3(x − 2) = 21
+15. 7x − 5 = 3x + 13
+16. x + 4 3 = 5
+17. 4(2x + 1) = 3(x + 8)
+18. 2(x + 5) = x + 16
+19. 9 − 2x = 3x − 6
+20. 5(x − 1) − 2(x + 3) = 4
+21. 3x − 1 4 = 2
+22. 8 − 3x = 2x + 23
+23. 6(x + 1) = 4(2x − 1)
+24. x 2 + x 3 = 10 Killer Form an equation, then solve it. Sparx U599 U505
+25. A rectangle has length 2x + 3 and width x. Its perimeter is 36 cm. Find its area.
+26. The angles of a triangle are x, 2x + 10 and 3x −
+40. Find the largest angle.
+27. Solve x + 1 2 + x − 2 3 = 4
+28. Sam is three times as old as Ali. In 8 years Sam will be twice as old as Ali. Find their ages.
+29. Three consecutive whole numbers add up to
+72. Find them.
+30. I multiply a number by 4 and subtract
+7. I get the same as doubling it and adding
+9. Find the number.
+31. A square has side x +
+1. A rectangle is x + 6 by
+4. Their perimeters are equal. Find x.
+32. An isosceles triangle has sides 3x + 1, 3x + 1 and 2x. Its perimeter is 50 cm. Find the side lengths.
+33. An adult ticket costs £x and a child ticket £(x − 4). 2 adults and 3 children cost £58. Find the child price.
+34. Angles on a straight line are 4x + 10 and 2x +
+50. Find x.
+35. Solve 2x + 3 5 = x − 1 2
+36. The mean of 3x, x + 5 and 2x − 2 is
+15. Find x. No. 7 of the Higher Top 30 · lead skill: linear equations, 30/45 papers, 15/15 sittings (2017–2025) Answers on a separate sheet 
+
+===== h-angles
+ Angle facts with reasons (page 1) Higher Top 30 · No. 8 · page 1 of 2 Angle facts with reasons Name ____________________ Good One rule each. Always give a reason. Sparx U628 U655 U390 U826
+1. Find x. Give a reason. [DIAGRAM: Diagram]
+2. Find x. Give a reason. [DIAGRAM: Diagram]
+3. Find x. Give a reason. [DIAGRAM: Diagram]
+4. Find x. Give a reason. [DIAGRAM: Diagram]
+5. AC = BC. Find x. Give a reason. [DIAGRAM: Diagram]
+6. Find x. Give a reason. [DIAGRAM: Diagram]
+7. Find x. Give a reason. [DIAGRAM: Diagram]
+8. Find x. Give a reason. [DIAGRAM: Diagram]
+9. Find x. Give a reason. [DIAGRAM: Diagram]
+10. Find x. Give a reason. [DIAGRAM: Diagram]
+11. Find x. Give a reason. [DIAGRAM: Diagram]
+12. Find x. [DIAGRAM: Diagram] Great Two rules each. Give a reason for every step. Sparx U628 U390 U826
+13. MN is parallel to AB. Find x. Give reasons. [DIAGRAM: Diagram]
+14. AB = AC. Find x. Give reasons. [DIAGRAM: Diagram]
+15. Find x. Give reasons. [DIAGRAM: Diagram]
+16. Find x. Give reasons. [DIAGRAM: Diagram]
+17. Find x. Give reasons. [DIAGRAM: Diagram]
+18. Find x. Then find the largest angle. [DIAGRAM: Diagram]
+19. Find x. [DIAGRAM: Diagram]
+20. Find y. Then find the largest angle. [DIAGRAM: Diagram] No. 8 of the Higher Top 30 · lead skill: angle facts, 30/45 papers, 15/15 sittings (2017–2025) Continued on page 2 
+
+===== h-angles-p2
+ Angle facts with reasons (page 2) Higher Top 30 · No. 8 · page 2 of 2 Angle facts with reasons Name ____________________ Killer Three or more rules, algebra and proof. Write reasons in full sentences. Sparx U628 U655 U826
+21. MN is parallel to AB, and CA = CB. Find x, giving reasons. [DIAGRAM: Diagram]
+22. The two lines are parallel. Find x. (Hint: draw a third parallel line through P.) [DIAGRAM: Diagram]
+23. Find x and y. Give reasons. [DIAGRAM: Diagram]
+24. AD = BD. Find x, giving reasons. [DIAGRAM: Diagram]
+25. Find x. Then show that AD is parallel to BC. [DIAGRAM: Diagram]
+26. Ali says x = 70° “because base angles are equal”. Explain why he could be wrong. [DIAGRAM: Diagram]
+27. Grade 6 Prove that the angles in a triangle add up to 180°. (Hint: use the line through C parallel to AB.) [DIAGRAM: Diagram]
+28. Grade 6 Prove that the exterior angle e equals a + b. [DIAGRAM: Diagram] No. 8 of the Higher Top 30 · lead skill: angle facts, 30/45 papers, 15/15 sittings (2017–2025) Answers on a separate sheet 
+
+===== area
+ Area & perimeter Higher Top 30 · No. 9 F.S Formula sheet: trapezium area Area & perimeter Name ____________________ Good Find what is asked. Include units. Sparx U993 U945 U424 U265
+1. Find the area and the perimeter.[DIAGRAM: Rectangle 9 cm by 4 cm]
+2. Find the area.[DIAGRAM: Square with side 7 cm]
+3. Find the area.[DIAGRAM: Triangle base 10 cm height 7 cm]
+4. Find the area.[DIAGRAM: Parallelogram base 12 cm height 5 cm]
+5. Find the area.[DIAGRAM: Trapezium parallel sides 6 cm and 10 cm, height 4 cm]
+6. Find the area and the perimeter.[DIAGRAM: Right-angled triangle 8 cm by 6 cm]
+7. Find the area.[DIAGRAM: Triangle base 9 cm height 4 cm]
+8. Find the area.[DIAGRAM: L-shape: 8 cm by 6 cm with a 3 cm by 2 cm corner removed] Great Work backwards, compound shapes and units. Sparx U934 U970
+9. A square has perimeter 28 cm. Find its area.
+10. A rectangle has area 54 cm² and width 6 cm. Find its perimeter.
+11. A triangle has area 42 cm² and base 12 cm. Find its height.
+12. Find the perimeter of the L-shape in question
+8. 13. A trapezium has area 45 cm² and parallel sides 7 cm and 11 cm. Find its height.
+14. A rectangle's length is 3 times its width. Its perimeter is 48 cm. Find its area.
+15. A rectangle is 2.5 m by 1.2 m. Find its area.
+16. A parallelogram has area 72 cm² and height 8 cm. Find its base.
+17. A square has area 81 cm². Find its perimeter.
+18. A triangle has base 15 cm and height 0.8 m. Find its area in cm².
+19. A rectangle is 12 cm by x cm. Its area is 84 cm². Find x.
+20. A 10 cm by 6 cm rectangle has a triangle (base 10 cm, height 4 cm) on top. Find the total area. Killer Show your working. Sparx U934 U351
+21. A 12 m by 8 m lawn has a 1 m path all round the outside. Find the area of the path.
+22. A 4.5 m by 2.4 m wall has a 1.2 m by 1.5 m window. Two coats; 1 litre covers 5 m²; 2.5 litre tins cost £12. Find the cost.
+23. A square has the same area as a 16 cm by 4 cm rectangle. Find the square's perimeter.
+24. A trapezium has parallel sides x and x + 6 cm, height 8 cm and area 88 cm². Find x.
+25. Carpet costs £14.50 per m². A room is 4.2 m by 3.5 m. Find the cost.
+26. A 15 m by 9 m garden is fenced, except for a 1.2 m gate. Panels are 1.8 m wide and cost £35. Find the cost.
+27. A rectangle has area 48 cm² and perimeter 28 cm. Find its length and width.
+28. A triangle with base 9 cm has the same area as a 6 cm square. Find its height.
+29. 30 cm square tiles cover a 2.4 m by 1.5 m wall. How many tiles?
+30. A 12 cm by 8 cm rectangle has a 4 cm square hole cut from its middle. Find the area left. No. 9 of the Higher Top 30 · lead skill: area & perimeter, 29/45 papers, 14/15 sittings (2017–2025) Answers on a separate sheet 
+
+===== indices
+ Laws of indices Higher Top 30 · No. 10 Laws of indices ★★★★★ Paper 1 priority On Paper 1 in 14 of 15 sittings. Revise before Paper
+1. Name ____________________ Good One rule each time. Leave answers as powers. Sparx U235
+1. 3 4 × 3 5
+2. 6 8 ÷ 6 3
+3. (5 2 ) 4
+4. 2 7 × 2
+5. 9 6 ÷ 9
+6. (7 3 ) 3
+7. a 5 × a 3
+8. b 10 ÷ b 4
+9. (c 2 ) 6
+10. 4 0
+11. x × x 7
+12. y 9 ÷ y 9 Great More than one rule, numbers and letters. Simplify fully. Sparx U662 U235
+13. 5 4 × 5 6 ÷ 5 3
+14. 3 4 × 3 2 3 5
+15. (2 3 ) 4 ÷ 2 5
+16. 7 2 × (7 3 ) 2
+17. 4a 3 × 5a 6
+18. 18x 9 ÷ 6x 4
+19. (3y 4 ) 2
+20. 2a 2 b 3 × 7a 4 b
+21. 24m 8 n 5 8m 2 n 5
+22. (x 3 ) 4 × x 2 x 7
+23. (2p 5 ) 3
+24. 6x 5 y 2 × 2x 3 y 4x 6 y 2 Killer Rewrite with the same base first. Show your working. Sparx U662 U694
+25. Write 2 3 × 4 2 × 8 as a power of
+2. 26. Write 9 4 × 27 as a power of
+3. 27. Write 25 3 ÷ 5 2 as a power of
+5. 28. Write 4 5 × 16 ÷ 8 2 as a power of
+2. 29. Write 100 3 × 1000 as a power of
+10. 30. Write 16 2 × 8 3 4 4 as a power of
+2. 31. Show that 8 2 × 4 3 = 2 12
+32. 2 n = 8 3 × 2 4 . Find n.
+33. Grade 6 5 x + 1 = 125. Find x.
+34. Grade 6 2 x × 4 x = 2 12 . Find x.
+35. (a 3 ) n × a 2 = a 14 . Find n.
+36. Work out the value of 6 5 × 6 2 6 4 × 6 3 No. 10 of the Higher Top 30 · lead skill: index laws, 28/45 papers, 15/15 sittings (2017–2025) Answers on a separate sheet 
+
+===== fractions
+ Fraction arithmetic Higher Top 30 · No. 11 Fraction arithmetic ★★★★★ Paper 1 priority On Paper 1 in 14 of 15 sittings. Revise before Paper
+1. Name ____________________ Good One step. Simplify your answer. Sparx U736 U475 U544
+1. 2 7 + 3 7
+2. 1 3 + 1 4
+3. 5 6 − 1 4
+4. 3 5 + 1 10
+5. 7 8 − 1 2
+6. 2 3 × 3 5
+7. 3 4 × 2 9
+8. 4 5 × 10
+9. 3 4 ÷ 1 2
+10. 2 5 ÷ 4
+11. Simplify 18 24
+12. Write 2 3 5 as an improper fraction
+13. Write 15 as a fraction of
+40. 14. Write 35 minutes as a fraction of an hour. Great Mixed numbers and more than one step. Q27–29: same units first. Sparx U793 U224 U538
+15. 2 1 3 + 1 3 4
+16. 3 1 2 − 1 2 3
+17. 1 1 2 × 2 2 3
+18. 2 1 4 ÷ 3 8
+19. 4 2 5 − 2 3 4
+20. 1 3 5 × 1 1 4
+21. 3 1 3 ÷ 1 1 9
+22. 4 9 of 5 8
+23. 2 3 + 3 4 − 5 6
+24. ( 1 2 + 1 3 ) × 6 5
+25. 5 − 2 3 8
+26. Which is bigger, 5 8 or 7 12 ? Show how you know.
+27. Write 45p as a fraction of £1.80.
+28. Write 75 cm as a fraction of 2 m.
+29. Write 3 m as a fraction of 240 cm. Killer Problem solving. Show your working. Sparx U874
+30. A rod is 3 3 4 m long. It is cut into pieces 5 8 m long. How many pieces?
+31. Show that 1 2 3 × 2 1 4 − 2 1 2 = 1 1 4
+32. Sam spends 2 5 of his money on food and 1 3 of what is left on travel. What fraction is left?
+33. 2 3 of a number is
+18. Work out 5 9 of the number.
+34. A rectangle is 2 1 2 cm by 1 3 5 cm. Work out its area.
+35. Find the missing number: 3 4 × ☐ = 1 1 2
+36. A 40 litre tank is 3 8 full. How many more litres will fill it?
+37. A recipe uses 2 1 4 cups of flour for 6 cakes. How much flour is needed for 10 cakes?
+38. Find the fraction exactly halfway between 1 3 and 1 2 .
+39. Mel travels 4 1 2 km. She walks 1 2 3 km and cycles the rest. How far does she cycle?
+40. Work out (2 1 2 )²
+41. 1 4 of a class walk to school and 2 5 come by bus. The other 21 come by car. How many are in the class? No. 11 of the Higher Top 30 · lead skill: fraction arithmetic, 28/45 papers, 15/15 sittings (2017–2025) Answers on a separate sheet 
+
+===== h-negidx
+ Negative, zero & fractional indices Higher Top 30 · No. 16 Negative, zero & fractional indices ★★★★★ Paper 1 priority On Paper 1 in 13 of 15 sittings. Revise before Paper
+1. Name ____________________ Good No calculator. Zero and negative powers. Give fractions in their simplest form. Sparx U694
+1. 5 0
+2. 7 −1
+3. 4 −1
+4. ( 1 6 ) −1
+5. ( 3 4 ) −1
+6. ( 2 5 ) 0
+7. 0.5 −1
+8. 0.2 −1
+9. 10 −1
+10. 3 −2
+11. 2 −3
+12. 10 −2
+13. ( 1 3 ) −2
+14. ( 2 3 ) −2
+15. 0.1 −2
+16. 8 0 + 8 −1 Great Roots: a power of 1/n means the nth root. Sparx U985
+17. 49 1 2
+18. 64 1 3
+19. 25 − 1 2
+20. 8 − 1 3
+21. ( 9 16 ) 1 2
+22. ( 27 125 ) 1 3
+23. ( 4 9 ) − 1 2
+24. ( 1 64 ) − 1 3
+25. 0.36 1 2
+26. 0.008 1 3
+27. 0.25 − 1 2
+28. 16 1 4
+29. 81 − 1 4
+30. ( 1 32 ) 1 5
+31. 0.01 − 1 2 Killer Roots and powers: work out the root first, then the power. Sparx U772
+32. 8 2 3
+33. 27 − 2 3
+34. 16 3 4
+35. 25 3 2
+36. 4 − 3 2
+37. ( 9 4 ) 3 2
+38. ( 8 27 ) − 2 3
+39. ( 16 81 ) − 3 4
+40. 0.04 3 2
+41. 0.25 − 3 2
+42. 0.064 2 3
+43. 64 − 2 3 × 16 1 2
+44. x 3 2 =
+27. Find x.
+45. 9 x = 1 27 . Find x.
+46. Write 1 8 as a power of
+2. No. 16 of the Higher Top 30 · lead skill: negative & fractional indices, 23/45 papers, 15/15 sittings (2017–2025) Answers on a separate sheet 
+
+===== h-surds
+ Surds Higher Top 30 · No. 29 Surds ★★★★★ Paper 1 priority On Paper 1 in 15 of 15 sittings. Revise before Paper
+1. Name ____________________ Good Simplify. No calculator. Sparx U338 U633
+1. 12
+2. 45
+3. 72
+4. 200
+5. 3 × 12
+6. 5 × 5
+7. 2 × 7
+8. 48 ÷ 3
+9. 2 3 × 4 5
+10. 98
+11. 27 3
+12. ( 6 )² Great Add, subtract and expand brackets. Simplify fully. Sparx U872 U499
+13. 18 + 8
+14. 75 − 12
+15. 2 20 + 45
+16. 3 (2 + 3 )
+17. (3 + 2 )(1 + 2 )
+18. ( 5 − 2)( 5 + 2)
+19. (2 + 7 )²
+20. (4 − 3 )²
+21. 8 × 6
+22. 500 − 2 45
+23. (1 + 6 )(2 − 6 )
+24. Find the area of a (3 + 5 ) by (3 − 5 ) rectangle. Killer Grade 8+ section Rationalise the denominator, and problem solving. Sparx U707 U281
+25. 6 3
+26. 10 5
+27. 7 7
+28. 3 2 6
+29. 1 3 + 2
+30. 4 5 − 1
+31. 2 + 3 2 − 3
+32. 12 + 18 27
+33. Grade 7 A right-angled triangle has shorter sides 3 and 6 . Find the hypotenuse.
+34. Grade 7 A square has area 72 cm². Find its side in surd form.
+35. Grade 7 x 2 = 50 + 8 . Find x.
+36. 5 + 2 5 − 2 No. 30: below the cut-off (18 of 45 papers), but on Paper 1 in all 15 sittings Answers on a separate sheet 
