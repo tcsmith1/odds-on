@@ -70,12 +70,12 @@ A rung on the single ladder of grouped Topics that a Student revises in turn: Br
 _Avoid_: Level (Level is Good/Great/Killer), stage, band, grade
 
 **Medal Test**:
-A test on a Medal's Topics, done cold before revising, that gives each Topic a Rating to direct the Student's revision.
+A test on a Medal's Topics, done cold before revising, that shows the Student where to start on each Topic's Worksheet.
 _Avoid_: Diagnostic test, pre-test
 
 **Rating**:
-The Red, Amber or Green a Medal Test gives a Topic, telling the Student where to start on its Worksheet.
-_Avoid_: RAG score, grade, tracking
+The Red, Amber or Green a Student holds on one Level of a Topic; Green on a Level lets them move up to the next Level.
+_Avoid_: RAG score, grade, level
 
 **Graduation Test**:
 An 80-mark test of a whole Medal with no Topic names given, taken after revising; passing it moves the Student up to the next Medal.
