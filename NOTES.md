@@ -34,4 +34,5 @@
 - Pipeline: auto.py (draft codes from pos/classify.py and fpos/fclassify.py) -> fix_H.txt / fix_F.txt (hand review of every line; about 500 corrections) -> apply.py H|F -> tags_H.txt / tags_F.txt -> build.py [pdf] -> project/<Tier>-exam-question-index.html, pdf/ (PDF needs google-chrome; gitignored).
 - Foundation No. 30 is a tie: tags use T30s (Sequences) and T30f (Fraction operations); both print as T30 with the name.
 - Tags are whole questions from the one-line topic in pos/ and fpos/, not checked against the papers themselves. No paper wording is printed.
-- 6 Higher and 8 Foundation questions have no pack resource (order of operations, decimals on Higher, circle theorems on Foundation, number puzzles).
+- 6 Higher and 8 Foundation questions have no perfect match: they get the closest worksheet and a footnote (see below).
+- 2026-12-15 (Tom's feedback): no more "Not in the pack". The 14 unmatched questions get the closest worksheet plus a numbered footnote (notes_H.txt / notes_F.txt) with an honest note, shown at the foot of that series page. The key page now explains why T1 (Higher) / T7 (Foundation) is not on every paper: the Ranking's "prob" skill also counts tree diagrams, Venn diagrams, relative frequency and frequency trees (kt/final_fine.py line 23), but the index sends each question to its most specific worksheet.

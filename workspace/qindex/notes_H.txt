@@ -1,0 +1,7 @@
+# Footnotes: key = paper_series|question = honest note shown under the page. Used where no worksheet is a perfect match.
+P1_J23|1=Really written decimal multiplication and division. The Higher pack has no decimals sheet: T38 is the nearest, and Foundation worksheet No. 2 (Calculating with decimals) is a perfect match.
+P1_N17|1=Really order of operations (BIDMAS), but knowing your powers and roots helps.
+P2_J22|15=A number puzzle: every row and column multiplies to the same total. No single worksheet covers it; careful multiplication and index laws help.
+P2_N18|11=Really about using your calculator accurately. It uses π, so revise circles.
+P3_J24|11=A missing-number arithmetic puzzle. Setting it up as an equation helps.
+P3_N18|12=Spotting what is wrong with a graph. Know your graph shapes and read the scales carefully.

@@ -67,8 +67,13 @@ def describe(tier, code, phrase):
     if k in ("30s", "30f"): return "T30", FT[k]
     return f"T{k}", FT[int(k)]
 
+NOTES = {}  # (series, paper, q) -> footnote text
 def load(tier):
     D = {}
+    for l in open(HERE / f"notes_{tier}.txt"):
+        l = l.strip()
+        if l and not l.startswith("#"):
+            k, v = l.split("=", 1); ps, q = k.split("|"); p, s = ps.split("_"); NOTES[(s, p, int(q))] = v
     for l in open(HERE / f"tags_{tier}.txt"):
         ps, q, mk, phrase, codes = l.rstrip("\n").split("|")
         p, s = ps.split("_")
@@ -110,16 +115,20 @@ td.m {{ color: {MUTE}; text-align: center; width: 22px }}
 td.c {{ font-weight: 700; white-space: nowrap; width: 62px }}
 td.c.b {{ color: #6D28D9 }} td.c.n {{ color: {MUTE} }}
 td.t {{ overflow: hidden }}
+.fn {{ color: {ACC}; font-weight: 700; font-size: .8em; margin-left: 2px }}
+.notes {{ font-size: 10px; color: {MUTE}; line-height: 1.35 }} .notes p {{ margin: 0 }}
 td.t.n {{ color: {MUTE}; font-style: italic }}
 .box {{ border: 2px solid {INK}; border-radius: 8px; padding: 3mm 4mm }}
-.box p {{ margin: 0 0 1.2mm; font-size: 11.5px; line-height: 1.4 }}
+.box p {{ margin: 0 0 1.2mm; font-size: 11px; line-height: 1.4 }}
 .key td {{ font-size: 10px; height: 14.5px; border-bottom: 1px solid {RULE} }}
 """
 
-def paper_table(rows, fs, rh):
+def paper_table(rows, fs, rh, s, p, fn):
     out = [f'<table style="font-size:{fs}px"><tr><th style="text-align:right">Q</th><th>Mk</th><th>Code</th><th>Revise</th></tr>']
     for q, mk, items in rows:
         codes = "<br>".join(f'<span style="color:#6D28D9">{c}</span>' if c.startswith("B.O.R") else c for c, _ in items); names = "<br>".join(H.escape(n) for _, n in items)
+        if (s, p, q) in NOTES:
+            fn.append(NOTES[(s, p, q)]); names = names.replace("<br>", f'<sup class="fn">{len(fn)}</sup><br>', 1) if "<br>" in names else names + f'<sup class="fn">{len(fn)}</sup>'
         cls = " b" if items[0][0].startswith("B.O.R") else (" n" if items[0][0] == "—" else "")
         out.append(f'<tr style="height:{rh * len(items)}px"><td class="q">{q}</td><td class="m">{mk}</td>'
                    f'<td class="c{cls}">{codes}</td><td class="t{" n" if cls == " n" else ""}">{names}</td></tr>')
@@ -131,12 +140,14 @@ def header(kick, title, right):
 def series_page(tier, TN, s, P):
     lines = max(sum(len(i) for _, _, i in P[p]) for p in P)
     rh = min(18, int(560 / (lines + 1))); fs = 11 if rh >= 17 else (10.5 if rh >= 16 else 10)
+    fn = []
     cols = "".join(f'<div><h2>Paper {p[1]} <span style="font-family:Inter;font-size:11px;font-weight:600;color:{MUTE}">'
-                   f'{"non-calculator" if p == "P1" else "calculator"} · {sum(m for _, m, _ in P[p])} marks</span></h2>{paper_table(P[p], fs, rh)}</div>'
+                   f'{"non-calculator" if p == "P1" else "calculator"} · {sum(m for _, m, _ in P[p])} marks</span></h2>{paper_table(P[p], fs, rh, s, p, fn)}</div>'
                    for p in ("P1", "P2", "P3"))
     return (f'<section class="pg" id="{s}">' + header(f"AQA 8300 {TN} · exam question index", series_name(s),
             "Got a question wrong? Find its code, go to that resource.<br>T = worksheet number · B.O.R = Best of the rest")
             + f'<div class="cols">{cols}</div>'
+            + ('<div class="notes">' + "".join(f"<p><sup class='fn'>{i}</sup> {H.escape(t)}</p>" for i, t in enumerate(fn, 1)) + "</div>" if fn else "")
             + f'<footer><span>Odds On · {TN} exam question index · {series_name(s)}</span><span>The odds are on your side.</span></footer></section>')
 
 def key_page(tier, TN, D):
@@ -149,9 +160,11 @@ def key_page(tier, TN, D):
     bor = [(f"B.O.R {s}", BOR[s][0] + ": " + ", ".join(t for t, _ in BOR[s][1])) for s in sheets]
     def ktab(xs, bcls=""):
         return '<table class="key">' + "".join(f'<tr><td class="c{bcls}" style="width:48px">{c}</td><td>{H.escape(n)}</td></tr>' for c, n in xs) + "</table>"
-    third = -(-len(items) // 3)
+    half = -(-len(items) // 2)
     n_q = sum(len(D[s][p]) for s in D for p in D[s]); n_b = sum(1 for s in D for p in D[s] for r in D[s][p] if any(c.startswith("B.O.R") for c, _ in r[2]))
-    n_none = sum(1 for s in D for p in D[s] for r in D[s][p] if r[2][0][0] == "—")
+    n_fn = sum(1 for k in NOTES if k[0] in D)
+    prob = {"H": "Probability came up on every paper, but often as a tree diagram (T40) or a Venn diagram (T15). This index sends each question to the worksheet that fits it best, so probability is spread across T1, T40 and T15. Revise all three.",
+            "F": "Probability questions come in many forms. This index sends each one to the worksheet that fits it best, so probability is spread across T7 Probability, T41 Relative frequency, T45 Venn diagrams, T46 Frequency trees and B.O.R F5 (tree diagrams). Revise them all."}[tier]
     contents = " · ".join(f'<a href="#{s}" style="color:{INK}">{series_name(s).replace("November", "Nov")}</a>' for s in SERIES)
     how = (f'<div class="box" style="display:flex;flex-direction:column;gap:0">'
            f'<p style="font-family:\'Space Grotesk\';font-size:15px;font-weight:700;margin-bottom:2mm">How to use it</p>'
@@ -161,14 +174,15 @@ def key_page(tier, TN, D):
            f'<p><b>4. Two codes?</b> The question mixes two topics. Revise both.</p>'
            f'<p><b>5. Track it.</b> Colour the topic on your revision tracker, then try the question again a few days later.</p>'
            f'<p style="margin-top:2mm;color:{MUTE};font-size:10.5px">{n_q:,} questions from all {len(SERIES)} series (June 2017 to June 2025). '
-           f'{n_b} go to Best of the rest and {n_none} are not covered by the pack: ask your teacher about those. '
+           f'{n_b} go to Best of the rest. {n_fn} have no perfect match: they get the closest worksheet and a little number <sup class="fn">1</sup> with a note at the bottom of the page. '
            f'Whole questions are tagged, not parts (a), (b), so a long question can touch more than its main topic.</p>'
+           f'<p style="margin-top:1.5mm;font-size:10.5px"><b>Why isn\'t {"T1" if tier == "H" else "T7"} on every paper?</b> {prob}</p>'
            f'<p style="margin-top:1mm;font-size:10.5px"><b>Jump to:</b> {contents}</p></div>')
     return (f'<section class="pg">' + header(f"AQA 8300 {TN} revision pack", "Exam question index",
             "Every question on every past paper,<br>matched to the worksheet that revises it")
-            + f'<div style="display:grid;grid-template-columns:1.05fr 1fr 1fr 1fr;gap:6mm;flex:1;min-height:0">{how}'
-            + f'<div><h2>Worksheets</h2>{ktab(items[:third])}</div><div><h2>&nbsp;</h2>{ktab(items[third:2 * third])}</div>'
-            + f'<div><h2>&nbsp;</h2>{ktab(items[2 * third:])}<h2 style="margin-top:3mm;color:#6D28D9">Best of the rest</h2>{ktab(bor, " b")}</div></div>'
+            + f'<div style="display:grid;grid-template-columns:1.4fr 1fr 1fr 1.15fr;gap:5mm;flex:1;min-height:0">{how}'
+            + f'<div><h2>Worksheets</h2>{ktab(items[:half])}</div><div><h2>&nbsp;</h2>{ktab(items[half:])}</div>'
+            + f'<div><h2 style="color:#6D28D9">Best of the rest</h2>{ktab(bor, " b")}</div></div>'
             + f'<footer><span>Odds On · {TN} exam question index</span><span>Revise what you got wrong. You\'ve got this.</span></footer></section>')
 
 def build(tier):

@@ -1,0 +1,9 @@
+# Footnotes: key = paper_series|question = honest note shown under the page. Used where no worksheet is a perfect match.
+P1_N17|16=A number puzzle: every row and column multiplies to the same total. Your times tables and written methods are the skill.
+P2_J19|26=Reciprocal means 1 ÷ the number (flip a fraction). It has no sheet of its own; fraction operations is the closest.
+P2_J21|30=Circle theorems are not in the Foundation pack: Higher worksheet No. 19 covers them. Angle facts help.
+P2_N22|13=Circle theorems are not in the Foundation pack: Higher worksheet No. 19 covers them. Angle facts help.
+P2_J22|12=A digit puzzle. Knowing factors, multiples and primes helps.
+P2_J24|12=A digit puzzle. Knowing factors, multiples and primes helps.
+P3_N19|8=A digit puzzle. Knowing factors, multiples and primes helps.
+P3_J19|29=Can three lengths make a triangle? The two shorter sides must add up to more than the longest.

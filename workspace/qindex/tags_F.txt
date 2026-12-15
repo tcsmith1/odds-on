@@ -268,7 +268,7 @@ P1_N17|12|2|edges and faces of solids|B:F2
 P1_N17|13|2|probability complement|T7
 P1_N17|14|2|drawing linear graphs|T33
 P1_N17|15|3|percentage of a quantity|T11
-P1_N17|16|3|multiplicative magic square|-
+P1_N17|16|3|multiplicative magic square|T3
 P1_N17|17|3|term-to-term sequences|T30s
 P1_N17|18|3|angles in quadrilateral proof|T18
 P1_N17|19|3|gallons to litres conversion|T10
@@ -511,7 +511,7 @@ P2_J19|22|4|Pythagoras and rectangle area|B:F1 T17
 P2_J19|23|5|grouped data median|T22
 P2_J19|24|3|integer inequalities|T49
 P2_J19|25|2|ratio and percentages|T11 T13
-P2_J19|26|1|reciprocals|-
+P2_J19|26|1|reciprocals|T30f
 P2_J19|27|1|ratio and equations|T23
 P2_J19|28|2|linear sequence nth term|T30s
 P2_J20|1|1|ratio equivalence|T13
@@ -573,7 +573,7 @@ P2_J21|26|3|describing transformations|B:F3
 P2_J21|27|4|volume of sphere|T42
 P2_J21|28|4|algebraic statements|T36
 P2_J21|29|4|relative frequency and probability|T41
-P2_J21|30|3|circle theorems|-
+P2_J21|30|3|circle theorems|T18
 P2_J21|31|3|equation of straight line|T33
 P2_J22|1|1|number line reading|B:F6
 P2_J22|2|1|algebraic terms|T4
@@ -586,7 +586,7 @@ P2_J22|8|2|range and bounds|T22 T20
 P2_J22|9|4|time calculation, order of operations|T8 T32
 P2_J22|10|4|coordinates, midpoint, line equation|T33
 P2_J22|11|4|fractions of amounts|T12
-P2_J22|12|3|digit products|-
+P2_J22|12|3|digit products|T24
 P2_J22|13|4|unit price comparison|T1
 P2_J22|14|3|matching algebraic expressions|T4
 P2_J22|15|3|scale drawings|T31
@@ -637,7 +637,7 @@ P2_J24|8|5|probability with cube counting|T7
 P2_J24|9|3|unit rates and electricity cost|T1
 P2_J24|10|6|linear equations and money reasoning|T1 T6
 P2_J24|11|4|plotting and evaluating linear graph|T33
-P2_J24|12|3|digit properties puzzle|-
+P2_J24|12|3|digit properties puzzle|T24
 P2_J24|13|3|mean of numbers|T22
 P2_J24|14|2|rearranging formulae|T44
 P2_J24|15|2|nth term of sequence|T30s
@@ -776,7 +776,7 @@ P2_N22|9|4|coins and division|T1
 P2_N22|10|2|set totals and swapping|T3
 P2_N22|11|1|rearranging formulae|T44
 P2_N22|12|4|distance-time graphs|T38
-P2_N22|13|3|circle theorems|-
+P2_N22|13|3|circle theorems|T18
 P2_N22|14|5|formula substitution and rearranging|T44
 P2_N22|15|2|coordinates and lines|T33
 P2_N22|16|5|pie charts|T39
@@ -932,7 +932,7 @@ P3_J19|25|4|linear equations word problem|T6 T16
 P3_J19|26|3|compound interest|T28
 P3_J19|27|4|mean of sets|T22
 P3_J19|28|3|equation of a straight line|T33
-P3_J19|29|1|triangle inequality|-
+P3_J19|29|1|triangle inequality|T40
 P3_J19|30|2|trigonometry|T47
 P3_J20|1|1|rounding to decimal places|T20
 P3_J20|2|1|percentage of a number|T11
@@ -1165,7 +1165,7 @@ P3_N19|4|1|metric unit conversion|T10
 P3_N19|5|3|fraction and decimal conversion|T19
 P3_N19|6|2|money and coin combinations|T1 T34
 P3_N19|7|4|comparing algebraic expressions|T4 T36
-P3_N19|8|2|digit properties of numbers|-
+P3_N19|8|2|digit properties of numbers|T24
 P3_N19|9|2|rearranging and simplifying algebra|T4 T44
 P3_N19|10|3|coordinates and right angles|T27
 P3_N19|11|3|time division and reasoning|T8
