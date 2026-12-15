@@ -28,3 +28,11 @@
 - build.py: META "part" label (Top 30 / Part 2), META "route" for two-part worksheets (F35, F39), auto blank after trailing answer labels. All 108 rebuilt.
 - June 2026 copy check (/tmp/cc_checks.py vs sell/*.txt): rewrote c55 Q7 (was word-for-word H1 Q19), c31 Q5/Q7, c42 Q1, c44 Q3, f34 Q3, c46 data (80 -> 120 students).
 - Outputs: out/Higher|Foundation-exam-style-checks-ALL.pdf + zips; Odds-On-new-resources.zip rebuilt. Assembly v3 status note updated.
+
+## 2026-12-15 exam question index (student-facing)
+- workspace/qindex: every question on all 90 papers (15 series) tagged with the pack resource that revises it. T9 = worksheet No. 9 (Rank), B.O.R H2 = Best of the rest sheet H2, "—" = not in the pack.
+- Pipeline: auto.py (draft codes from pos/classify.py and fpos/fclassify.py) -> fix_H.txt / fix_F.txt (hand review of every line; about 500 corrections) -> apply.py H|F -> tags_H.txt / tags_F.txt -> build.py [pdf] -> project/<Tier>-exam-question-index.html, pdf/ (PDF needs google-chrome; gitignored).
+- Foundation No. 30 is a tie: tags use T30s (Sequences) and T30f (Fraction operations); both print as T30 with the name.
+- Tags are whole questions from the one-line topic in pos/ and fpos/, not checked against the papers themselves. No paper wording is printed.
+- 6 Higher and 8 Foundation questions have no perfect match: they get the closest worksheet and a footnote (see below).
+- 2026-12-15 (Tom's feedback): no more "Not in the pack". The 14 unmatched questions get the closest worksheet plus a numbered footnote (notes_H.txt / notes_F.txt) with an honest note, shown at the foot of that series page. The key page now explains why T1 (Higher) / T7 (Foundation) is not on every paper: the Ranking's "prob" skill also counts tree diagrams, Venn diagrams, relative frequency and frequency trees (kt/final_fine.py line 23), but the index sends each question to its most specific worksheet.
